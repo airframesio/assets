@@ -1,51 +1,51 @@
 {
-  "version": "0.2.24",
-  "notes": "- Install Airwaves OS: stop the iPXE loop with router network boot, show boot steps\n- Install Airwaves OS: retry busy boot ports and name what holds them\n- ATC: Most active sort and transmission stats\n- ATC: drop empty calls and \"(inaudible)\" lines\n- Install Airwaves OS: fix Save device hang and the cut-off setup dialog\n- ATC: Popular airports and listener counts\n- ATC: guard and emergency-word alerts\n- Load up to 15,000 live flights by default\n- Intro on phones: keep Skip above the step text so it can be tapped\n- ATC: scan every position at an airport, with a board",
-  "pub_date": "2026-11-28T20:33:59.416Z",
+  "version": "0.2.25",
+  "notes": "- Install Airwaves OS: start over when a device boots again, add Start over",
+  "pub_date": "2026-11-28T21:55:23.328Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dStNYklnTjNlY0ZiUEd4dDVRNlZwckIySzZQOEFCbVZQNXU5djEzcXpPSTVBNEcwTlJDRGF6VlE3K3BhaVZPRzl3aDFld2E2czBtdTlVQzhib1VYclFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3MzIwCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjQKcHEyZ0wvR2M0dE1KME4xZ1pleFpWdjNodFQrYWg1V09wbDFtZVZrc005VnpKM1pQQmptaUUzVDR3bnNpVHZjVXkxWnFIYmtXMXJ5U1BPUHZNTUZ1REE9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTJTOGVHRGlFTU9BdXRDYzlIQWlCTFlHUFRndTNlOERqRU5CVElMcS9iMThPVWNMV05Pam5MMzBBWHdWS0hGSlpwQWs4dEFIaUFwaENRT28rRE04SndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyMzI3CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjUKdCtuTktkMU1wYUVQOSsyWUFuWit0UDFkRjJGSFBuT2lSUXJkNVBSRzcxVEo4aDhwRTcrNFNocXE0Zkc5MXRzcndrTmd6WVN2SXByQ1lCdEVpWm9mQUE9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.25/Airframes_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dStNYklnTjNlY0ZiUEd4dDVRNlZwckIySzZQOEFCbVZQNXU5djEzcXpPSTVBNEcwTlJDRGF6VlE3K3BhaVZPRzl3aDFld2E2czBtdTlVQzhib1VYclFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3MzIwCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjQKcHEyZ0wvR2M0dE1KME4xZ1pleFpWdjNodFQrYWg1V09wbDFtZVZrc005VnpKM1pQQmptaUUzVDR3bnNpVHZjVXkxWnFIYmtXMXJ5U1BPUHZNTUZ1REE9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTJTOGVHRGlFTU9BdXRDYzlIQWlCTFlHUFRndTNlOERqRU5CVElMcS9iMThPVWNMV05Pam5MMzBBWHdWS0hGSlpwQWs4dEFIaUFwaENRT28rRE04SndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyMzI3CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjUKdCtuTktkMU1wYUVQOSsyWUFuWit0UDFkRjJGSFBuT2lSUXJkNVBSRzcxVEo4aDhwRTcrNFNocXE0Zkc5MXRzcndrTmd6WVN2SXByQ1lCdEVpWm9mQUE9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.25/Airframes_universal.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dStNYklnTjNlY0ZiUEd4dDVRNlZwckIySzZQOEFCbVZQNXU5djEzcXpPSTVBNEcwTlJDRGF6VlE3K3BhaVZPRzl3aDFld2E2czBtdTlVQzhib1VYclFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3MzIwCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjQKcHEyZ0wvR2M0dE1KME4xZ1pleFpWdjNodFQrYWg1V09wbDFtZVZrc005VnpKM1pQQmptaUUzVDR3bnNpVHZjVXkxWnFIYmtXMXJ5U1BPUHZNTUZ1REE9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTJTOGVHRGlFTU9BdXRDYzlIQWlCTFlHUFRndTNlOERqRU5CVElMcS9iMThPVWNMV05Pam5MMzBBWHdWS0hGSlpwQWs4dEFIaUFwaENRT28rRE04SndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyMzI3CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjUKdCtuTktkMU1wYUVQOSsyWUFuWit0UDFkRjJGSFBuT2lSUXJkNVBSRzcxVEo4aDhwRTcrNFNocXE0Zkc5MXRzcndrTmd6WVN2SXByQ1lCdEVpWm9mQUE9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.25/Airframes_universal.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dStNYklnTjNlY0ZiUEd4dDVRNlZwckIySzZQOEFCbVZQNXU5djEzcXpPSTVBNEcwTlJDRGF6VlE3K3BhaVZPRzl3aDFld2E2czBtdTlVQzhib1VYclFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3MzIwCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjQKcHEyZ0wvR2M0dE1KME4xZ1pleFpWdjNodFQrYWg1V09wbDFtZVZrc005VnpKM1pQQmptaUUzVDR3bnNpVHZjVXkxWnFIYmtXMXJ5U1BPUHZNTUZ1REE9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTJTOGVHRGlFTU9BdXRDYzlIQWlCTFlHUFRndTNlOERqRU5CVElMcS9iMThPVWNMV05Pam5MMzBBWHdWS0hGSlpwQWs4dEFIaUFwaENRT28rRE04SndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyMzI3CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjUKdCtuTktkMU1wYUVQOSsyWUFuWit0UDFkRjJGSFBuT2lSUXJkNVBSRzcxVEo4aDhwRTcrNFNocXE0Zkc5MXRzcndrTmd6WVN2SXByQ1lCdEVpWm9mQUE9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.25/Airframes_universal.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTVRUkk4SG5HVG9DMlNzeG5iUUxKUXlQZDExL3YvaEpVK2cwWklSRWhTUVpIbVZlcTlXaVhxYWFvcXlYbWlLRi9KTU41VmtsOVZzZmw3WmNSUjl0V0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3NTExCWZpbGU6QWlyZnJhbWVzXzAuMi4yNF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi4yNApGOUd1SjdCR1VEK2tiUENSeUVRRlFJWk84SWpSMTZJbUhieVhNWjV2eHdYaTVVTVJ6eWNadUtmNXZaa2dpZUhFdTgxYlRpOTZ0SzBsM0Q1aVRseEpCQT09Cg==",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes_0.2.24_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dS9qT0p1WW5EbVkxTXQxVWNZMjRWblFYT2xOVGU3MkhXRENyYmlycVZRTmw5c0g3QUE0TUdIOUVyVWdwaFJvQjFMblFydUgyZGxJL0N2N0lydE5XR2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyNDY1CWZpbGU6QWlyZnJhbWVzXzAuMi4yNV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi4yNQpKYUhMNkl6dUtBUjREWFlKZm83b2QzOXJYOUxmNDYzQ1F5NDhuR1F2VSsrd1lPczFpZXhPUW9Lc1JpVWY3ZXZKc0JxQXk2MUdZeXhOVlk3L3VEWUxBZz09Cg==",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.25/Airframes_0.2.25_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTVRUkk4SG5HVG9DMlNzeG5iUUxKUXlQZDExL3YvaEpVK2cwWklSRWhTUVpIbVZlcTlXaVhxYWFvcXlYbWlLRi9KTU41VmtsOVZzZmw3WmNSUjl0V0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3NTExCWZpbGU6QWlyZnJhbWVzXzAuMi4yNF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi4yNApGOUd1SjdCR1VEK2tiUENSeUVRRlFJWk84SWpSMTZJbUhieVhNWjV2eHdYaTVVTVJ6eWNadUtmNXZaa2dpZUhFdTgxYlRpOTZ0SzBsM0Q1aVRseEpCQT09Cg==",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes_0.2.24_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dS9qT0p1WW5EbVkxTXQxVWNZMjRWblFYT2xOVGU3MkhXRENyYmlycVZRTmw5c0g3QUE0TUdIOUVyVWdwaFJvQjFMblFydUgyZGxJL0N2N0lydE5XR2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyNDY1CWZpbGU6QWlyZnJhbWVzXzAuMi4yNV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi4yNQpKYUhMNkl6dUtBUjREWFlKZm83b2QzOXJYOUxmNDYzQ1F5NDhuR1F2VSsrd1lPczFpZXhPUW9Lc1JpVWY3ZXZKc0JxQXk2MUdZeXhOVlk3L3VEWUxBZz09Cg==",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.25/Airframes_0.2.25_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dXpUV0hOSmxTb1p5T2YwYnpzbnpKSmFuU0wxTWtzL0N3TnZ1NGl0UVlZLzJGNzhEVU1aaTdxVmZZVmExY2RPMFZxMmdnQkh6ZWFHdXZ2SUREMzBVU0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3NTExCWZpbGU6QWlyZnJhbWVzXzAuMi4yNF9hbWQ2NC5kZWIJdmVyc2lvbjowLjIuMjQKM25kVHg3clBDUUN4UjhJRm1RSk51OFg1WndiSEFlTUFHb2FGNU1YV2ZSUVNOYTNYWTNaY3BDanYxZEJlT01Yc2JuOWkvdzhwakFSaVlyK0xqcCtKQVE9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes_0.2.24_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dXl1WDJwMW5qV2YyaGE3ZE5BaVV4WW8rWnMyYkl5WUs5eSsrV0x2eXhnbWZTYktxQ1lHeUpTOFZHWUp3SkV4dnFjWHdjUnNWT3FzcDlEclZMVnMvQXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyNDY1CWZpbGU6QWlyZnJhbWVzXzAuMi4yNV9hbWQ2NC5kZWIJdmVyc2lvbjowLjIuMjUKSDF0SGdrbURDalJaZjFlcUFJT3phbVdVMHNoTCtLR1Z0NTVkS2YxQ0tMUnJsdXZ3bk5VdmRFc0F4ak15Rm93L2dKNWhKQ3NtZlJ2eWppMG9oSkJQQ3c9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.25/Airframes_0.2.25_amd64.deb"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTVnbGxiUFpBaFRIMGN3YUVkZWxsR0Y1K0k5Wms3T0RZdWNyRnIvaE4raElVbVZPQ29CUEpDUWk5Z3dSaytGeXc3NWo3V29PRkREVk96amY4KzZRSFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3NTExCWZpbGU6QWlyZnJhbWVzLTAuMi4yNC0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMjQKUWI5MVBMMDluZ2wyQ3hJTG56ZmhPdituS2JBSXpyL1QrR1NSVzhVYW40dHlMd3pxNTFhZ0hLMDNXYWJFWUdGOWdJeTVnc2lRZm1qcE4yd0pRMWFDQ2c9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes-0.2.24-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dS9JWkcvbzNlcXl2RlN6VzVPa25FTHFxUzE0cW14cHZOd2lVSTRzK0l2SlVsc0M2bWs4MERvTUJDUHpaVGl5cFlVdSs1d1dLTXdjNnVrbnFnRGhxQVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyNDY1CWZpbGU6QWlyZnJhbWVzLTAuMi4yNS0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMjUKbDBZTU9XZVRuQzdIYXl3M1VQMmVlY2hTc0paaSsyKzRRcE9KSHhqQXRPdHMrSkpWOGlZKzBBUHp5M28xSTVhanZWVFFqV2txVnYzQTFZYlZtdERPQUE9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.25/Airframes-0.2.25-1.x86_64.rpm"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dS93VGVlWUxmZkd1MzBUcS93NGNWRnpRVjBZOVZQL01PSHdFU292RnVwc2hIN2djYmNRTmdraDRtbENFdkIwS3NCczlXVnBwVVRDbTc2MUhjYzdKT2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk4MDMyCWZpbGU6QWlyZnJhbWVzXzAuMi4yNF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4yLjI0CjJxWEpDLzBrRm9yVWRLdEt6REltUDlPa1hkZVM4R3NxTUVXK0tOZ0dST3Fzc1dnRUozbGRuSlB0bGNqSUhVR3lRbGlrTGE1WUhUN0lKaXlTamlGTURBPT0K",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes_0.2.24_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dS9jcUlPR1FnN2FjRy9UTzVkVWhSdzVqdTBzNnUxTDJ3RnlhQzlEQ2J4eFd1T0RORExhb3V6dGpGVEw2cHhnaVN2UUd4aDRWdmhHWm9VSWRRdTRTa0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyOTE3CWZpbGU6QWlyZnJhbWVzXzAuMi4yNV94NjRfZW4tVVMubXNpCXZlcnNpb246MC4yLjI1CkV3VnBRMncvL2FkYU4vOVQvVlVORVhJVDhraDMvVTdxYXZpZVE1M1VKV0NjMzVVOFNkWjg0ZDgreEV6M3BrNi9TaVNpUzl0cE85OWlRTXZKamdNaUJRPT0K",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.25/Airframes_0.2.25_x64_en-US.msi"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dS93VGVlWUxmZkd1MzBUcS93NGNWRnpRVjBZOVZQL01PSHdFU292RnVwc2hIN2djYmNRTmdraDRtbENFdkIwS3NCczlXVnBwVVRDbTc2MUhjYzdKT2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk4MDMyCWZpbGU6QWlyZnJhbWVzXzAuMi4yNF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4yLjI0CjJxWEpDLzBrRm9yVWRLdEt6REltUDlPa1hkZVM4R3NxTUVXK0tOZ0dST3Fzc1dnRUozbGRuSlB0bGNqSUhVR3lRbGlrTGE1WUhUN0lKaXlTamlGTURBPT0K",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes_0.2.24_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dS9jcUlPR1FnN2FjRy9UTzVkVWhSdzVqdTBzNnUxTDJ3RnlhQzlEQ2J4eFd1T0RORExhb3V6dGpGVEw2cHhnaVN2UUd4aDRWdmhHWm9VSWRRdTRTa0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyOTE3CWZpbGU6QWlyZnJhbWVzXzAuMi4yNV94NjRfZW4tVVMubXNpCXZlcnNpb246MC4yLjI1CkV3VnBRMncvL2FkYU4vOVQvVlVORVhJVDhraDMvVTdxYXZpZVE1M1VKV0NjMzVVOFNkWjg0ZDgreEV6M3BrNi9TaVNpUzl0cE85OWlRTXZKamdNaUJRPT0K",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.25/Airframes_0.2.25_x64_en-US.msi"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dStpNzNCeXFCQSt6Ujg1MjB0WGFQa3p6cGJFbzhSUjl6MUhDWVpxYlVWN2p5dGhDTjMvRENJM0RpNURHT1RBaFJlbW9OQUhyVjR3aFlFSWNjSE83L1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk4MDMyCWZpbGU6QWlyZnJhbWVzXzAuMi4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjI0ClFJczhXVmlzdTU5ei9aVG9uMktzZFZ4Qk9EbklmcElOV1NHdXd5OHJUTUdVdm1lVlA3SXkxN0F3SHpCV3JOd0NSdVluVXRBYnVnam9BRjBJc25hY0FnPT0K",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes_0.2.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dS9GcFk2N0JzNEdYUUp4elBOdi9aN0hRRkxlblJnaWFjYmIrNmZlMjI4eEViR1EvWHlNMTNLZzMvTGJkVzJuK0lZcFlRd2EwSnJqWGFvK2REWU9XeVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAyOTE3CWZpbGU6QWlyZnJhbWVzXzAuMi4yNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjI1CkpSSTJ2Ty82ZGgvQmlWeWFQUUFnRmNKbnNVOHdSekNXYWprWElCYnBPUjRYT2ZVcnByWC93VFJ2UHZEZGNLTWJpdUExZUlFeGM0dnl4N0NxUkpETUR3PT0K",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.25/Airframes_0.2.25_x64-setup.exe"
     }
   }
 }
