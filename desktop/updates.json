@@ -1,15 +1,15 @@
 {
-  "version": "v0.2.23",
-  "notes": "- Android: verify TLS with webpki roots so HTTPS requests stop panicking",
-  "pub_date": "2026-11-28T11:17:28.366Z",
+  "version": "v0.2.24",
+  "notes": "- Install Airwaves OS: stop the iPXE loop with router network boot, show boot steps\n- Install Airwaves OS: retry busy boot ports and name what holds them\n- ATC: Most active sort and transmission stats\n- ATC: drop empty calls and \"(inaudible)\" lines\n- Install Airwaves OS: fix Save device hang and the cut-off setup dialog\n- ATC: Popular airports and listener counts\n- ATC: guard and emergency-word alerts\n- Load up to 15,000 live flights by default\n- Intro on phones: keep Skip above the step text so it can be tapped\n- ATC: scan every position at an airport, with a board",
+  "pub_date": "2026-11-28T20:33:59.416Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTRDOXRlbXVTazhvWGUvMjZkdHZxa3dacmp2MVZmV0sxcjNxUE1GN0ZlUDR3MlI3SXNRWWFTaWM4S1BkVXJDOEFsb3NmQWhva0hYRlExY2xKYTErR3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYzNDMwCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjMKTzJyRVpQa3dqMnVGSTJnTjJTVnFBYll1QnZiZjFxQk1MaUxNTm4yM2N6cGdLL21IRlllMnhUbW94Nk92eU0rOG9LcCtrWVRCeURuOWN5Q2drSlBYQXc9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.23/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dStNYklnTjNlY0ZiUEd4dDVRNlZwckIySzZQOEFCbVZQNXU5djEzcXpPSTVBNEcwTlJDRGF6VlE3K3BhaVZPRzl3aDFld2E2czBtdTlVQzhib1VYclFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3MzIwCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjQKcHEyZ0wvR2M0dE1KME4xZ1pleFpWdjNodFQrYWg1V09wbDFtZVZrc005VnpKM1pQQmptaUUzVDR3bnNpVHZjVXkxWnFIYmtXMXJ5U1BPUHZNTUZ1REE9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTRDOXRlbXVTazhvWGUvMjZkdHZxa3dacmp2MVZmV0sxcjNxUE1GN0ZlUDR3MlI3SXNRWWFTaWM4S1BkVXJDOEFsb3NmQWhva0hYRlExY2xKYTErR3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYzNDMwCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjMKTzJyRVpQa3dqMnVGSTJnTjJTVnFBYll1QnZiZjFxQk1MaUxNTm4yM2N6cGdLL21IRlllMnhUbW94Nk92eU0rOG9LcCtrWVRCeURuOWN5Q2drSlBYQXc9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.23/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dStNYklnTjNlY0ZiUEd4dDVRNlZwckIySzZQOEFCbVZQNXU5djEzcXpPSTVBNEcwTlJDRGF6VlE3K3BhaVZPRzl3aDFld2E2czBtdTlVQzhib1VYclFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3MzIwCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjQKcHEyZ0wvR2M0dE1KME4xZ1pleFpWdjNodFQrYWg1V09wbDFtZVZrc005VnpKM1pQQmptaUUzVDR3bnNpVHZjVXkxWnFIYmtXMXJ5U1BPUHZNTUZ1REE9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.24/Airframes_universal.app.tar.gz"
     }
   }
 }
