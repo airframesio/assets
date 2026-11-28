@@ -1,15 +1,15 @@
 {
-  "version": "v0.2.22",
-  "notes": "- Map: Track the selected aircraft, ship or balloon\n- Map: stream and glide every aircraft, ship and balloon in view (paid plans)\n- Map: size icons by wingspan and ship length, by zoom, real size up close\n- Map: keep the floating panes from running into each other\n- ATC: ATC feeders on My stations and an ATC leaderboard\n- Drop AGENTS.md that next dev generated\n- Flight legs: stop clipping the current leg's outline at the top\n- ATC: a small spectrogram beside each recent call when the window is wide\n- Screenshots: Radar map track before and after\n- Map: ignore 0\u00b0N 0\u00b0E and impossible jumps when extending a path\n- Android: the sideloaded APK updates itself; release it with the desktop app\n- Map card: name the airline from the ICAO callsign, not the airframe's",
-  "pub_date": "2026-11-28T08:48:10.054Z",
+  "version": "v0.2.23",
+  "notes": "- Android: verify TLS with webpki roots so HTTPS requests stop panicking",
+  "pub_date": "2026-11-28T11:17:28.366Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTVKbW9GUmVVR0RJb051Q1VCUDRxWnAzMy80REdsaE1UQmNUUzh1dXNFQWVSaldoTnVsVkQwSHVzRlh6RDN0SGJuRFdwM3Y5RFVRUmU5ZUdhZm1ybEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODU1MDcyCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjIKRzR0ZFBydGh6U2kzOWpHakxTSDNoOUwram1SUmZVL2lmS1hoSlhWWm9KZ2dmUURFemJib0szWDRibEtHb0l2RmZKUGNRYThFQVR3eGdpUWNVaHhZREE9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.22/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTRDOXRlbXVTazhvWGUvMjZkdHZxa3dacmp2MVZmV0sxcjNxUE1GN0ZlUDR3MlI3SXNRWWFTaWM4S1BkVXJDOEFsb3NmQWhva0hYRlExY2xKYTErR3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYzNDMwCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjMKTzJyRVpQa3dqMnVGSTJnTjJTVnFBYll1QnZiZjFxQk1MaUxNTm4yM2N6cGdLL21IRlllMnhUbW94Nk92eU0rOG9LcCtrWVRCeURuOWN5Q2drSlBYQXc9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.23/Airframes_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTVKbW9GUmVVR0RJb051Q1VCUDRxWnAzMy80REdsaE1UQmNUUzh1dXNFQWVSaldoTnVsVkQwSHVzRlh6RDN0SGJuRFdwM3Y5RFVRUmU5ZUdhZm1ybEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODU1MDcyCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjIKRzR0ZFBydGh6U2kzOWpHakxTSDNoOUwram1SUmZVL2lmS1hoSlhWWm9KZ2dmUURFemJib0szWDRibEtHb0l2RmZKUGNRYThFQVR3eGdpUWNVaHhZREE9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.22/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTRDOXRlbXVTazhvWGUvMjZkdHZxa3dacmp2MVZmV0sxcjNxUE1GN0ZlUDR3MlI3SXNRWWFTaWM4S1BkVXJDOEFsb3NmQWhva0hYRlExY2xKYTErR3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYzNDMwCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjMKTzJyRVpQa3dqMnVGSTJnTjJTVnFBYll1QnZiZjFxQk1MaUxNTm4yM2N6cGdLL21IRlllMnhUbW94Nk92eU0rOG9LcCtrWVRCeURuOWN5Q2drSlBYQXc9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.23/Airframes_universal.app.tar.gz"
     }
   }
 }
