@@ -99,6 +99,8 @@ ${data}
 export const AIRCRAFT_ICONS = Object.fromEntries(AIRCRAFT_ICON_LIST.map((i) => [i.key, i])) as Record<AircraftIconKey, AircraftIcon>;
 
 ` +
+  readFileSync(join(here, 'doc8643.ts'), 'utf8') +
+  '\n' +
   readFileSync(join(here, 'classify.ts'), 'utf8') +
   readFileSync(join(here, '..', '..', 'shared', 'sizing.ts'), 'utf8');
 

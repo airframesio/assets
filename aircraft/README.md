@@ -62,8 +62,14 @@ outline.
 
 `aircraftIconKey({ type, category, military })` never throws:
 
-1. **ICAO type designator** (`B738`, `A359`, `H145`, `GLID`), then its family
-   prefix (`B73…`, `A34…`).
+1. **ICAO type designator** (`B738`, `A359`, `H145`, `GLID`): the hand-picked
+   list in `classify.ts` first, then every other designator in ICAO Doc 8643
+   (`src/doc8643.ts`, about 2,800), then the family prefix (`B73…`, `A34…`).
+   Doc 8643 describes each type (`L2J` landplane with two jets, `H1T`
+   helicopter, `G1P` gyroplane, `V` ground vehicle) with a wake category, and
+   `src/gen_doc8643.py` turns that and the model name into an icon. Over the
+   650,000 airframes in airframesio/aircraft-db, designators that drew as
+   `unknown` fell from 23% to under 1% (mostly `ZZZZ` and `TWR`).
 2. **ADS-B emitter category** (`A1` light, `A2` small, `A3`/`A4` large,
    `A5` heavy, `A6` high performance, `A7` rotorcraft, `B1` glider, `B2`
    lighter than air, `B4` ultralight, `B6` UAV, `C1`/`C2` surface vehicles).
@@ -113,6 +119,9 @@ table and classifiers), then run `node aircraft/src/build.mjs` (Node 22.13 or
 later) and copy `aircraft-icons.ts` to the apps again. The PNGs need the
 `playwright` npm package where Node can resolve it from `aircraft/src/` and
 its Chromium, as for the marine set.
+
+To refresh the Doc 8643 table, run `python3 aircraft/src/gen_doc8643.py
+<aircraft-db>/data/icao_aircraft_types.json` (Git LFS) before the build.
 
 The apps that use it: desktop-app, globe-solid, frontend-spa-vue2, xng
 (dashboard and desktop) and airwaves-os-control.
