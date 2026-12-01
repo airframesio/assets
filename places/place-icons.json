@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "size": 32,
+  "icons": [
+    {
+      "key": "feeder",
+      "label": "Airframes feeder",
+      "group": "Ground stations",
+      "color": "#d63ad6",
+      "stroke": "#6b1a6b",
+      "scale": 0.85,
+      "file": "svg/feeder.svg"
+    },
+    {
+      "key": "vhf-ground-station",
+      "label": "VHF ground station (ACARS, VDL)",
+      "group": "Ground stations",
+      "color": "#f59f00",
+      "stroke": "#7a4f00",
+      "scale": 1,
+      "file": "svg/vhf-ground-station.svg"
+    },
+    {
+      "key": "hf-ground-station",
+      "label": "HF ground station (HFDL)",
+      "group": "Ground stations",
+      "color": "#9775fa",
+      "stroke": "#3d2a85",
+      "scale": 1.05,
+      "file": "svg/hf-ground-station.svg"
+    },
+    {
+      "key": "airport",
+      "label": "Airport",
+      "group": "Airports and ports",
+      "color": "#f06595",
+      "stroke": "#7a1f43",
+      "scale": 1,
+      "file": "svg/airport.svg"
+    },
+    {
+      "key": "airfield",
+      "label": "Small airfield",
+      "group": "Airports and ports",
+      "color": "#f06595",
+      "stroke": "#7a1f43",
+      "scale": 0.8,
+      "file": "svg/airfield.svg"
+    },
+    {
+      "key": "heliport",
+      "label": "Heliport",
+      "group": "Airports and ports",
+      "color": "#f06595",
+      "stroke": "#7a1f43",
+      "scale": 0.8,
+      "file": "svg/heliport.svg"
+    },
+    {
+      "key": "seaport",
+      "label": "Seaport",
+      "group": "Airports and ports",
+      "color": "#15aabf",
+      "stroke": "#0a4f59",
+      "scale": 0.9,
+      "file": "svg/seaport.svg"
+    },
+    {
+      "key": "spaceport",
+      "label": "Spaceport",
+      "group": "Space",
+      "color": "#f1f3f5",
+      "stroke": "#343a40",
+      "scale": 1,
+      "file": "svg/spaceport.svg"
+    },
+    {
+      "key": "satellite",
+      "label": "Satellite",
+      "group": "Space",
+      "color": "#fcc419",
+      "stroke": "#7a5600",
+      "scale": 0.85,
+      "file": "svg/satellite.svg"
+    },
+    {
+      "key": "space-station",
+      "label": "Space station",
+      "group": "Space",
+      "color": "#e9ecef",
+      "stroke": "#343a40",
+      "scale": 1.1,
+      "file": "svg/space-station.svg"
+    },
+    {
+      "key": "atc-tower",
+      "label": "Control tower (airport ATC)",
+      "group": "ATC",
+      "color": "#3b8cff",
+      "stroke": "#123a7a",
+      "scale": 1,
+      "file": "svg/atc-tower.svg"
+    },
+    {
+      "key": "atc-approach",
+      "label": "Approach control (TRACON)",
+      "group": "ATC",
+      "color": "#3b8cff",
+      "stroke": "#123a7a",
+      "scale": 1,
+      "file": "svg/atc-approach.svg"
+    },
+    {
+      "key": "atc-center",
+      "label": "Area control center (ARTCC, ACC)",
+      "group": "ATC",
+      "color": "#3b8cff",
+      "stroke": "#123a7a",
+      "scale": 1.05,
+      "file": "svg/atc-center.svg"
+    },
+    {
+      "key": "atc-radio",
+      "label": "Flight service and other ATC",
+      "group": "ATC",
+      "color": "#3b8cff",
+      "stroke": "#123a7a",
+      "scale": 0.9,
+      "file": "svg/atc-radio.svg"
+    }
+  ]
+}
