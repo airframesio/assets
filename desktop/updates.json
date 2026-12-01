@@ -1,15 +1,15 @@
 {
-  "version": "v0.2.35",
-  "notes": "- Add a Devices section with device details and Airwaves OS controls",
-  "pub_date": "2026-12-01T03:05:45.179Z",
+  "version": "v0.2.36",
+  "notes": "- Devices: show an Airwaves OS system once when it is on the account and this network",
+  "pub_date": "2026-12-01T04:42:46.514Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTFkeC9QelhHVjlaZmM1bmNBSVU1d3RsbldXSUU3WlpXSzJmSW9wb3pLR2JTb21lelBjWVF3dDVXVEdCYXM3MjVnS25pUTVZa205KzAzUC9FREs3dXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkzNzgyCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMzUKSzBmNElOQS9TaVpUcTVobEFvY0ExekJveEJodndaM1VTQTIrUFk4eERJS0FiSWt1TlRJenhUWEpGZzB3TnRCU3RGSUVvZmNPQUJLM1ppK3hxd0pBQ3c9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.35/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTJoTXNRNURmMnRtZjVQNjVkdVNQRWNQYnpXVis3RDFEZ1l1TUVGT1FmMGpXUlk1YTYzNnUzTVBqTlBBaEl4STJOc0RkVktGV3BEN05meVVZTzZWdndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDk5NDUyCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMzYKdlFVTU04QTk4aDNhbnRtYWhsdUpTKzRiUktseVQ0VGVPVDZGVVgrTHh6RlZLQ1d1ejFQWXFhdzZjcDVxOVB0ckFBWTN2RUF1RCt4N1gxTVVaWmxTRHc9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.36/Airframes_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTFkeC9QelhHVjlaZmM1bmNBSVU1d3RsbldXSUU3WlpXSzJmSW9wb3pLR2JTb21lelBjWVF3dDVXVEdCYXM3MjVnS25pUTVZa205KzAzUC9FREs3dXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkzNzgyCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMzUKSzBmNElOQS9TaVpUcTVobEFvY0ExekJveEJodndaM1VTQTIrUFk4eERJS0FiSWt1TlRJenhUWEpGZzB3TnRCU3RGSUVvZmNPQUJLM1ppK3hxd0pBQ3c9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.35/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTJoTXNRNURmMnRtZjVQNjVkdVNQRWNQYnpXVis3RDFEZ1l1TUVGT1FmMGpXUlk1YTYzNnUzTVBqTlBBaEl4STJOc0RkVktGV3BEN05meVVZTzZWdndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDk5NDUyCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMzYKdlFVTU04QTk4aDNhbnRtYWhsdUpTKzRiUktseVQ0VGVPVDZGVVgrTHh6RlZLQ1d1ejFQWXFhdzZjcDVxOVB0ckFBWTN2RUF1RCt4N1gxTVVaWmxTRHc9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.36/Airframes_universal.app.tar.gz"
     }
   }
 }
