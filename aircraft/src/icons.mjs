@@ -254,8 +254,8 @@ export const ICONS = [
   {
     key: 'tanker', label: 'Military jet transport or tanker', group: 'Military', ...MIL, rotate: true, scale: 1.3,
     body: [JET_TRANSPORT, ...engines([20, 11.2, 2, 4], [24.2, 13.6, 1.9, 3.8])],
-    details: [cockpit(3.4, 1.4), spine(6.2, 23), fin(24.6, 29.4), line('M16 29.6V31.6', 1.1), line('M14.8 30.8H17.2', 0.9)],
-    haloExtra: `<path d="M16 29.6V31.6M14.8 30.8H17.2" stroke-width="3" fill="none"/>`,
+    details: [cockpit(3.4, 1.4), spine(6.2, 23), fin(24.6, 29.4), line('M16 29.6V31', 1.1), line('M14.8 30.8H17.2', 0.9)],
+    haloExtra: `<path d="M16 29.6V31M14.8 30.8H17.2" stroke-width="3" fill="none"/>`,
   },
   {
     key: 'awacs', label: 'Airborne radar (AWACS)', group: 'Military', ...MIL, rotate: true, scale: 1.3,
@@ -336,6 +336,7 @@ export const ICONS = [
       `<path d="M14.6 14.4L16 12.6L17.4 14.4Z" fill="${WHITE}"/>`,
     ],
     haloExtra: [[8.6, 8.6], [23.4, 8.6], [8.6, 23.4], [23.4, 23.4]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4.4" stroke-width="3.4"/>`).join(''),
+    extent: [[8.6, 8.6], [23.4, 23.4]].map(([x, y]) => circle(x, y, 4.4)),
   },
   {
     key: 'evtol', label: 'Air taxi (eVTOL)', group: 'Drones and other', ...DRONE, rotate: true, scale: 0.6,
@@ -344,6 +345,7 @@ export const ICONS = [
       cockpit(6, 1.2),
       ...[[21.6, 12.1], [27, 12.1], [10.4, 12.1], [5, 12.1], [21, 24.9], [11, 24.9]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.4" fill="rgba(255,255,255,0.35)" stroke="${STROKE}" stroke-width="0.8"/>`),
     ],
+    haloExtra: [[21.6, 12.1], [27, 12.1], [10.4, 12.1], [5, 12.1], [21, 24.9], [11, 24.9]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.4" stroke-width="2.6" fill="none"/>`).join(''),
   },
   {
     key: 'hot-air-balloon', label: 'Hot air balloon', group: 'Drones and other', color: '#f03e3e', stroke: '#7a1d1d', rotate: false, scale: 0.75,
