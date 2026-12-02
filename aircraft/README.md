@@ -23,11 +23,17 @@ upright.
 
 ## Colors
 
-Apps usually color aircraft by altitude or to suit the basemap, so aircraft
-icons can be recolored: `aircraftIconSvg(key, fill)` swaps the fill and uses a
-darker shade of it for the outline (or pass your own outline). Details are
-translucent white or black, so they read on any fill. Balloon icons keep their
-colors.
+Each kind of aircraft has its own color, like the marine set, matching the
+category filter in the apps: blue narrow-bodies, indigo wide-bodies, cyan
+regional jets, teal turboprops, pink business jets, lime general aviation,
+white gliders, orange helicopters, olive military, purple drones and gray
+unknown types. Engines and the cockpit are a darker shade, the fuselage has a
+light highlight and fin.
+
+Apps can still recolor aircraft (by altitude, to suit the basemap):
+`aircraftIconSvg(key, fill)` swaps the fill and uses a darker shade of it for
+the outline and engines (or pass your own outline). Highlights are
+translucent white, so they read on any fill. Balloon icons keep their colors.
 
 ## Sizes
 
@@ -75,21 +81,32 @@ outline.
    lighter than air, `B4` ultralight, `B6` UAV, `C1`/`C2` surface vehicles).
 3. The military flag (fighter), else `unknown`.
 
+The military flag also turns a civil icon into its military version: an
+airliner becomes `tanker`, a turboprop `military-transport` and a helicopter
+`military-helicopter`.
+
 | Key | Examples |
 | --- | --- |
 | `airliner` | A320 family, 737, 757, MD-80, A220 |
-| `widebody` | 767, 777, 787, A330, A350, MD-11 |
-| `quad` | 747, A340, A380, An-124, C-17, KC-135 |
+| `widebody` | 767, 777, 787, A330, A350 |
+| `trijet` | MD-11, DC-10, L-1011 (wing engines plus a tail engine) |
+| `quad` | 747, A340, A380, An-124 |
 | `regional` | CRJ, E-Jets, ERJ, Fokker, Superjet |
 | `turboprop` | ATR, Dash 8, Saab 340, Beech 1900 |
 | `bizjet` | Citation, Gulfstream, Learjet, Falcon, Challenger |
 | `light` | Cessna 172/182/208, Piper, Cirrus, PC-12, TBM |
 | `light-twin` | Baron, Seneca, King Air, Cessna 310/414 |
-| `glider`, `ultralight`, `airship` | `GLID`, `ULAC`, `SHIP`/`BALL` |
-| `helicopter` | Airbus, Bell, Robinson, Sikorsky, AW139, V-22 |
+| `seaplane` | Doc 8643 amphibians and seaplanes, CL-415, Twin Otter on floats |
+| `glider`, `ultralight`, `gyroplane`, `airship` | `GLID`, `ULAC`, `GYRO` and Doc 8643 `G`, `SHIP`/`BALL` |
+| `helicopter` | Airbus, Bell, Robinson, Sikorsky S-76/S-92, AW139 |
+| `military-helicopter` | Black Hawk, Apache, Chinook, CH-53, Mi-24, Tiger; any helicopter flagged military |
+| `tiltrotor` | V-22, AW609 (Doc 8643 `R`) |
 | `fighter` | F-16, F-35, Typhoon, Rafale, trainers |
-| `military-transport` | C-130, P-3, C-27J, E-2 |
-| `drone` | MQ-9, RQ-4, ADS-B `B6` |
+| `tanker` | KC-135, KC-46, KC-10, C-17, C-5, B-52; any airliner flagged military |
+| `awacs` | E-3, E-7, E-767, E-2, A-50 |
+| `military-transport` | C-130, A400M, P-3, C-27J; any turboprop flagged military |
+| `uav` | MQ-9, RQ-4, TB2 (Doc 8643 `D`) |
+| `drone` | ADS-B `B6`, `DRON` |
 | `ground-vehicle` | ADS-B `C1`/`C2` |
 | `unknown` | anything else |
 
