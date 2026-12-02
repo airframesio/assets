@@ -46,6 +46,8 @@ def icon_for(code: str, name: str, desc: str, wtc: str) -> str | None:
     n = int(engines) if engines.isdigit() else 0
     if code == "GLID":
         return "glider"
+    if kind in ("H", "R") and power == "E" and n >= 4:  # electric multirotor air taxis (Joby, ...)
+        return "evtol"
     if kind == "H":
         return "military-helicopter" if MIL_HELI.search(name) else "helicopter"
     if kind == "R":
@@ -54,8 +56,8 @@ def icon_for(code: str, name: str, desc: str, wtc: str) -> str | None:
         return "gyroplane"
     if kind == "D":
         return "uav"
-    if kind == "B":  # balloon (and airships are 'SHIP' in the hand list)
-        return "airship"
+    if kind == "B":  # balloon (airships are 'SHIP' in the hand list)
+        return "hot-air-balloon"
     if kind == "V":  # ground vehicles (GND, EMER)
         return "ground-vehicle"
     if kind == "P":  # PARA: parachutists, nothing that flies by itself

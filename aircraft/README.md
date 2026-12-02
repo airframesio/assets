@@ -90,25 +90,38 @@ airliner becomes `tanker`, a turboprop `military-transport` and a helicopter
 | `airliner` | A320 family, 737, 757, MD-80, A220 |
 | `widebody` | 767, 777, 787, A330, A350 |
 | `trijet` | MD-11, DC-10, L-1011 (wing engines plus a tail engine) |
-| `quad` | 747, A340, A380, An-124 |
+| `jumbo` | 747, A380 (upper deck) |
+| `quad` | A340, Il-96, An-124, BAe 146 |
+| `rear-jet` | MD-80/90, DC-9, 717, 727, Tu-154, Il-62 |
 | `regional` | CRJ, E-Jets, ERJ, Fokker, Superjet |
 | `turboprop` | ATR, Dash 8, Saab 340, Beech 1900 |
 | `bizjet` | Citation, Gulfstream, Learjet, Falcon, Challenger |
 | `light` | Cessna 172/182/208, Piper, Cirrus, PC-12, TBM |
 | `light-twin` | Baron, Seneca, King Air, Cessna 310/414 |
 | `seaplane` | Doc 8643 amphibians and seaplanes, CL-415, Twin Otter on floats |
-| `glider`, `ultralight`, `gyroplane`, `airship` | `GLID`, `ULAC`, `GYRO` and Doc 8643 `G`, `SHIP`/`BALL` |
+| `glider`, `ultralight`, `gyroplane`, `airship` | `GLID`, `ULAC`, `GYRO` and Doc 8643 `G`, `SHIP` |
+| `hot-air-balloon` | `BALL`, ADS-B `B2` (kept upright) |
+| `evtol` | electric multirotor air taxis (Joby; Doc 8643 `R`/`H` with 4+ electric engines) |
 | `helicopter` | Airbus, Bell, Robinson, Sikorsky S-76/S-92, AW139 |
 | `military-helicopter` | Black Hawk, Apache, Chinook, CH-53, Mi-24, Tiger; any helicopter flagged military |
+| `tandem-rotor` | CH-47 Chinook, CH-46 |
 | `tiltrotor` | V-22, AW609 (Doc 8643 `R`) |
+| `stealth-bomber` | B-2, B-21 |
+| `warbird` | P-51, Spitfire, Hurricane, P-40, T-6, T-28, Yak-52 |
 | `fighter` | F-16, F-35, Typhoon, Rafale, trainers |
-| `tanker` | KC-135, KC-46, KC-10, C-17, C-5, B-52; any airliner flagged military |
+| `tanker` | KC-135, KC-46, KC-10, C-17, C-5, B-52, B-1; any airliner flagged military |
 | `awacs` | E-3, E-7, E-767, E-2, A-50 |
 | `military-transport` | C-130, A400M, P-3, C-27J; any turboprop flagged military |
 | `uav` | MQ-9, RQ-4, TB2 (Doc 8643 `D`) |
 | `drone` | ADS-B `B6`, `DRON` |
 | `ground-vehicle` | ADS-B `C1`/`C2` |
 | `unknown` | anything else |
+
+Just for fun: `ufo` (saucer), `ufo-triangle` and `santa` are never picked
+by the classifiers and keep their colors when recolored. `isSantaTime(now)`
+is true from Christmas Eve 00:00 to Christmas Day noon in local time, and
+`santaPosition(now)` gives `{ lat, lon, track }`: Santa follows local
+midnight westward around the world, the same in every app.
 
 `balloonIconKey({ verticalRate, landed })` picks `balloon` (rising),
 `parachute` (falling after burst) or `landed`. `burst` and `landing`

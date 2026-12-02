@@ -2,7 +2,7 @@
 // Copy this file into an app as is; change the icons in airframesio/assets and copy it again.
 /* eslint-disable */
 
-export type AircraftIconKey = 'airliner' | 'widebody' | 'trijet' | 'quad' | 'regional' | 'turboprop' | 'bizjet' | 'light' | 'light-twin' | 'seaplane' | 'glider' | 'ultralight' | 'gyroplane' | 'helicopter' | 'fighter' | 'tanker' | 'awacs' | 'military-transport' | 'military-helicopter' | 'tiltrotor' | 'uav' | 'drone' | 'airship' | 'ground-vehicle' | 'unknown' | 'balloon' | 'parachute' | 'landed' | 'burst' | 'landing';
+export type AircraftIconKey = 'airliner' | 'widebody' | 'trijet' | 'quad' | 'jumbo' | 'rear-jet' | 'regional' | 'turboprop' | 'bizjet' | 'light' | 'light-twin' | 'seaplane' | 'glider' | 'ultralight' | 'gyroplane' | 'helicopter' | 'fighter' | 'tanker' | 'awacs' | 'military-transport' | 'military-helicopter' | 'tiltrotor' | 'tandem-rotor' | 'stealth-bomber' | 'warbird' | 'uav' | 'drone' | 'evtol' | 'hot-air-balloon' | 'airship' | 'ground-vehicle' | 'unknown' | 'ufo' | 'ufo-triangle' | 'santa' | 'balloon' | 'parachute' | 'landed' | 'burst' | 'landing';
 
 export interface AircraftIcon {
   key: AircraftIconKey;
@@ -80,6 +80,32 @@ export const AIRCRAFT_ICON_LIST: AircraftIcon[] = [
     adsb: [],
     svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 1Q18.2 1.2 18.3 4.6L18.3 11L30.4 18.6Q31.3 19.2 30.8 20L18.3 16.8L18.2 24.2L24 27.8Q24.4 28.4 24 29L17.7 28.2Q17.2 30.8 16 31Q14.8 30.8 14.3 28.2L8 29Q7.6 28.4 8 27.8L13.8 24.2L13.7 16.8L1.2 20Q0.7 19.2 1.6 18.6L13.7 11L13.7 4.6Q13.8 1.2 16 1Z\" stroke-width=\"2.5\"/><path d=\"M21.3 11.6H21.3Q22.4 11.6 22.4 12.7V14.9Q22.4 16 21.3 16H21.3Q20.2 16 20.2 14.9V12.7Q20.2 11.6 21.3 11.6ZM10.7 11.6H10.7Q11.8 11.6 11.8 12.7V14.9Q11.8 16 10.7 16H10.7Q9.6 16 9.6 14.9V12.7Q9.6 11.6 10.7 11.6Z\" stroke-width=\"2.5\"/><path d=\"M25.6 14.2H25.6Q26.6 14.2 26.6 15.2V17.2Q26.6 18.2 25.6 18.2H25.6Q24.6 18.2 24.6 17.2V15.2Q24.6 14.2 25.6 14.2ZM6.4 14.2H6.4Q7.4 14.2 7.4 15.2V17.2Q7.4 18.2 6.4 18.2H6.4Q5.4 18.2 5.4 17.2V15.2Q5.4 14.2 6.4 14.2Z\" stroke-width=\"2.5\"/></g><path d=\"M16 1Q18.2 1.2 18.3 4.6L18.3 11L30.4 18.6Q31.3 19.2 30.8 20L18.3 16.8L18.2 24.2L24 27.8Q24.4 28.4 24 29L17.7 28.2Q17.2 30.8 16 31Q14.8 30.8 14.3 28.2L8 29Q7.6 28.4 8 27.8L13.8 24.2L13.7 16.8L1.2 20Q0.7 19.2 1.6 18.6L13.7 11L13.7 4.6Q13.8 1.2 16 1Z\" fill=\"#3b5bdb\" stroke=\"#1f3290\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M21.3 11.6H21.3Q22.4 11.6 22.4 12.7V14.9Q22.4 16 21.3 16H21.3Q20.2 16 20.2 14.9V12.7Q20.2 11.6 21.3 11.6ZM10.7 11.6H10.7Q11.8 11.6 11.8 12.7V14.9Q11.8 16 10.7 16H10.7Q9.6 16 9.6 14.9V12.7Q9.6 11.6 10.7 11.6Z\" fill=\"#1f3290\" stroke=\"#1f3290\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M25.6 14.2H25.6Q26.6 14.2 26.6 15.2V17.2Q26.6 18.2 25.6 18.2H25.6Q24.6 18.2 24.6 17.2V15.2Q24.6 14.2 25.6 14.2ZM6.4 14.2H6.4Q7.4 14.2 7.4 15.2V17.2Q7.4 18.2 6.4 18.2H6.4Q5.4 18.2 5.4 17.2V15.2Q5.4 14.2 6.4 14.2Z\" fill=\"#1f3290\" stroke=\"#1f3290\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.5 3.7Q16 2.3 17.5 3.7L17.13 4.4Q16 3.6 14.88 4.4Z\" fill=\"#1f3290\" opacity=\"0.85\"/><path d=\"M16 6V23\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><path d=\"M16 25V30.4\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg>",
     template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 1Q18.2 1.2 18.3 4.6L18.3 11L30.4 18.6Q31.3 19.2 30.8 20L18.3 16.8L18.2 24.2L24 27.8Q24.4 28.4 24 29L17.7 28.2Q17.2 30.8 16 31Q14.8 30.8 14.3 28.2L8 29Q7.6 28.4 8 27.8L13.8 24.2L13.7 16.8L1.2 20Q0.7 19.2 1.6 18.6L13.7 11L13.7 4.6Q13.8 1.2 16 1Z\" stroke-width=\"2.5\"/><path d=\"M21.3 11.6H21.3Q22.4 11.6 22.4 12.7V14.9Q22.4 16 21.3 16H21.3Q20.2 16 20.2 14.9V12.7Q20.2 11.6 21.3 11.6ZM10.7 11.6H10.7Q11.8 11.6 11.8 12.7V14.9Q11.8 16 10.7 16H10.7Q9.6 16 9.6 14.9V12.7Q9.6 11.6 10.7 11.6Z\" stroke-width=\"2.5\"/><path d=\"M25.6 14.2H25.6Q26.6 14.2 26.6 15.2V17.2Q26.6 18.2 25.6 18.2H25.6Q24.6 18.2 24.6 17.2V15.2Q24.6 14.2 25.6 14.2ZM6.4 14.2H6.4Q7.4 14.2 7.4 15.2V17.2Q7.4 18.2 6.4 18.2H6.4Q5.4 18.2 5.4 17.2V15.2Q5.4 14.2 6.4 14.2Z\" stroke-width=\"2.5\"/></g><path d=\"M16 1Q18.2 1.2 18.3 4.6L18.3 11L30.4 18.6Q31.3 19.2 30.8 20L18.3 16.8L18.2 24.2L24 27.8Q24.4 28.4 24 29L17.7 28.2Q17.2 30.8 16 31Q14.8 30.8 14.3 28.2L8 29Q7.6 28.4 8 27.8L13.8 24.2L13.7 16.8L1.2 20Q0.7 19.2 1.6 18.6L13.7 11L13.7 4.6Q13.8 1.2 16 1Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M21.3 11.6H21.3Q22.4 11.6 22.4 12.7V14.9Q22.4 16 21.3 16H21.3Q20.2 16 20.2 14.9V12.7Q20.2 11.6 21.3 11.6ZM10.7 11.6H10.7Q11.8 11.6 11.8 12.7V14.9Q11.8 16 10.7 16H10.7Q9.6 16 9.6 14.9V12.7Q9.6 11.6 10.7 11.6Z\" fill=\"{{stroke}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M25.6 14.2H25.6Q26.6 14.2 26.6 15.2V17.2Q26.6 18.2 25.6 18.2H25.6Q24.6 18.2 24.6 17.2V15.2Q24.6 14.2 25.6 14.2ZM6.4 14.2H6.4Q7.4 14.2 7.4 15.2V17.2Q7.4 18.2 6.4 18.2H6.4Q5.4 18.2 5.4 17.2V15.2Q5.4 14.2 6.4 14.2Z\" fill=\"{{stroke}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.5 3.7Q16 2.3 17.5 3.7L17.13 4.4Q16 3.6 14.88 4.4Z\" fill=\"{{stroke}}\" opacity=\"0.85\"/><path d=\"M16 6V23\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><path d=\"M16 25V30.4\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg>",
+  },
+  {
+    key: 'jumbo',
+    label: "Jumbo jet (747, A380)",
+    group: "Airliners",
+    color: '#3b5bdb',
+    rotate: true,
+    scale: 1.45,
+    span: 30.6,
+    balloon: false,
+    adsb: [],
+    svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 1Q18.2 1.2 18.3 4.6L18.3 11L30.4 18.6Q31.3 19.2 30.8 20L18.3 16.8L18.2 24.2L24 27.8Q24.4 28.4 24 29L17.7 28.2Q17.2 30.8 16 31Q14.8 30.8 14.3 28.2L8 29Q7.6 28.4 8 27.8L13.8 24.2L13.7 16.8L1.2 20Q0.7 19.2 1.6 18.6L13.7 11L13.7 4.6Q13.8 1.2 16 1Z\" stroke-width=\"2.5\"/><path d=\"M21.3 11.6H21.3Q22.4 11.6 22.4 12.7V14.9Q22.4 16 21.3 16H21.3Q20.2 16 20.2 14.9V12.7Q20.2 11.6 21.3 11.6ZM10.7 11.6H10.7Q11.8 11.6 11.8 12.7V14.9Q11.8 16 10.7 16H10.7Q9.6 16 9.6 14.9V12.7Q9.6 11.6 10.7 11.6Z\" stroke-width=\"2.5\"/><path d=\"M25.6 14.2H25.6Q26.6 14.2 26.6 15.2V17.2Q26.6 18.2 25.6 18.2H25.6Q24.6 18.2 24.6 17.2V15.2Q24.6 14.2 25.6 14.2ZM6.4 14.2H6.4Q7.4 14.2 7.4 15.2V17.2Q7.4 18.2 6.4 18.2H6.4Q5.4 18.2 5.4 17.2V15.2Q5.4 14.2 6.4 14.2Z\" stroke-width=\"2.5\"/></g><path d=\"M16 1Q18.2 1.2 18.3 4.6L18.3 11L30.4 18.6Q31.3 19.2 30.8 20L18.3 16.8L18.2 24.2L24 27.8Q24.4 28.4 24 29L17.7 28.2Q17.2 30.8 16 31Q14.8 30.8 14.3 28.2L8 29Q7.6 28.4 8 27.8L13.8 24.2L13.7 16.8L1.2 20Q0.7 19.2 1.6 18.6L13.7 11L13.7 4.6Q13.8 1.2 16 1Z\" fill=\"#3b5bdb\" stroke=\"#1f3290\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M21.3 11.6H21.3Q22.4 11.6 22.4 12.7V14.9Q22.4 16 21.3 16H21.3Q20.2 16 20.2 14.9V12.7Q20.2 11.6 21.3 11.6ZM10.7 11.6H10.7Q11.8 11.6 11.8 12.7V14.9Q11.8 16 10.7 16H10.7Q9.6 16 9.6 14.9V12.7Q9.6 11.6 10.7 11.6Z\" fill=\"#1f3290\" stroke=\"#1f3290\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M25.6 14.2H25.6Q26.6 14.2 26.6 15.2V17.2Q26.6 18.2 25.6 18.2H25.6Q24.6 18.2 24.6 17.2V15.2Q24.6 14.2 25.6 14.2ZM6.4 14.2H6.4Q7.4 14.2 7.4 15.2V17.2Q7.4 18.2 6.4 18.2H6.4Q5.4 18.2 5.4 17.2V15.2Q5.4 14.2 6.4 14.2Z\" fill=\"#1f3290\" stroke=\"#1f3290\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.6 3.3Q16 1.9 17.4 3.3L17.05 4Q16 3.2 14.95 4Z\" fill=\"#1f3290\" opacity=\"0.85\"/><path d=\"M14.65 6.8A1.35 4.4 0 1 0 17.35 6.8A1.35 4.4 0 1 0 14.65 6.8Z\" fill=\"rgba(255,255,255,0.9)\" opacity=\"0.75\"/><path d=\"M16 12.4V23\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><path d=\"M16 25V30.4\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg>",
+    template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 1Q18.2 1.2 18.3 4.6L18.3 11L30.4 18.6Q31.3 19.2 30.8 20L18.3 16.8L18.2 24.2L24 27.8Q24.4 28.4 24 29L17.7 28.2Q17.2 30.8 16 31Q14.8 30.8 14.3 28.2L8 29Q7.6 28.4 8 27.8L13.8 24.2L13.7 16.8L1.2 20Q0.7 19.2 1.6 18.6L13.7 11L13.7 4.6Q13.8 1.2 16 1Z\" stroke-width=\"2.5\"/><path d=\"M21.3 11.6H21.3Q22.4 11.6 22.4 12.7V14.9Q22.4 16 21.3 16H21.3Q20.2 16 20.2 14.9V12.7Q20.2 11.6 21.3 11.6ZM10.7 11.6H10.7Q11.8 11.6 11.8 12.7V14.9Q11.8 16 10.7 16H10.7Q9.6 16 9.6 14.9V12.7Q9.6 11.6 10.7 11.6Z\" stroke-width=\"2.5\"/><path d=\"M25.6 14.2H25.6Q26.6 14.2 26.6 15.2V17.2Q26.6 18.2 25.6 18.2H25.6Q24.6 18.2 24.6 17.2V15.2Q24.6 14.2 25.6 14.2ZM6.4 14.2H6.4Q7.4 14.2 7.4 15.2V17.2Q7.4 18.2 6.4 18.2H6.4Q5.4 18.2 5.4 17.2V15.2Q5.4 14.2 6.4 14.2Z\" stroke-width=\"2.5\"/></g><path d=\"M16 1Q18.2 1.2 18.3 4.6L18.3 11L30.4 18.6Q31.3 19.2 30.8 20L18.3 16.8L18.2 24.2L24 27.8Q24.4 28.4 24 29L17.7 28.2Q17.2 30.8 16 31Q14.8 30.8 14.3 28.2L8 29Q7.6 28.4 8 27.8L13.8 24.2L13.7 16.8L1.2 20Q0.7 19.2 1.6 18.6L13.7 11L13.7 4.6Q13.8 1.2 16 1Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M21.3 11.6H21.3Q22.4 11.6 22.4 12.7V14.9Q22.4 16 21.3 16H21.3Q20.2 16 20.2 14.9V12.7Q20.2 11.6 21.3 11.6ZM10.7 11.6H10.7Q11.8 11.6 11.8 12.7V14.9Q11.8 16 10.7 16H10.7Q9.6 16 9.6 14.9V12.7Q9.6 11.6 10.7 11.6Z\" fill=\"{{stroke}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M25.6 14.2H25.6Q26.6 14.2 26.6 15.2V17.2Q26.6 18.2 25.6 18.2H25.6Q24.6 18.2 24.6 17.2V15.2Q24.6 14.2 25.6 14.2ZM6.4 14.2H6.4Q7.4 14.2 7.4 15.2V17.2Q7.4 18.2 6.4 18.2H6.4Q5.4 18.2 5.4 17.2V15.2Q5.4 14.2 6.4 14.2Z\" fill=\"{{stroke}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.6 3.3Q16 1.9 17.4 3.3L17.05 4Q16 3.2 14.95 4Z\" fill=\"{{stroke}}\" opacity=\"0.85\"/><path d=\"M14.65 6.8A1.35 4.4 0 1 0 17.35 6.8A1.35 4.4 0 1 0 14.65 6.8Z\" fill=\"rgba(255,255,255,0.9)\" opacity=\"0.75\"/><path d=\"M16 12.4V23\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><path d=\"M16 25V30.4\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg>",
+  },
+  {
+    key: 'rear-jet',
+    label: "Rear-engine jet (MD-80, 727)",
+    group: "Airliners",
+    color: '#1c7ed6',
+    rotate: true,
+    scale: 0.95,
+    span: 24.8,
+    balloon: false,
+    adsb: [],
+    svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 1.2Q17.6 1.4 17.7 4.4L17.7 12.4L27.6 19Q28.4 19.5 28 20.2L17.7 18L17.6 26.6L22.2 28.4Q22.6 28.9 22.2 29.4L17 29.4Q16.7 30.7 16 30.8Q15.3 30.7 15 29.4L9.8 29.4Q9.4 28.9 9.8 28.4L14.4 26.6L14.3 18L4 20.2Q3.6 19.5 4.4 19L14.3 12.4L14.3 4.4Q14.4 1.4 16 1.2Z\" stroke-width=\"2.5\"/><path d=\"M19.15 21H19.15Q20.2 21 20.2 22.05V24.75Q20.2 25.8 19.15 25.8H19.15Q18.1 25.8 18.1 24.75V22.05Q18.1 21 19.15 21ZM12.85 21H12.85Q13.9 21 13.9 22.05V24.75Q13.9 25.8 12.85 25.8H12.85Q11.8 25.8 11.8 24.75V22.05Q11.8 21 12.85 21Z\" stroke-width=\"2.5\"/></g><path d=\"M16 1.2Q17.6 1.4 17.7 4.4L17.7 12.4L27.6 19Q28.4 19.5 28 20.2L17.7 18L17.6 26.6L22.2 28.4Q22.6 28.9 22.2 29.4L17 29.4Q16.7 30.7 16 30.8Q15.3 30.7 15 29.4L9.8 29.4Q9.4 28.9 9.8 28.4L14.4 26.6L14.3 18L4 20.2Q3.6 19.5 4.4 19L14.3 12.4L14.3 4.4Q14.4 1.4 16 1.2Z\" fill=\"#1c7ed6\" stroke=\"#0f4c8a\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M19.15 21H19.15Q20.2 21 20.2 22.05V24.75Q20.2 25.8 19.15 25.8H19.15Q18.1 25.8 18.1 24.75V22.05Q18.1 21 19.15 21ZM12.85 21H12.85Q13.9 21 13.9 22.05V24.75Q13.9 25.8 12.85 25.8H12.85Q11.8 25.8 11.8 24.75V22.05Q11.8 21 12.85 21Z\" fill=\"#0f4c8a\" stroke=\"#0f4c8a\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.8 3.9Q16 2.5 17.2 3.9L16.9 4.6Q16 3.8 15.1 4.6Z\" fill=\"#0f4c8a\" opacity=\"0.85\"/><path d=\"M16 6.4V20.4\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M16 26.6V29.8\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.1\" stroke-linecap=\"round\"/></svg>",
+    template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 1.2Q17.6 1.4 17.7 4.4L17.7 12.4L27.6 19Q28.4 19.5 28 20.2L17.7 18L17.6 26.6L22.2 28.4Q22.6 28.9 22.2 29.4L17 29.4Q16.7 30.7 16 30.8Q15.3 30.7 15 29.4L9.8 29.4Q9.4 28.9 9.8 28.4L14.4 26.6L14.3 18L4 20.2Q3.6 19.5 4.4 19L14.3 12.4L14.3 4.4Q14.4 1.4 16 1.2Z\" stroke-width=\"2.5\"/><path d=\"M19.15 21H19.15Q20.2 21 20.2 22.05V24.75Q20.2 25.8 19.15 25.8H19.15Q18.1 25.8 18.1 24.75V22.05Q18.1 21 19.15 21ZM12.85 21H12.85Q13.9 21 13.9 22.05V24.75Q13.9 25.8 12.85 25.8H12.85Q11.8 25.8 11.8 24.75V22.05Q11.8 21 12.85 21Z\" stroke-width=\"2.5\"/></g><path d=\"M16 1.2Q17.6 1.4 17.7 4.4L17.7 12.4L27.6 19Q28.4 19.5 28 20.2L17.7 18L17.6 26.6L22.2 28.4Q22.6 28.9 22.2 29.4L17 29.4Q16.7 30.7 16 30.8Q15.3 30.7 15 29.4L9.8 29.4Q9.4 28.9 9.8 28.4L14.4 26.6L14.3 18L4 20.2Q3.6 19.5 4.4 19L14.3 12.4L14.3 4.4Q14.4 1.4 16 1.2Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M19.15 21H19.15Q20.2 21 20.2 22.05V24.75Q20.2 25.8 19.15 25.8H19.15Q18.1 25.8 18.1 24.75V22.05Q18.1 21 19.15 21ZM12.85 21H12.85Q13.9 21 13.9 22.05V24.75Q13.9 25.8 12.85 25.8H12.85Q11.8 25.8 11.8 24.75V22.05Q11.8 21 12.85 21Z\" fill=\"{{stroke}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.8 3.9Q16 2.5 17.2 3.9L16.9 4.6Q16 3.8 15.1 4.6Z\" fill=\"{{stroke}}\" opacity=\"0.85\"/><path d=\"M16 6.4V20.4\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M16 26.6V29.8\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.1\" stroke-linecap=\"round\"/></svg>",
   },
   {
     key: 'regional',
@@ -290,6 +316,45 @@ export const AIRCRAFT_ICON_LIST: AircraftIcon[] = [
     template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 3.4Q17.8 3.6 17.9 6.6L17.9 11L24 11L24 13.8L17.9 14.2L17.8 24.6L22.6 25.2L22.6 28L17.2 27.8Q16.8 29.6 16 29.8Q15.2 29.6 14.8 27.8L9.4 28L9.4 25.2L14.2 24.6L14.1 14.2L8 13.8L8 11L14.1 11L14.1 6.6Q14.2 3.6 16 3.4Z\" stroke-width=\"2.5\"/><path d=\"M24.7 8.6H24.7Q26 8.6 26 9.9V13.9Q26 15.2 24.7 15.2H24.7Q23.4 15.2 23.4 13.9V9.9Q23.4 8.6 24.7 8.6ZM7.3 8.6H7.3Q8.6 8.6 8.6 9.9V13.9Q8.6 15.2 7.3 15.2H7.3Q6 15.2 6 13.9V9.9Q6 8.6 7.3 8.6Z\" stroke-width=\"2.5\"/><circle cx=\"24.7\" cy=\"9.6\" r=\"5.4\" stroke-width=\"1.4\" fill=\"none\"/><circle cx=\"7.3\" cy=\"9.6\" r=\"5.4\" stroke-width=\"1.4\" fill=\"none\"/></g><path d=\"M16 3.4Q17.8 3.6 17.9 6.6L17.9 11L24 11L24 13.8L17.9 14.2L17.8 24.6L22.6 25.2L22.6 28L17.2 27.8Q16.8 29.6 16 29.8Q15.2 29.6 14.8 27.8L9.4 28L9.4 25.2L14.2 24.6L14.1 14.2L8 13.8L8 11L14.1 11L14.1 6.6Q14.2 3.6 16 3.4Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M24.7 8.6H24.7Q26 8.6 26 9.9V13.9Q26 15.2 24.7 15.2H24.7Q23.4 15.2 23.4 13.9V9.9Q23.4 8.6 24.7 8.6ZM7.3 8.6H7.3Q8.6 8.6 8.6 9.9V13.9Q8.6 15.2 7.3 15.2H7.3Q6 15.2 6 13.9V9.9Q6 8.6 7.3 8.6Z\" fill=\"{{stroke}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.7 5.5Q16 4.1 17.3 5.5L16.98 6.2Q16 5.4 15.03 6.2Z\" fill=\"{{stroke}}\" opacity=\"0.85\"/><path d=\"M16 15V23.4\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M16 24.6V28.8\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><circle cx=\"24.7\" cy=\"9.6\" r=\"5.4\" fill=\"rgba(255,255,255,0.28)\" stroke=\"{{stroke}}\" stroke-width=\"0.8\"/><circle cx=\"7.3\" cy=\"9.6\" r=\"5.4\" fill=\"rgba(255,255,255,0.28)\" stroke=\"{{stroke}}\" stroke-width=\"0.8\"/><circle cx=\"24.7\" cy=\"9.6\" r=\"1\" fill=\"{{stroke}}\"/><circle cx=\"7.3\" cy=\"9.6\" r=\"1\" fill=\"{{stroke}}\"/></svg>",
   },
   {
+    key: 'tandem-rotor',
+    label: "Tandem-rotor helicopter (Chinook)",
+    group: "Military",
+    color: '#5f6f52',
+    rotate: true,
+    scale: 0.9,
+    span: 14.4,
+    balloon: false,
+    adsb: [],
+    svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M14.2 5.4Q14.2 3.2 16 3.2Q17.8 3.2 17.8 5.4V27.4Q17.8 29 16 29Q14.2 29 14.2 27.4Z\" stroke-width=\"2.5\"/><path d=\"M14.3 13.4H14.3Q15 13.4 15 14.1V17.3Q15 18 14.3 18H14.3Q13.6 18 13.6 17.3V14.1Q13.6 13.4 14.3 13.4ZM17.7 13.4H17.7Q18.4 13.4 18.4 14.1V17.3Q18.4 18 17.7 18H17.7Q17 18 17 17.3V14.1Q17 13.4 17.7 13.4Z\" stroke-width=\"2.5\"/><path d=\"M16 8L23.2 8M16 8L12.4 14.2M16 8L12.4 1.8M16 24.2L19.6 30.4M16 24.2L8.8 24.2M16 24.2L19.6 18\" stroke-width=\"2.4\" fill=\"none\"/></g><path d=\"M14.2 5.4Q14.2 3.2 16 3.2Q17.8 3.2 17.8 5.4V27.4Q17.8 29 16 29Q14.2 29 14.2 27.4Z\" fill=\"#5f6f52\" stroke=\"#2b3424\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.3 13.4H14.3Q15 13.4 15 14.1V17.3Q15 18 14.3 18H14.3Q13.6 18 13.6 17.3V14.1Q13.6 13.4 14.3 13.4ZM17.7 13.4H17.7Q18.4 13.4 18.4 14.1V17.3Q18.4 18 17.7 18H17.7Q17 18 17 17.3V14.1Q17 13.4 17.7 13.4Z\" fill=\"#5f6f52\" stroke=\"#2b3424\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.9 5.6Q16 4.2 17.1 5.6Z\" fill=\"#2b3424\" opacity=\"0.85\"/><circle cx=\"16\" cy=\"8\" r=\"7.2\" fill=\"rgba(255,255,255,0.16)\"/><circle cx=\"16\" cy=\"24.2\" r=\"7.2\" fill=\"rgba(255,255,255,0.16)\"/><path d=\"M16 8L23.2 8M16 8L12.4 14.2M16 8L12.4 1.8\" stroke=\"#2b3424\" stroke-width=\"1.2\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M16 24.2L19.6 30.4M16 24.2L8.8 24.2M16 24.2L19.6 18\" stroke=\"#2b3424\" stroke-width=\"1.2\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"16\" cy=\"8\" r=\"1.3\" fill=\"#2b3424\"/><circle cx=\"16\" cy=\"24.2\" r=\"1.3\" fill=\"#2b3424\"/></svg>",
+    template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M14.2 5.4Q14.2 3.2 16 3.2Q17.8 3.2 17.8 5.4V27.4Q17.8 29 16 29Q14.2 29 14.2 27.4Z\" stroke-width=\"2.5\"/><path d=\"M14.3 13.4H14.3Q15 13.4 15 14.1V17.3Q15 18 14.3 18H14.3Q13.6 18 13.6 17.3V14.1Q13.6 13.4 14.3 13.4ZM17.7 13.4H17.7Q18.4 13.4 18.4 14.1V17.3Q18.4 18 17.7 18H17.7Q17 18 17 17.3V14.1Q17 13.4 17.7 13.4Z\" stroke-width=\"2.5\"/><path d=\"M16 8L23.2 8M16 8L12.4 14.2M16 8L12.4 1.8M16 24.2L19.6 30.4M16 24.2L8.8 24.2M16 24.2L19.6 18\" stroke-width=\"2.4\" fill=\"none\"/></g><path d=\"M14.2 5.4Q14.2 3.2 16 3.2Q17.8 3.2 17.8 5.4V27.4Q17.8 29 16 29Q14.2 29 14.2 27.4Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.3 13.4H14.3Q15 13.4 15 14.1V17.3Q15 18 14.3 18H14.3Q13.6 18 13.6 17.3V14.1Q13.6 13.4 14.3 13.4ZM17.7 13.4H17.7Q18.4 13.4 18.4 14.1V17.3Q18.4 18 17.7 18H17.7Q17 18 17 17.3V14.1Q17 13.4 17.7 13.4Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.9 5.6Q16 4.2 17.1 5.6Z\" fill=\"{{stroke}}\" opacity=\"0.85\"/><circle cx=\"16\" cy=\"8\" r=\"7.2\" fill=\"rgba(255,255,255,0.16)\"/><circle cx=\"16\" cy=\"24.2\" r=\"7.2\" fill=\"rgba(255,255,255,0.16)\"/><path d=\"M16 8L23.2 8M16 8L12.4 14.2M16 8L12.4 1.8\" stroke=\"{{stroke}}\" stroke-width=\"1.2\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M16 24.2L19.6 30.4M16 24.2L8.8 24.2M16 24.2L19.6 18\" stroke=\"{{stroke}}\" stroke-width=\"1.2\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"16\" cy=\"8\" r=\"1.3\" fill=\"{{stroke}}\"/><circle cx=\"16\" cy=\"24.2\" r=\"1.3\" fill=\"{{stroke}}\"/></svg>",
+  },
+  {
+    key: 'stealth-bomber',
+    label: "Flying-wing bomber (B-2, B-21)",
+    group: "Military",
+    color: '#495057',
+    rotate: true,
+    scale: 1.2,
+    span: 29.6,
+    balloon: false,
+    adsb: [],
+    svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 6L30.8 19.8L30.4 21L26.2 23.4L22.8 21.2L19.4 23.6L16 21.4L12.6 23.6L9.2 21.2L5.8 23.4L1.6 21L1.2 19.8Z\" stroke-width=\"2.5\"/></g><path d=\"M16 6L30.8 19.8L30.4 21L26.2 23.4L22.8 21.2L19.4 23.6L16 21.4L12.6 23.6L9.2 21.2L5.8 23.4L1.6 21L1.2 19.8Z\" fill=\"#495057\" stroke=\"#16191c\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.8 9.6Q16 8.2 17.2 9.6Z\" fill=\"rgba(255,255,255,0.9)\" opacity=\"0.7\"/><path d=\"M18.4 13.4L19.6 14.6M13.6 13.4L12.4 14.6\" stroke=\"rgba(0,0,0,0.3)\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M16 11.4V18.6\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
+    template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 6L30.8 19.8L30.4 21L26.2 23.4L22.8 21.2L19.4 23.6L16 21.4L12.6 23.6L9.2 21.2L5.8 23.4L1.6 21L1.2 19.8Z\" stroke-width=\"2.5\"/></g><path d=\"M16 6L30.8 19.8L30.4 21L26.2 23.4L22.8 21.2L19.4 23.6L16 21.4L12.6 23.6L9.2 21.2L5.8 23.4L1.6 21L1.2 19.8Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.8 9.6Q16 8.2 17.2 9.6Z\" fill=\"rgba(255,255,255,0.9)\" opacity=\"0.7\"/><path d=\"M18.4 13.4L19.6 14.6M13.6 13.4L12.4 14.6\" stroke=\"rgba(0,0,0,0.3)\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M16 11.4V18.6\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
+  },
+  {
+    key: 'warbird',
+    label: "Warbird (piston fighter)",
+    group: "Military",
+    color: '#5f6f52',
+    rotate: true,
+    scale: 0.6,
+    span: 28.8,
+    balloon: false,
+    adsb: [],
+    svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 3Q17.2 3.2 17.3 5.4L17.4 10.2Q30 9.8 30.4 12.2Q30 14.6 17.4 14.8L16.9 24.6L21.4 24.8Q22.4 25.4 21.6 26.4L16.6 26.8Q16.4 28 16 28.2Q15.6 28 15.4 26.8L10.4 26.4Q9.6 25.4 10.6 24.8L15.1 24.6L14.6 14.8Q2 14.6 1.6 12.2Q2 9.8 14.6 10.2L14.7 5.4Q14.8 3.2 16 3Z\" stroke-width=\"2.5\"/><path d=\"M11.4 2.6H20.6\" stroke-width=\"2.2\" fill=\"none\"/></g><path d=\"M16 3Q17.2 3.2 17.3 5.4L17.4 10.2Q30 9.8 30.4 12.2Q30 14.6 17.4 14.8L16.9 24.6L21.4 24.8Q22.4 25.4 21.6 26.4L16.6 26.8Q16.4 28 16 28.2Q15.6 28 15.4 26.8L10.4 26.4Q9.6 25.4 10.6 24.8L15.1 24.6L14.6 14.8Q2 14.6 1.6 12.2Q2 9.8 14.6 10.2L14.7 5.4Q14.8 3.2 16 3Z\" fill=\"#5f6f52\" stroke=\"#2b3424\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M15.1 16.4A0.9 2 0 1 0 16.9 16.4A0.9 2 0 1 0 15.1 16.4Z\" fill=\"rgba(255,255,255,0.75)\"/><path d=\"M11.4 2.6H20.6\" stroke=\"#2b3424\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><path d=\"M16 23.6V27.4\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
+    template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 3Q17.2 3.2 17.3 5.4L17.4 10.2Q30 9.8 30.4 12.2Q30 14.6 17.4 14.8L16.9 24.6L21.4 24.8Q22.4 25.4 21.6 26.4L16.6 26.8Q16.4 28 16 28.2Q15.6 28 15.4 26.8L10.4 26.4Q9.6 25.4 10.6 24.8L15.1 24.6L14.6 14.8Q2 14.6 1.6 12.2Q2 9.8 14.6 10.2L14.7 5.4Q14.8 3.2 16 3Z\" stroke-width=\"2.5\"/><path d=\"M11.4 2.6H20.6\" stroke-width=\"2.2\" fill=\"none\"/></g><path d=\"M16 3Q17.2 3.2 17.3 5.4L17.4 10.2Q30 9.8 30.4 12.2Q30 14.6 17.4 14.8L16.9 24.6L21.4 24.8Q22.4 25.4 21.6 26.4L16.6 26.8Q16.4 28 16 28.2Q15.6 28 15.4 26.8L10.4 26.4Q9.6 25.4 10.6 24.8L15.1 24.6L14.6 14.8Q2 14.6 1.6 12.2Q2 9.8 14.6 10.2L14.7 5.4Q14.8 3.2 16 3Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M15.1 16.4A0.9 2 0 1 0 16.9 16.4A0.9 2 0 1 0 15.1 16.4Z\" fill=\"rgba(255,255,255,0.75)\"/><path d=\"M11.4 2.6H20.6\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><path d=\"M16 23.6V27.4\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>",
+  },
+  {
     key: 'uav',
     label: "Fixed-wing drone (UAV)",
     group: "Drones and other",
@@ -316,6 +381,32 @@ export const AIRCRAFT_ICON_LIST: AircraftIcon[] = [
     template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M8.49 9.91L22.09 23.51L23.51 22.09L9.91 8.49Z\" stroke-width=\"2.5\"/><path d=\"M22.09 8.49L8.49 22.09L9.91 23.51L23.51 9.91Z\" stroke-width=\"2.5\"/><path d=\"M12.8 13.2Q12.8 11.6 14.4 11.6H17.6Q19.2 11.6 19.2 13.2V18.8Q19.2 20.4 17.6 20.4H14.4Q12.8 20.4 12.8 18.8Z\" stroke-width=\"2.5\"/><circle cx=\"8.6\" cy=\"8.6\" r=\"4.4\" stroke-width=\"2.2\"/><circle cx=\"23.4\" cy=\"8.6\" r=\"4.4\" stroke-width=\"2.2\"/><circle cx=\"8.6\" cy=\"23.4\" r=\"4.4\" stroke-width=\"2.2\"/><circle cx=\"23.4\" cy=\"23.4\" r=\"4.4\" stroke-width=\"2.2\"/></g><path d=\"M8.49 9.91L22.09 23.51L23.51 22.09L9.91 8.49Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M22.09 8.49L8.49 22.09L9.91 23.51L23.51 9.91Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M12.8 13.2Q12.8 11.6 14.4 11.6H17.6Q19.2 11.6 19.2 13.2V18.8Q19.2 20.4 17.6 20.4H14.4Q12.8 20.4 12.8 18.8Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"8.6\" cy=\"8.6\" r=\"4.4\" fill=\"rgba(255,255,255,0.4)\" stroke=\"{{stroke}}\" stroke-width=\"1.1\"/><circle cx=\"23.4\" cy=\"8.6\" r=\"4.4\" fill=\"rgba(255,255,255,0.4)\" stroke=\"{{stroke}}\" stroke-width=\"1.1\"/><circle cx=\"8.6\" cy=\"23.4\" r=\"4.4\" fill=\"rgba(255,255,255,0.4)\" stroke=\"{{stroke}}\" stroke-width=\"1.1\"/><circle cx=\"23.4\" cy=\"23.4\" r=\"4.4\" fill=\"rgba(255,255,255,0.4)\" stroke=\"{{stroke}}\" stroke-width=\"1.1\"/><path d=\"M14.6 14.4L16 12.6L17.4 14.4Z\" fill=\"rgba(255,255,255,0.9)\"/></svg>",
   },
   {
+    key: 'evtol',
+    label: "Air taxi (eVTOL)",
+    group: "Drones and other",
+    color: '#ae3ec9',
+    rotate: true,
+    scale: 0.6,
+    span: 26,
+    balloon: false,
+    adsb: [],
+    svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 5Q17.6 5.2 17.6 8.4L17.6 11L28.4 11Q29 11 29 11.6L29 12.6Q29 13.2 28.4 13.2L17.5 13.4L17.1 24L22.4 24.2Q23 24.4 23 25Q23 25.6 22.4 25.6L16.7 26Q16.4 27.4 16 27.6Q15.6 27.4 15.3 26L9.6 25.6Q9 25.6 9 25Q9 24.4 9.6 24.2L14.9 24L14.5 13.4L3.6 13.2Q3 13.2 3 12.6L3 11.6Q3 11 3.6 11L14.4 11L14.4 8.4Q14.4 5.2 16 5Z\" stroke-width=\"2.5\"/></g><path d=\"M16 5Q17.6 5.2 17.6 8.4L17.6 11L28.4 11Q29 11 29 11.6L29 12.6Q29 13.2 28.4 13.2L17.5 13.4L17.1 24L22.4 24.2Q23 24.4 23 25Q23 25.6 22.4 25.6L16.7 26Q16.4 27.4 16 27.6Q15.6 27.4 15.3 26L9.6 25.6Q9 25.6 9 25Q9 24.4 9.6 24.2L14.9 24L14.5 13.4L3.6 13.2Q3 13.2 3 12.6L3 11.6Q3 11 3.6 11L14.4 11L14.4 8.4Q14.4 5.2 16 5Z\" fill=\"#ae3ec9\" stroke=\"#5f1a70\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.8 6.7Q16 5.3 17.2 6.7L16.9 7.4Q16 6.6 15.1 7.4Z\" fill=\"#5f1a70\" opacity=\"0.85\"/><circle cx=\"21.6\" cy=\"12.1\" r=\"2.4\" fill=\"rgba(255,255,255,0.35)\" stroke=\"#5f1a70\" stroke-width=\"0.8\"/><circle cx=\"27\" cy=\"12.1\" r=\"2.4\" fill=\"rgba(255,255,255,0.35)\" stroke=\"#5f1a70\" stroke-width=\"0.8\"/><circle cx=\"10.4\" cy=\"12.1\" r=\"2.4\" fill=\"rgba(255,255,255,0.35)\" stroke=\"#5f1a70\" stroke-width=\"0.8\"/><circle cx=\"5\" cy=\"12.1\" r=\"2.4\" fill=\"rgba(255,255,255,0.35)\" stroke=\"#5f1a70\" stroke-width=\"0.8\"/><circle cx=\"21\" cy=\"24.9\" r=\"2.4\" fill=\"rgba(255,255,255,0.35)\" stroke=\"#5f1a70\" stroke-width=\"0.8\"/><circle cx=\"11\" cy=\"24.9\" r=\"2.4\" fill=\"rgba(255,255,255,0.35)\" stroke=\"#5f1a70\" stroke-width=\"0.8\"/></svg>",
+    template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 5Q17.6 5.2 17.6 8.4L17.6 11L28.4 11Q29 11 29 11.6L29 12.6Q29 13.2 28.4 13.2L17.5 13.4L17.1 24L22.4 24.2Q23 24.4 23 25Q23 25.6 22.4 25.6L16.7 26Q16.4 27.4 16 27.6Q15.6 27.4 15.3 26L9.6 25.6Q9 25.6 9 25Q9 24.4 9.6 24.2L14.9 24L14.5 13.4L3.6 13.2Q3 13.2 3 12.6L3 11.6Q3 11 3.6 11L14.4 11L14.4 8.4Q14.4 5.2 16 5Z\" stroke-width=\"2.5\"/></g><path d=\"M16 5Q17.6 5.2 17.6 8.4L17.6 11L28.4 11Q29 11 29 11.6L29 12.6Q29 13.2 28.4 13.2L17.5 13.4L17.1 24L22.4 24.2Q23 24.4 23 25Q23 25.6 22.4 25.6L16.7 26Q16.4 27.4 16 27.6Q15.6 27.4 15.3 26L9.6 25.6Q9 25.6 9 25Q9 24.4 9.6 24.2L14.9 24L14.5 13.4L3.6 13.2Q3 13.2 3 12.6L3 11.6Q3 11 3.6 11L14.4 11L14.4 8.4Q14.4 5.2 16 5Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.8 6.7Q16 5.3 17.2 6.7L16.9 7.4Q16 6.6 15.1 7.4Z\" fill=\"{{stroke}}\" opacity=\"0.85\"/><circle cx=\"21.6\" cy=\"12.1\" r=\"2.4\" fill=\"rgba(255,255,255,0.35)\" stroke=\"{{stroke}}\" stroke-width=\"0.8\"/><circle cx=\"27\" cy=\"12.1\" r=\"2.4\" fill=\"rgba(255,255,255,0.35)\" stroke=\"{{stroke}}\" stroke-width=\"0.8\"/><circle cx=\"10.4\" cy=\"12.1\" r=\"2.4\" fill=\"rgba(255,255,255,0.35)\" stroke=\"{{stroke}}\" stroke-width=\"0.8\"/><circle cx=\"5\" cy=\"12.1\" r=\"2.4\" fill=\"rgba(255,255,255,0.35)\" stroke=\"{{stroke}}\" stroke-width=\"0.8\"/><circle cx=\"21\" cy=\"24.9\" r=\"2.4\" fill=\"rgba(255,255,255,0.35)\" stroke=\"{{stroke}}\" stroke-width=\"0.8\"/><circle cx=\"11\" cy=\"24.9\" r=\"2.4\" fill=\"rgba(255,255,255,0.35)\" stroke=\"{{stroke}}\" stroke-width=\"0.8\"/></svg>",
+  },
+  {
+    key: 'hot-air-balloon',
+    label: "Hot air balloon",
+    group: "Drones and other",
+    color: '#f03e3e',
+    rotate: false,
+    scale: 0.75,
+    span: 20,
+    balloon: false,
+    adsb: ["B2"],
+    svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M6 15A10 10 0 1 0 26 15A10 10 0 1 0 6 15Z\" stroke-width=\"2.5\"/><rect x=\"14.2\" y=\"26\" width=\"3.6\" height=\"3.4\" rx=\"0.6\" stroke-width=\"1.2\"/></g><path d=\"M6 15A10 10 0 1 0 26 15A10 10 0 1 0 6 15Z\" fill=\"#f03e3e\" stroke=\"#7a1d1d\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M16 15L25.45 15A9.45 9.45 0 0 1 22.68 21.68Z\" fill=\"#fcc419\"/><path d=\"M16 15L16 24.45A9.45 9.45 0 0 1 9.32 21.68Z\" fill=\"#fcc419\"/><path d=\"M16 15L6.55 15A9.45 9.45 0 0 1 9.32 8.32Z\" fill=\"#fcc419\"/><path d=\"M16 15L16 5.55A9.45 9.45 0 0 1 22.68 8.32Z\" fill=\"#fcc419\"/><circle cx=\"16\" cy=\"15\" r=\"2.6\" fill=\"#f8f9fa\" stroke=\"#7a1d1d\" stroke-width=\"0.8\"/><path d=\"M10.6 10.2Q12.6 7.6 15.6 6.8\" stroke=\"rgba(255,255,255,0.6)\" stroke-width=\"1.2\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"14.2\" y=\"26\" width=\"3.6\" height=\"3.4\" rx=\"0.6\" fill=\"#a9763f\" stroke=\"#5c3b17\" stroke-width=\"0.7\"/></svg>",
+    template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M6 15A10 10 0 1 0 26 15A10 10 0 1 0 6 15Z\" stroke-width=\"2.5\"/><rect x=\"14.2\" y=\"26\" width=\"3.6\" height=\"3.4\" rx=\"0.6\" stroke-width=\"1.2\"/></g><path d=\"M6 15A10 10 0 1 0 26 15A10 10 0 1 0 6 15Z\" fill=\"#f03e3e\" stroke=\"#7a1d1d\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M16 15L25.45 15A9.45 9.45 0 0 1 22.68 21.68Z\" fill=\"#fcc419\"/><path d=\"M16 15L16 24.45A9.45 9.45 0 0 1 9.32 21.68Z\" fill=\"#fcc419\"/><path d=\"M16 15L6.55 15A9.45 9.45 0 0 1 9.32 8.32Z\" fill=\"#fcc419\"/><path d=\"M16 15L16 5.55A9.45 9.45 0 0 1 22.68 8.32Z\" fill=\"#fcc419\"/><circle cx=\"16\" cy=\"15\" r=\"2.6\" fill=\"#f8f9fa\" stroke=\"#7a1d1d\" stroke-width=\"0.8\"/><path d=\"M10.6 10.2Q12.6 7.6 15.6 6.8\" stroke=\"rgba(255,255,255,0.6)\" stroke-width=\"1.2\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"14.2\" y=\"26\" width=\"3.6\" height=\"3.4\" rx=\"0.6\" fill=\"#a9763f\" stroke=\"#5c3b17\" stroke-width=\"0.7\"/></svg>",
+  },
+  {
     key: 'airship',
     label: "Airship or blimp",
     group: "Drones and other",
@@ -324,7 +415,7 @@ export const AIRCRAFT_ICON_LIST: AircraftIcon[] = [
     scale: 0.9,
     span: 15.2,
     balloon: false,
-    adsb: ["B2"],
+    adsb: [],
     svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 23L19 23.8L23.6 28.4L23.6 29.8L18.6 28.4L16 28.6L13.4 28.4L8.4 29.8L8.4 28.4L13 23.8Z\" stroke-width=\"2.5\"/><path d=\"M10.6 15A5.4 13 0 1 0 21.4 15A5.4 13 0 1 0 10.6 15Z\" stroke-width=\"2.5\"/></g><path d=\"M16 23L19 23.8L23.6 28.4L23.6 29.8L18.6 28.4L16 28.6L13.4 28.4L8.4 29.8L8.4 28.4L13 23.8Z\" fill=\"#adb5bd\" stroke=\"#495057\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M10.6 15A5.4 13 0 1 0 21.4 15A5.4 13 0 1 0 10.6 15Z\" fill=\"#adb5bd\" stroke=\"#495057\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"12.4\" width=\"2\" height=\"5.6\" rx=\"1\" fill=\"rgba(0,0,0,0.3)\"/><path d=\"M13 6.4Q16 5 19 6.4\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
     template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 23L19 23.8L23.6 28.4L23.6 29.8L18.6 28.4L16 28.6L13.4 28.4L8.4 29.8L8.4 28.4L13 23.8Z\" stroke-width=\"2.5\"/><path d=\"M10.6 15A5.4 13 0 1 0 21.4 15A5.4 13 0 1 0 10.6 15Z\" stroke-width=\"2.5\"/></g><path d=\"M16 23L19 23.8L23.6 28.4L23.6 29.8L18.6 28.4L16 28.6L13.4 28.4L8.4 29.8L8.4 28.4L13 23.8Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M10.6 15A5.4 13 0 1 0 21.4 15A5.4 13 0 1 0 10.6 15Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"12.4\" width=\"2\" height=\"5.6\" rx=\"1\" fill=\"rgba(0,0,0,0.3)\"/><path d=\"M13 6.4Q16 5 19 6.4\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
   },
@@ -353,6 +444,45 @@ export const AIRCRAFT_ICON_LIST: AircraftIcon[] = [
     adsb: [],
     svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 1.4Q17.7 1.6 17.8 4.6L17.8 11.2L28.4 17.6Q29.3 18.1 28.9 19L17.8 16.8L17.7 24.4L22.6 27.6Q23 28.1 22.6 28.7L17.3 28Q16.9 30.4 16 30.6Q15.1 30.4 14.7 28L9.4 28.7Q9 28.1 9.4 27.6L14.3 24.4L14.2 16.8L3.1 19Q2.7 18.1 3.6 17.6L14.2 11.2L14.2 4.6Q14.3 1.6 16 1.4Z\" stroke-width=\"2.5\"/></g><path d=\"M16 1.4Q17.7 1.6 17.8 4.6L17.8 11.2L28.4 17.6Q29.3 18.1 28.9 19L17.8 16.8L17.7 24.4L22.6 27.6Q23 28.1 22.6 28.7L17.3 28Q16.9 30.4 16 30.6Q15.1 30.4 14.7 28L9.4 28.7Q9 28.1 9.4 27.6L14.3 24.4L14.2 16.8L3.1 19Q2.7 18.1 3.6 17.6L14.2 11.2L14.2 4.6Q14.3 1.6 16 1.4Z\" fill=\"#8c96a3\" stroke=\"#454d57\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.8 4.1Q16 2.7 17.2 4.1L16.9 4.8Q16 4 15.1 4.8Z\" fill=\"#454d57\" opacity=\"0.85\"/><path d=\"M16 6.4V23\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M16 25V30\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.1\" stroke-linecap=\"round\"/></svg>",
     template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 1.4Q17.7 1.6 17.8 4.6L17.8 11.2L28.4 17.6Q29.3 18.1 28.9 19L17.8 16.8L17.7 24.4L22.6 27.6Q23 28.1 22.6 28.7L17.3 28Q16.9 30.4 16 30.6Q15.1 30.4 14.7 28L9.4 28.7Q9 28.1 9.4 27.6L14.3 24.4L14.2 16.8L3.1 19Q2.7 18.1 3.6 17.6L14.2 11.2L14.2 4.6Q14.3 1.6 16 1.4Z\" stroke-width=\"2.5\"/></g><path d=\"M16 1.4Q17.7 1.6 17.8 4.6L17.8 11.2L28.4 17.6Q29.3 18.1 28.9 19L17.8 16.8L17.7 24.4L22.6 27.6Q23 28.1 22.6 28.7L17.3 28Q16.9 30.4 16 30.6Q15.1 30.4 14.7 28L9.4 28.7Q9 28.1 9.4 27.6L14.3 24.4L14.2 16.8L3.1 19Q2.7 18.1 3.6 17.6L14.2 11.2L14.2 4.6Q14.3 1.6 16 1.4Z\" fill=\"{{fill}}\" stroke=\"{{stroke}}\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M14.8 4.1Q16 2.7 17.2 4.1L16.9 4.8Q16 4 15.1 4.8Z\" fill=\"{{stroke}}\" opacity=\"0.85\"/><path d=\"M16 6.4V23\" stroke=\"rgba(255,255,255,0.55)\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M16 25V30\" stroke=\"rgba(255,255,255,0.9)\" stroke-width=\"1.1\" stroke-linecap=\"round\"/></svg>",
+  },
+  {
+    key: 'ufo',
+    label: "UFO (saucer)",
+    group: "Just for fun",
+    color: '#adb5bd',
+    rotate: false,
+    scale: 0.8,
+    span: 22,
+    balloon: false,
+    adsb: [],
+    svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M5 16A11 11 0 1 0 27 16A11 11 0 1 0 5 16Z\" stroke-width=\"2.5\"/></g><path d=\"M5 16A11 11 0 1 0 27 16A11 11 0 1 0 5 16Z\" fill=\"#ced4da\" stroke=\"#343a40\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"16\" cy=\"16\" r=\"8\" fill=\"none\" stroke=\"#868e96\" stroke-width=\"0.8\"/><circle cx=\"24.78\" cy=\"19.64\" r=\"1.05\" fill=\"#ffd43b\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"19.64\" cy=\"24.78\" r=\"1.05\" fill=\"#3bc9db\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"12.36\" cy=\"24.78\" r=\"1.05\" fill=\"#ffd43b\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"7.22\" cy=\"19.64\" r=\"1.05\" fill=\"#3bc9db\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"7.22\" cy=\"12.36\" r=\"1.05\" fill=\"#ffd43b\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"12.36\" cy=\"7.22\" r=\"1.05\" fill=\"#3bc9db\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"19.64\" cy=\"7.22\" r=\"1.05\" fill=\"#ffd43b\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"24.78\" cy=\"12.36\" r=\"1.05\" fill=\"#3bc9db\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"16\" cy=\"16\" r=\"5\" fill=\"#69db7c\" stroke=\"#2b8a3e\" stroke-width=\"0.9\"/><path d=\"M13.6 14.2Q14.6 12.4 16.6 12.2\" stroke=\"rgba(255,255,255,0.85)\" stroke-width=\"1.1\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M5 16A11 11 0 1 0 27 16A11 11 0 1 0 5 16Z\" stroke-width=\"2.5\"/></g><path d=\"M5 16A11 11 0 1 0 27 16A11 11 0 1 0 5 16Z\" fill=\"#ced4da\" stroke=\"#343a40\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><circle cx=\"16\" cy=\"16\" r=\"8\" fill=\"none\" stroke=\"#868e96\" stroke-width=\"0.8\"/><circle cx=\"24.78\" cy=\"19.64\" r=\"1.05\" fill=\"#ffd43b\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"19.64\" cy=\"24.78\" r=\"1.05\" fill=\"#3bc9db\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"12.36\" cy=\"24.78\" r=\"1.05\" fill=\"#ffd43b\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"7.22\" cy=\"19.64\" r=\"1.05\" fill=\"#3bc9db\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"7.22\" cy=\"12.36\" r=\"1.05\" fill=\"#ffd43b\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"12.36\" cy=\"7.22\" r=\"1.05\" fill=\"#3bc9db\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"19.64\" cy=\"7.22\" r=\"1.05\" fill=\"#ffd43b\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"24.78\" cy=\"12.36\" r=\"1.05\" fill=\"#3bc9db\" stroke=\"#343a40\" stroke-width=\"0.4\"/><circle cx=\"16\" cy=\"16\" r=\"5\" fill=\"#69db7c\" stroke=\"#2b8a3e\" stroke-width=\"0.9\"/><path d=\"M13.6 14.2Q14.6 12.4 16.6 12.2\" stroke=\"rgba(255,255,255,0.85)\" stroke-width=\"1.1\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+  },
+  {
+    key: 'ufo-triangle',
+    label: "UFO (black triangle)",
+    group: "Just for fun",
+    color: '#343a40',
+    rotate: true,
+    scale: 0.85,
+    span: 27,
+    balloon: false,
+    adsb: [],
+    svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 3.4Q16.9 3.4 17.4 4.3L28.8 25.6Q29.5 27.2 27.8 27.4H4.2Q2.5 27.2 3.2 25.6L14.6 4.3Q15.1 3.4 16 3.4Z\" stroke-width=\"2.5\"/></g><path d=\"M16 3.4Q16.9 3.4 17.4 4.3L28.8 25.6Q29.5 27.2 27.8 27.4H4.2Q2.5 27.2 3.2 25.6L14.6 4.3Q15.1 3.4 16 3.4Z\" fill=\"#343a40\" stroke=\"#0b0d0f\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M16 7.6L25.2 24.6H6.8Z\" fill=\"none\" stroke=\"#495057\" stroke-width=\"0.8\"/><circle cx=\"16\" cy=\"6.4\" r=\"1.6\" fill=\"#fff3bf\" stroke=\"#fab005\" stroke-width=\"0.6\"/><circle cx=\"27\" cy=\"25.8\" r=\"1.6\" fill=\"#fff3bf\" stroke=\"#fab005\" stroke-width=\"0.6\"/><circle cx=\"5\" cy=\"25.8\" r=\"1.6\" fill=\"#fff3bf\" stroke=\"#fab005\" stroke-width=\"0.6\"/><circle cx=\"16\" cy=\"19.4\" r=\"2.2\" fill=\"#ff6b6b\" stroke=\"#c92a2a\" stroke-width=\"0.6\"/></svg>",
+    template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M16 3.4Q16.9 3.4 17.4 4.3L28.8 25.6Q29.5 27.2 27.8 27.4H4.2Q2.5 27.2 3.2 25.6L14.6 4.3Q15.1 3.4 16 3.4Z\" stroke-width=\"2.5\"/></g><path d=\"M16 3.4Q16.9 3.4 17.4 4.3L28.8 25.6Q29.5 27.2 27.8 27.4H4.2Q2.5 27.2 3.2 25.6L14.6 4.3Q15.1 3.4 16 3.4Z\" fill=\"#343a40\" stroke=\"#0b0d0f\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M16 7.6L25.2 24.6H6.8Z\" fill=\"none\" stroke=\"#495057\" stroke-width=\"0.8\"/><circle cx=\"16\" cy=\"6.4\" r=\"1.6\" fill=\"#fff3bf\" stroke=\"#fab005\" stroke-width=\"0.6\"/><circle cx=\"27\" cy=\"25.8\" r=\"1.6\" fill=\"#fff3bf\" stroke=\"#fab005\" stroke-width=\"0.6\"/><circle cx=\"5\" cy=\"25.8\" r=\"1.6\" fill=\"#fff3bf\" stroke=\"#fab005\" stroke-width=\"0.6\"/><circle cx=\"16\" cy=\"19.4\" r=\"2.2\" fill=\"#ff6b6b\" stroke=\"#c92a2a\" stroke-width=\"0.6\"/></svg>",
+  },
+  {
+    key: 'santa',
+    label: "Santa Claus (Christmas Eve)",
+    group: "Just for fun",
+    color: '#e03131',
+    rotate: true,
+    scale: 1,
+    span: 10,
+    balloon: false,
+    adsb: [],
+    svg: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M14.75 5A1.25 2 0 1 0 17.25 5A1.25 2 0 1 0 14.75 5Z\" stroke-width=\"2.5\"/><path d=\"M11.95 10.6A1.25 2 0 1 0 14.45 10.6A1.25 2 0 1 0 11.95 10.6Z\" stroke-width=\"2.5\"/><path d=\"M17.55 10.6A1.25 2 0 1 0 20.05 10.6A1.25 2 0 1 0 17.55 10.6Z\" stroke-width=\"2.5\"/><path d=\"M11.95 16A1.25 2 0 1 0 14.45 16A1.25 2 0 1 0 11.95 16Z\" stroke-width=\"2.5\"/><path d=\"M17.55 16A1.25 2 0 1 0 20.05 16A1.25 2 0 1 0 17.55 16Z\" stroke-width=\"2.5\"/><path d=\"M11 22.4Q11 20.4 13 20.4H19Q21 20.4 21 22.4V28.6Q21 30.6 19 30.6H13Q11 30.6 11 28.6Z\" stroke-width=\"2.5\"/><path d=\"M10.2 20.6V29.4Q10.2 31.2 11.8 31.2M21.8 20.6V29.4Q21.8 31.2 20.2 31.2\" stroke-width=\"1.2\" fill=\"none\"/></g><path d=\"M14.75 5A1.25 2 0 1 0 17.25 5A1.25 2 0 1 0 14.75 5Z\" fill=\"#9c6b3c\" stroke=\"#4a2f15\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M11.95 10.6A1.25 2 0 1 0 14.45 10.6A1.25 2 0 1 0 11.95 10.6Z\" fill=\"#9c6b3c\" stroke=\"#4a2f15\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M17.55 10.6A1.25 2 0 1 0 20.05 10.6A1.25 2 0 1 0 17.55 10.6Z\" fill=\"#9c6b3c\" stroke=\"#4a2f15\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M11.95 16A1.25 2 0 1 0 14.45 16A1.25 2 0 1 0 11.95 16Z\" fill=\"#9c6b3c\" stroke=\"#4a2f15\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M17.55 16A1.25 2 0 1 0 20.05 16A1.25 2 0 1 0 17.55 16Z\" fill=\"#9c6b3c\" stroke=\"#4a2f15\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M11 22.4Q11 20.4 13 20.4H19Q21 20.4 21 22.4V28.6Q21 30.6 19 30.6H13Q11 30.6 11 28.6Z\" fill=\"#e03131\" stroke=\"#7a1515\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M15.5 3.5L14.3 2.5M16.5 3.5L17.7 2.5\" stroke=\"#6b4422\" stroke-width=\"0.65\" stroke-linecap=\"round\"/><path d=\"M12.7 9.1L11.5 8.1M13.7 9.1L14.9 8.1\" stroke=\"#6b4422\" stroke-width=\"0.65\" stroke-linecap=\"round\"/><path d=\"M18.3 9.1L17.1 8.1M19.3 9.1L20.5 8.1\" stroke=\"#6b4422\" stroke-width=\"0.65\" stroke-linecap=\"round\"/><path d=\"M12.7 14.5L11.5 13.5M13.7 14.5L14.9 13.5\" stroke=\"#6b4422\" stroke-width=\"0.65\" stroke-linecap=\"round\"/><path d=\"M18.3 14.5L17.1 13.5M19.3 14.5L20.5 13.5\" stroke=\"#6b4422\" stroke-width=\"0.65\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"2.6\" r=\"0.9\" fill=\"#ff2a2a\" stroke=\"#ffe3e3\" stroke-width=\"0.3\"/><path d=\"M13.4 20.4L13.2 18.2M18.6 20.4L18.8 18.2M13.2 14.2V12.8M18.8 14.2V12.8M13.8 8.8L15 7.4M18.2 8.8L17 7.4\" stroke=\"#fcc419\" stroke-width=\"0.6\" stroke-linecap=\"round\"/><path d=\"M10.2 20.6V29.4Q10.2 31.2 11.8 31.2M21.8 20.6V29.4Q21.8 31.2 20.2 31.2\" stroke=\"#fcc419\" stroke-width=\"0.9\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"27.6\" r=\"2.3\" fill=\"#a9763f\" stroke=\"#5c3b17\" stroke-width=\"0.6\"/><path d=\"M13.9 22.6Q16 25.6 18.1 22.6Q16 23.6 13.9 22.6Z\" fill=\"#f8f9fa\"/><circle cx=\"16\" cy=\"23.8\" r=\"2\" fill=\"#c92a2a\" stroke=\"#f8f9fa\" stroke-width=\"0.5\"/><circle cx=\"16.9\" cy=\"25.1\" r=\"0.85\" fill=\"#f8f9fa\"/></svg>",
+    template: "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><g fill=\"#fff\" stroke=\"#fff\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\"0.92\"><path d=\"M14.75 5A1.25 2 0 1 0 17.25 5A1.25 2 0 1 0 14.75 5Z\" stroke-width=\"2.5\"/><path d=\"M11.95 10.6A1.25 2 0 1 0 14.45 10.6A1.25 2 0 1 0 11.95 10.6Z\" stroke-width=\"2.5\"/><path d=\"M17.55 10.6A1.25 2 0 1 0 20.05 10.6A1.25 2 0 1 0 17.55 10.6Z\" stroke-width=\"2.5\"/><path d=\"M11.95 16A1.25 2 0 1 0 14.45 16A1.25 2 0 1 0 11.95 16Z\" stroke-width=\"2.5\"/><path d=\"M17.55 16A1.25 2 0 1 0 20.05 16A1.25 2 0 1 0 17.55 16Z\" stroke-width=\"2.5\"/><path d=\"M11 22.4Q11 20.4 13 20.4H19Q21 20.4 21 22.4V28.6Q21 30.6 19 30.6H13Q11 30.6 11 28.6Z\" stroke-width=\"2.5\"/><path d=\"M10.2 20.6V29.4Q10.2 31.2 11.8 31.2M21.8 20.6V29.4Q21.8 31.2 20.2 31.2\" stroke-width=\"1.2\" fill=\"none\"/></g><path d=\"M14.75 5A1.25 2 0 1 0 17.25 5A1.25 2 0 1 0 14.75 5Z\" fill=\"#9c6b3c\" stroke=\"#4a2f15\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M11.95 10.6A1.25 2 0 1 0 14.45 10.6A1.25 2 0 1 0 11.95 10.6Z\" fill=\"#9c6b3c\" stroke=\"#4a2f15\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M17.55 10.6A1.25 2 0 1 0 20.05 10.6A1.25 2 0 1 0 17.55 10.6Z\" fill=\"#9c6b3c\" stroke=\"#4a2f15\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M11.95 16A1.25 2 0 1 0 14.45 16A1.25 2 0 1 0 11.95 16Z\" fill=\"#9c6b3c\" stroke=\"#4a2f15\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M17.55 16A1.25 2 0 1 0 20.05 16A1.25 2 0 1 0 17.55 16Z\" fill=\"#9c6b3c\" stroke=\"#4a2f15\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M11 22.4Q11 20.4 13 20.4H19Q21 20.4 21 22.4V28.6Q21 30.6 19 30.6H13Q11 30.6 11 28.6Z\" fill=\"#e03131\" stroke=\"#7a1515\" stroke-width=\"1.1\" stroke-linejoin=\"round\"/><path d=\"M15.5 3.5L14.3 2.5M16.5 3.5L17.7 2.5\" stroke=\"#6b4422\" stroke-width=\"0.65\" stroke-linecap=\"round\"/><path d=\"M12.7 9.1L11.5 8.1M13.7 9.1L14.9 8.1\" stroke=\"#6b4422\" stroke-width=\"0.65\" stroke-linecap=\"round\"/><path d=\"M18.3 9.1L17.1 8.1M19.3 9.1L20.5 8.1\" stroke=\"#6b4422\" stroke-width=\"0.65\" stroke-linecap=\"round\"/><path d=\"M12.7 14.5L11.5 13.5M13.7 14.5L14.9 13.5\" stroke=\"#6b4422\" stroke-width=\"0.65\" stroke-linecap=\"round\"/><path d=\"M18.3 14.5L17.1 13.5M19.3 14.5L20.5 13.5\" stroke=\"#6b4422\" stroke-width=\"0.65\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"2.6\" r=\"0.9\" fill=\"#ff2a2a\" stroke=\"#ffe3e3\" stroke-width=\"0.3\"/><path d=\"M13.4 20.4L13.2 18.2M18.6 20.4L18.8 18.2M13.2 14.2V12.8M18.8 14.2V12.8M13.8 8.8L15 7.4M18.2 8.8L17 7.4\" stroke=\"#fcc419\" stroke-width=\"0.6\" stroke-linecap=\"round\"/><path d=\"M10.2 20.6V29.4Q10.2 31.2 11.8 31.2M21.8 20.6V29.4Q21.8 31.2 20.2 31.2\" stroke=\"#fcc419\" stroke-width=\"0.9\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"27.6\" r=\"2.3\" fill=\"#a9763f\" stroke=\"#5c3b17\" stroke-width=\"0.6\"/><path d=\"M13.9 22.6Q16 25.6 18.1 22.6Q16 23.6 13.9 22.6Z\" fill=\"#f8f9fa\"/><circle cx=\"16\" cy=\"23.8\" r=\"2\" fill=\"#c92a2a\" stroke=\"#f8f9fa\" stroke-width=\"0.5\"/><circle cx=\"16.9\" cy=\"25.1\" r=\"0.85\" fill=\"#f8f9fa\"/></svg>",
   },
   {
     key: 'balloon',
@@ -432,8 +562,6 @@ const DOC8643_LIST: Record<string, string> = {
     'B734 B735 B736 B737 B738 B739 B752 B753 BA11 BCS1 BCS3 BER2 C1 C919 CKUO CNBR DC91 DC92 DC93 DC94 DC95 E390 E737 F5SA ' +
     'IL28 J328 JH7 KAAN KF21 M55 MC23 MD81 MD82 MD83 MD87 MD88 MD90 METR MT2 P8 R721 R722 S3 T154 T204 T22M T334 T4 ' +
     'T5YY TU16 TU22 VAUT WB57 WHKN X55 XB1 Y141 YK28 YK38 YK40 YK42 YURO ',
-  'airship':
-    'BALL SHIP ',
   'bizjet':
     'A37 A700 ARES ASTR ATG1 BD10 BD5J BE40 BE4W BUC C101 C22J C25A C25B C25C C25M C500 C501 C510 C525 C526 C550 C551 C55B ' +
     'C560 C56X C650 C680 C68A C700 C750 CAJ CL30 CL35 CL41 CL60 COZJ DJET E50P E530 E545 E550 E55P EA40 EA50 ELIT EM10 EVIC ' +
@@ -442,6 +570,8 @@ const DOC8643_LIST: Record<string, string> = {
     'LEOP LJ23 LJ24 LJ25 LJ28 LJ31 LJ35 LJ40 LJ45 LJ55 LJ60 LJ70 LJ75 LJ85 M15 M17 M326 ME62 MH02 MS76 MU30 PA47 PC24 PRM1 ' +
     'PRTS Q58 S200 S211 S401 S601 S716 SATA SF50 SJ30 SJET SP33 SWFT T1 T2 T37 TJET TS11 TS1J TZRV VAMP VANT WW23 WW24 ' +
     'YK30 ',
+  'evtol':
+    'JAS4 ',
   'fighter':
     'A10 A4 AJET AMX BER4 BT7 ETAR EUFI F1 F104 F106 F111 F117 F14 F15 F16 F16X F18H F18S F2 F22 F35 F4 F5 ' +
     'F8 F86 FC1 G2GL G4SG GFLY HAR HAWK HUNT I22 J10 J20 J8A J8B JAGR JL9 JSQA K50 K8 KFIR L15 L159 L39 L59 ' +
@@ -464,6 +594,8 @@ const DOC8643_LIST: Record<string, string> = {
     'MD60 MI10 MI14 MI2 MI26 MI34 MI38 MI4 MI6 MI8 NA40 NH90 OH1 PHIL PSW4 PUMA R22 R4 R44 R66 RMOU RP1 RVAL S274 ' +
     'S278 S285 S330 S360 S434 S51 S52 S55P S55T S58P S58T S61 S61R S62 S64 S65C S76 S92 S97 SB1 SCOR SCOU SH09 SH4 ' +
     'SURN SYCA UH1 UH12 UH1Y UHEL ULTS V500 W3 WASP WESX WG30 WZ10 X2 X3 X49 YNHL ZA6 ZEFR ',
+  'hot-air-balloon':
+    'BALL SHIP ',
   'light':
     'A1 A122 A16 A19 A21 A210 A211 A22 A223 A23 A27 A270 A29 A31 A33 A35 A504 A660 A890 A9 A900 A910 AA1 AA5 ' +
     'AAT3 AAT4 AB11 AB15 AB18 AB95 AC11 AC4 AC5A ACAR ACED ACPL ACR2 ACRO ACSR AD20 ADVE AEA1 AERK AFOX AG02 AG04 AG10 AG14 ' +
@@ -562,7 +694,7 @@ const DOC8643_LIST: Record<string, string> = {
     'L6 LA25 LA4 LA8 LN3 MARS MRMD OMSD OR10 OR12 P136 PETR PONY PVTR R2 RC3 S107 S12 S202 S38 S39 S400 SA20 SAND ' +
     'SEAT SEAW SEST SH5 SHAK SHEA SKIF SKIM SMAX SRAY SREY SSTM TA16 TBEE TEAL TR1 U16 US1 US2 VJ22 WUSH ',
   'tiltrotor':
-    'B609 JAS4 V22 V280 XV15 ',
+    'B609 V22 V280 XV15 ',
   'trijet':
     'DC10 L101 MD11 ',
   'turboprop':
@@ -593,11 +725,11 @@ export interface AircraftTarget {
 }
 
 const Q = 'quad', W = 'widebody', W3 = 'trijet', N = 'airliner', R = 'regional', T = 'turboprop', J = 'bizjet', L = 'light', L2 = 'light-twin', H = 'helicopter', F = 'fighter', M = 'military-transport', D = 'uav';
-const K = 'tanker', E = 'awacs', MH = 'military-helicopter';
+const K = 'tanker', E = 'awacs', MH = 'military-helicopter', JB = 'jumbo', RJ = 'rear-jet';
 
 const TYPE_LIST: Record<string, string> = {
   // Narrow-body twins
-  [N]: 'B731 B732 B733 B734 B735 B736 B737 B738 B739 B37M B38M B39M B3XM A318 A319 A320 A321 A19N A20N A21N B752 B753 B712 B721 B722 MD80 MD81 MD82 MD83 MD87 MD88 MD90 DC93 DC95 C919 MC21 BCS1 BCS3 E295 P8 T204',
+  [N]: 'B731 B732 B733 B734 B735 B736 B737 B738 B739 B37M B38M B39M B3XM A318 A319 A320 A321 A19N A20N A21N B752 B753 C919 MC21 BCS1 BCS3 E295 P8 T204',
   // Wide-body twins
   [W]: 'B762 B763 B764 B772 B773 B77L B77W B778 B779 B77F B788 B789 B78X A306 A30B A310 A332 A333 A337 A338 A339 A359 A35K B76F A33F A3ST',
   // Wide-body three-engine jets
@@ -606,8 +738,12 @@ const TYPE_LIST: Record<string, string> = {
   [K]: 'KC10 KC46 K46 KC30 MRTT A310M C17 C5 C5M B52 B1 E6 E6B K35R K35E KC35 RC35 C135 C141 IL78 Y20 KC39',
   // Airborne radar (rotodome or dorsal antenna)
   [E]: 'E3CF E3TF E3 E767 E737 E7 E2 E2C E2D A50 KJ2 E99 SB2E',
+  // Jumbo jets (747, A380)
+  [JB]: 'B741 B742 B743 B744 B748 B74S B74F BLCF A380 A388 VC25',
+  // Rear-engine airliners
+  [RJ]: 'B712 B721 B722 B727 MD80 MD81 MD82 MD83 MD87 MD88 MD90 DC91 DC92 DC93 DC94 DC95 DC9 T154 IL62 VC10 BA11',
   // Four engines
-  [Q]: 'B741 B742 B743 B744 B748 B74S B74F A342 A343 A345 A346 A380 A388 IL96 IL62 IL76 AN124 A124 AN225 A225 B461 B462 B463 RJ70 RJ85 RJ1H VC10 CONC',
+  [Q]: 'A342 A343 A345 A346 IL96 IL76 AN124 A124 AN225 A225 B461 B462 B463 RJ70 RJ85 RJ1H CONC',
   // Regional jets
   [R]: 'CRJ1 CRJ2 CRJ7 CRJ9 CRJX E135 E145 E35L E170 E175 E190 E195 E290 E75L E75S F70 F100 ARJ2 AJ27 SU95 J328',
   // Turboprop airliners
@@ -615,17 +751,21 @@ const TYPE_LIST: Record<string, string> = {
   // Business jets
   [J]: 'C25A C25B C25C C25M C500 C501 C510 C525 C550 C551 C55B C560 C56X C650 C680 C68A C700 C750 CL30 CL35 CL60 GL5T GL6T GL7T GL8T GLEX GLF2 GLF3 GLF4 GLF5 GLF6 GA5C GA6C GA7C GA8C GALX G150 G280 LJ23 LJ24 LJ25 LJ28 LJ31 LJ35 LJ40 LJ45 LJ55 LJ60 LJ70 LJ75 FA10 FA20 FA50 FA6X FA7X FA8X F900 F2TH H25A H25B H25C HA4T E50P E55P E545 E550 PRM1 EA50 SF50 BE40 BE4W HDJT ASTR WW24 PC24',
   // Light singles (piston and single turboprop)
-  [L]: 'C150 C152 C162 C170 C172 C175 C177 C180 C182 C185 C195 C206 C207 C208 C210 P210 T206 PA18 PA20 PA22 PA24 PA25 PA28 P28A P28B P28R P28T PA32 P32R PA46 PA38 BE33 BE35 BE36 BE23 BE24 M20P M20T M20J DA20 DA40 DV20 SR20 SR22 S22T TBM7 TBM8 TBM9 PC12 PC6T PC9 PC21 PC7 RV4 RV6 RV7 RV8 RV9 RV10 RV12 AA5 GLAS C77R AT3T AT8T AT5T M600 KODI EPIC CH60 G115 G120 PA36 PA11 J3 CUB2 SR21 EVOT T6',
+  [L]: 'C150 C152 C162 C170 C172 C175 C177 C180 C182 C185 C195 C206 C207 C208 C210 P210 T206 PA18 PA20 PA22 PA24 PA25 PA28 P28A P28B P28R P28T PA32 P32R PA46 PA38 BE33 BE35 BE36 BE23 BE24 M20P M20T M20J DA20 DA40 DV20 SR20 SR22 S22T TBM7 TBM8 TBM9 PC12 PC6T PC9 PC21 PC7 RV4 RV6 RV7 RV8 RV9 RV10 RV12 AA5 GLAS C77R AT3T AT8T AT5T M600 KODI EPIC CH60 G115 G120 PA36 PA11 J3 CUB2 SR21 EVOT',
   // Piston and small turboprop twins
   [L2]: 'BE55 BE58 BE60 BE76 BE95 BE9L BE9T BE20 BE30 BE35T PA23 PA27 PA30 PA31 PA34 PA44 PA60 P68 C303 C310 C320 C335 C340 C402 C404 C414 C421 C425 C441 DA42 DA62 B350 AC90 AC95 AEST MU2 PAY1 PAY2 PAY3 PAY4 P180 BN2P TWEN',
   // Rotorcraft
   [H]: 'EC20 EC25 EC30 EC35 EC45 EC55 EC75 H120 H125 H130 H135 H145 H155 H160 H175 H215 H225 AS32 AS50 AS55 AS65 AS3B A109 A119 A139 A149 A169 A189 AW09 B06 B06T B105 BK17 B212 B214 B222 B230 B407 B412 B427 B429 B430 B505 B525 S76 S92 S61 S64 S70 MI8 MI17 MI26 KA27 KA32 K32 MD52 MD60 EXPL R22 R44 R66 NH90 PUMA ALO3 UH1',
   // Military helicopters
-  [MH]: 'H60 UH60 MH60 AH64 H64 AH1 H1 CH47 H47 CH53 H53 MI24 MI28 MI35 KA50 KA52 TIGR LYNX WILD A129 T129',
+  [MH]: 'H60 UH60 MH60 AH64 H64 AH1 H1 CH53 H53 MI24 MI28 MI35 KA50 KA52 TIGR LYNX WILD A129 T129',
+  'tandem-rotor': 'CH47 H47 H46 H21',
   tiltrotor: 'V22 A609',
+  'stealth-bomber': 'B2 B21',
+  warbird: 'P51 SPIT HURI P40 P47 P38 P39 T28 T6 A1 YK52 YK11 F4U F6F F8F',
+  evtol: 'JAS4',
   gyroplane: 'GYRO',
   // Fast jets, trainers and other military fixed-wing
-  [F]: 'F16 F15 F18 F18S FA18 F22 F35 F14 F4 F5 A10 B2 EUFI TYPH RFAL GRIF J10 J11 SU27 SU30 SU34 SU35 SU57 MG29 MG31 TOR T38 T45 HAWK M346 L39 AMX MIR2 U2 SR71 A4 AV8B HAR K8',
+  [F]: 'F16 F15 F18 F18S FA18 F22 F35 F14 F4 F5 A10 EUFI TYPH RFAL GRIF J10 J11 SU27 SU30 SU34 SU35 SU57 MG29 MG31 TOR T38 T45 HAWK M346 L39 AMX MIR2 U2 SR71 A4 AV8B HAR K8',
   // Military transports, tankers and patrol aircraft with propellers or high wings
   [M]: 'C130 C30J HRC1 P3 P3C CP14 C160 C27J G222 C2 KC2 AN22 C12 U21 A400',
   // Drones
@@ -634,7 +774,8 @@ const TYPE_LIST: Record<string, string> = {
   glider: 'GLID G103 G102 G109 AS20 AS21 AS24 AS25 AS26 AS28 AS29 AS31 AS33 AS34 JS1 JS3 JS3E JS3J NIMB DUOD DISC DG40 DG50 DG80 DG1T DG30 DG10 LS1 LS3 LS4 LS6 LS8 LS10 PK20 S10S S12S JANU LK7E LK17 ASK2 AS13 AS14 AS16 AS18 ARCP VENT',
   drone: 'DRON',
   seaplane: 'CL2T CL2P CL4G US2 LA4',
-  airship: 'SHIP BALL',
+  airship: 'SHIP',
+  'hot-air-balloon': 'BALL',
   ultralight: 'ULAC',
 };
 
@@ -645,7 +786,7 @@ for (const [key, list] of Object.entries(DOC8643_LIST)) for (const t of list.spl
 
 /** Family prefixes, checked when the exact designator is not listed (longest first). */
 const PREFIXES: [string, AircraftIconKey][] = [
-  ['B74', 'quad'], ['A34', 'quad'], ['A38', 'quad'],
+  ['B74', 'jumbo'], ['A34', 'quad'], ['A38', 'jumbo'],
   ['B73', 'airliner'], ['B3', 'airliner'], ['A31', 'airliner'], ['A32', 'airliner'], ['B75', 'airliner'],
   ['B76', 'widebody'], ['B77', 'widebody'], ['B78', 'widebody'], ['A33', 'widebody'], ['A35', 'widebody'],
   ['CRJ', 'regional'], ['E17', 'regional'], ['E19', 'regional'],
@@ -684,7 +825,7 @@ export function aircraftIconKey(target: AircraftTarget): AircraftIconKey {
  */
 function militaryKey(key: AircraftIconKey): AircraftIconKey {
   switch (key) {
-    case 'airliner': case 'widebody': case 'trijet': case 'quad': case 'regional': return 'tanker';
+    case 'airliner': case 'widebody': case 'trijet': case 'quad': case 'jumbo': case 'rear-jet': case 'regional': return 'tanker';
     case 'turboprop': return 'military-transport';
     case 'helicopter': return 'military-helicopter';
     default: return key;
@@ -787,6 +928,7 @@ export function aircraftSizeMeters(key: AircraftIconKey, type?: string | null): 
 const TYPICAL_SPANS: Partial<Record<AircraftIconKey, number>> = {
   airliner: 35, widebody: 60, quad: 65, regional: 26, turboprop: 27, bizjet: 19, light: 11, 'light-twin': 12, glider: 15,
   ultralight: 10, helicopter: 11, drone: 15, uav: 15, airship: 20, fighter: 11, 'military-transport': 40, 'ground-vehicle': 6,
+  jumbo: 68, 'rear-jet': 33, 'tandem-rotor': 18, 'stealth-bomber': 52, warbird: 11, evtol: 12, 'hot-air-balloon': 18,
   trijet: 50, seaplane: 12, gyroplane: 8, tanker: 45, awacs: 44, 'military-helicopter': 16, tiltrotor: 25.8,
 };
 
@@ -848,6 +990,38 @@ export async function loadAircraftIconImages(
         }),
     ),
   );
+}
+
+// ── Santa ────────────────────────────────────────────────────────────────────
+
+/**
+ * True from Christmas Eve (Dec 24, 00:00) until Christmas morning (Dec 25,
+ * noon) in the viewer's local time: when apps may show Santa on the map.
+ */
+export function isSantaTime(now: Date = new Date()): boolean {
+  if (now.getMonth() !== 11) return false;
+  const d = now.getDate();
+  return d === 24 || (d === 25 && now.getHours() < 12);
+}
+
+/**
+ * Where Santa is: he follows local midnight westward around the world
+ * (longitude where the mean solar time is midnight), weaving slowly between
+ * latitudes 50 N and 20 S. `track` is degrees true for the icon's rotation.
+ * Deterministic, so every app shows him in the same place.
+ */
+export function santaPosition(now: Date = new Date()): { lat: number; lon: number; track: number } {
+  const utcHours = now.getUTCHours() + now.getUTCMinutes() / 60 + now.getUTCSeconds() / 3600;
+  let lon = (24 - utcHours) * 15;
+  lon = ((lon + 180) % 360 + 360) % 360 - 180;
+  // Weave north and south once every 8 hours.
+  const phase = (now.getTime() / 3_600_000 / 8) * 2 * Math.PI;
+  const lat = 15 + 35 * Math.sin(phase);
+  // Heading: west, turned by the weave (north-south speed against 15 deg/h west).
+  const dLat = 35 * Math.cos(phase) * ((2 * Math.PI) / 8);
+  const dLon = -15 * Math.cos((lat * Math.PI) / 180);
+  const track = ((Math.atan2(dLon, dLat) * 180) / Math.PI + 360) % 360;
+  return { lat: +lat.toFixed(4), lon: +lon.toFixed(4), track: Math.round(track) };
 }
 
 // ── Sizing by zoom and by real size ──────────────────────────────────────────

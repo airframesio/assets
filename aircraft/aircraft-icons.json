@@ -60,6 +60,32 @@
       "file": "svg/quad.svg"
     },
     {
+      "key": "jumbo",
+      "label": "Jumbo jet (747, A380)",
+      "group": "Airliners",
+      "color": "#3b5bdb",
+      "stroke": "#1f3290",
+      "rotate": true,
+      "scale": 1.45,
+      "span": 30.6,
+      "balloon": false,
+      "adsb": [],
+      "file": "svg/jumbo.svg"
+    },
+    {
+      "key": "rear-jet",
+      "label": "Rear-engine jet (MD-80, 727)",
+      "group": "Airliners",
+      "color": "#1c7ed6",
+      "stroke": "#0f4c8a",
+      "rotate": true,
+      "scale": 0.95,
+      "span": 24.8,
+      "balloon": false,
+      "adsb": [],
+      "file": "svg/rear-jet.svg"
+    },
+    {
       "key": "regional",
       "label": "Regional jet",
       "group": "Airliners",
@@ -280,6 +306,45 @@
       "file": "svg/tiltrotor.svg"
     },
     {
+      "key": "tandem-rotor",
+      "label": "Tandem-rotor helicopter (Chinook)",
+      "group": "Military",
+      "color": "#5f6f52",
+      "stroke": "#2b3424",
+      "rotate": true,
+      "scale": 0.9,
+      "span": 14.4,
+      "balloon": false,
+      "adsb": [],
+      "file": "svg/tandem-rotor.svg"
+    },
+    {
+      "key": "stealth-bomber",
+      "label": "Flying-wing bomber (B-2, B-21)",
+      "group": "Military",
+      "color": "#495057",
+      "stroke": "#16191c",
+      "rotate": true,
+      "scale": 1.2,
+      "span": 29.6,
+      "balloon": false,
+      "adsb": [],
+      "file": "svg/stealth-bomber.svg"
+    },
+    {
+      "key": "warbird",
+      "label": "Warbird (piston fighter)",
+      "group": "Military",
+      "color": "#5f6f52",
+      "stroke": "#2b3424",
+      "rotate": true,
+      "scale": 0.6,
+      "span": 28.8,
+      "balloon": false,
+      "adsb": [],
+      "file": "svg/warbird.svg"
+    },
+    {
       "key": "uav",
       "label": "Fixed-wing drone (UAV)",
       "group": "Drones and other",
@@ -308,6 +373,34 @@
       "file": "svg/drone.svg"
     },
     {
+      "key": "evtol",
+      "label": "Air taxi (eVTOL)",
+      "group": "Drones and other",
+      "color": "#ae3ec9",
+      "stroke": "#5f1a70",
+      "rotate": true,
+      "scale": 0.6,
+      "span": 26,
+      "balloon": false,
+      "adsb": [],
+      "file": "svg/evtol.svg"
+    },
+    {
+      "key": "hot-air-balloon",
+      "label": "Hot air balloon",
+      "group": "Drones and other",
+      "color": "#f03e3e",
+      "stroke": "#7a1d1d",
+      "rotate": false,
+      "scale": 0.75,
+      "span": 20,
+      "balloon": false,
+      "adsb": [
+        "B2"
+      ],
+      "file": "svg/hot-air-balloon.svg"
+    },
+    {
       "key": "airship",
       "label": "Airship or blimp",
       "group": "Drones and other",
@@ -317,9 +410,7 @@
       "scale": 0.9,
       "span": 15.2,
       "balloon": false,
-      "adsb": [
-        "B2"
-      ],
+      "adsb": [],
       "file": "svg/airship.svg"
     },
     {
@@ -350,6 +441,45 @@
       "balloon": false,
       "adsb": [],
       "file": "svg/unknown.svg"
+    },
+    {
+      "key": "ufo",
+      "label": "UFO (saucer)",
+      "group": "Just for fun",
+      "color": "#adb5bd",
+      "stroke": "#343a40",
+      "rotate": false,
+      "scale": 0.8,
+      "span": 22,
+      "balloon": false,
+      "adsb": [],
+      "file": "svg/ufo.svg"
+    },
+    {
+      "key": "ufo-triangle",
+      "label": "UFO (black triangle)",
+      "group": "Just for fun",
+      "color": "#343a40",
+      "stroke": "#0b0d0f",
+      "rotate": true,
+      "scale": 0.85,
+      "span": 27,
+      "balloon": false,
+      "adsb": [],
+      "file": "svg/ufo-triangle.svg"
+    },
+    {
+      "key": "santa",
+      "label": "Santa Claus (Christmas Eve)",
+      "group": "Just for fun",
+      "color": "#e03131",
+      "stroke": "#7a1515",
+      "rotate": true,
+      "scale": 1,
+      "span": 10,
+      "balloon": false,
+      "adsb": [],
+      "file": "svg/santa.svg"
     },
     {
       "key": "balloon",

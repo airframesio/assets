@@ -12,11 +12,11 @@ export interface AircraftTarget {
 }
 
 const Q = 'quad', W = 'widebody', W3 = 'trijet', N = 'airliner', R = 'regional', T = 'turboprop', J = 'bizjet', L = 'light', L2 = 'light-twin', H = 'helicopter', F = 'fighter', M = 'military-transport', D = 'uav';
-const K = 'tanker', E = 'awacs', MH = 'military-helicopter';
+const K = 'tanker', E = 'awacs', MH = 'military-helicopter', JB = 'jumbo', RJ = 'rear-jet';
 
 const TYPE_LIST: Record<string, string> = {
   // Narrow-body twins
-  [N]: 'B731 B732 B733 B734 B735 B736 B737 B738 B739 B37M B38M B39M B3XM A318 A319 A320 A321 A19N A20N A21N B752 B753 B712 B721 B722 MD80 MD81 MD82 MD83 MD87 MD88 MD90 DC93 DC95 C919 MC21 BCS1 BCS3 E295 P8 T204',
+  [N]: 'B731 B732 B733 B734 B735 B736 B737 B738 B739 B37M B38M B39M B3XM A318 A319 A320 A321 A19N A20N A21N B752 B753 C919 MC21 BCS1 BCS3 E295 P8 T204',
   // Wide-body twins
   [W]: 'B762 B763 B764 B772 B773 B77L B77W B778 B779 B77F B788 B789 B78X A306 A30B A310 A332 A333 A337 A338 A339 A359 A35K B76F A33F A3ST',
   // Wide-body three-engine jets
@@ -25,8 +25,12 @@ const TYPE_LIST: Record<string, string> = {
   [K]: 'KC10 KC46 K46 KC30 MRTT A310M C17 C5 C5M B52 B1 E6 E6B K35R K35E KC35 RC35 C135 C141 IL78 Y20 KC39',
   // Airborne radar (rotodome or dorsal antenna)
   [E]: 'E3CF E3TF E3 E767 E737 E7 E2 E2C E2D A50 KJ2 E99 SB2E',
+  // Jumbo jets (747, A380)
+  [JB]: 'B741 B742 B743 B744 B748 B74S B74F BLCF A380 A388 VC25',
+  // Rear-engine airliners
+  [RJ]: 'B712 B721 B722 B727 MD80 MD81 MD82 MD83 MD87 MD88 MD90 DC91 DC92 DC93 DC94 DC95 DC9 T154 IL62 VC10 BA11',
   // Four engines
-  [Q]: 'B741 B742 B743 B744 B748 B74S B74F A342 A343 A345 A346 A380 A388 IL96 IL62 IL76 AN124 A124 AN225 A225 B461 B462 B463 RJ70 RJ85 RJ1H VC10 CONC',
+  [Q]: 'A342 A343 A345 A346 IL96 IL76 AN124 A124 AN225 A225 B461 B462 B463 RJ70 RJ85 RJ1H CONC',
   // Regional jets
   [R]: 'CRJ1 CRJ2 CRJ7 CRJ9 CRJX E135 E145 E35L E170 E175 E190 E195 E290 E75L E75S F70 F100 ARJ2 AJ27 SU95 J328',
   // Turboprop airliners
@@ -34,17 +38,21 @@ const TYPE_LIST: Record<string, string> = {
   // Business jets
   [J]: 'C25A C25B C25C C25M C500 C501 C510 C525 C550 C551 C55B C560 C56X C650 C680 C68A C700 C750 CL30 CL35 CL60 GL5T GL6T GL7T GL8T GLEX GLF2 GLF3 GLF4 GLF5 GLF6 GA5C GA6C GA7C GA8C GALX G150 G280 LJ23 LJ24 LJ25 LJ28 LJ31 LJ35 LJ40 LJ45 LJ55 LJ60 LJ70 LJ75 FA10 FA20 FA50 FA6X FA7X FA8X F900 F2TH H25A H25B H25C HA4T E50P E55P E545 E550 PRM1 EA50 SF50 BE40 BE4W HDJT ASTR WW24 PC24',
   // Light singles (piston and single turboprop)
-  [L]: 'C150 C152 C162 C170 C172 C175 C177 C180 C182 C185 C195 C206 C207 C208 C210 P210 T206 PA18 PA20 PA22 PA24 PA25 PA28 P28A P28B P28R P28T PA32 P32R PA46 PA38 BE33 BE35 BE36 BE23 BE24 M20P M20T M20J DA20 DA40 DV20 SR20 SR22 S22T TBM7 TBM8 TBM9 PC12 PC6T PC9 PC21 PC7 RV4 RV6 RV7 RV8 RV9 RV10 RV12 AA5 GLAS C77R AT3T AT8T AT5T M600 KODI EPIC CH60 G115 G120 PA36 PA11 J3 CUB2 SR21 EVOT T6',
+  [L]: 'C150 C152 C162 C170 C172 C175 C177 C180 C182 C185 C195 C206 C207 C208 C210 P210 T206 PA18 PA20 PA22 PA24 PA25 PA28 P28A P28B P28R P28T PA32 P32R PA46 PA38 BE33 BE35 BE36 BE23 BE24 M20P M20T M20J DA20 DA40 DV20 SR20 SR22 S22T TBM7 TBM8 TBM9 PC12 PC6T PC9 PC21 PC7 RV4 RV6 RV7 RV8 RV9 RV10 RV12 AA5 GLAS C77R AT3T AT8T AT5T M600 KODI EPIC CH60 G115 G120 PA36 PA11 J3 CUB2 SR21 EVOT',
   // Piston and small turboprop twins
   [L2]: 'BE55 BE58 BE60 BE76 BE95 BE9L BE9T BE20 BE30 BE35T PA23 PA27 PA30 PA31 PA34 PA44 PA60 P68 C303 C310 C320 C335 C340 C402 C404 C414 C421 C425 C441 DA42 DA62 B350 AC90 AC95 AEST MU2 PAY1 PAY2 PAY3 PAY4 P180 BN2P TWEN',
   // Rotorcraft
   [H]: 'EC20 EC25 EC30 EC35 EC45 EC55 EC75 H120 H125 H130 H135 H145 H155 H160 H175 H215 H225 AS32 AS50 AS55 AS65 AS3B A109 A119 A139 A149 A169 A189 AW09 B06 B06T B105 BK17 B212 B214 B222 B230 B407 B412 B427 B429 B430 B505 B525 S76 S92 S61 S64 S70 MI8 MI17 MI26 KA27 KA32 K32 MD52 MD60 EXPL R22 R44 R66 NH90 PUMA ALO3 UH1',
   // Military helicopters
-  [MH]: 'H60 UH60 MH60 AH64 H64 AH1 H1 CH47 H47 CH53 H53 MI24 MI28 MI35 KA50 KA52 TIGR LYNX WILD A129 T129',
+  [MH]: 'H60 UH60 MH60 AH64 H64 AH1 H1 CH53 H53 MI24 MI28 MI35 KA50 KA52 TIGR LYNX WILD A129 T129',
+  'tandem-rotor': 'CH47 H47 H46 H21',
   tiltrotor: 'V22 A609',
+  'stealth-bomber': 'B2 B21',
+  warbird: 'P51 SPIT HURI P40 P47 P38 P39 T28 T6 A1 YK52 YK11 F4U F6F F8F',
+  evtol: 'JAS4',
   gyroplane: 'GYRO',
   // Fast jets, trainers and other military fixed-wing
-  [F]: 'F16 F15 F18 F18S FA18 F22 F35 F14 F4 F5 A10 B2 EUFI TYPH RFAL GRIF J10 J11 SU27 SU30 SU34 SU35 SU57 MG29 MG31 TOR T38 T45 HAWK M346 L39 AMX MIR2 U2 SR71 A4 AV8B HAR K8',
+  [F]: 'F16 F15 F18 F18S FA18 F22 F35 F14 F4 F5 A10 EUFI TYPH RFAL GRIF J10 J11 SU27 SU30 SU34 SU35 SU57 MG29 MG31 TOR T38 T45 HAWK M346 L39 AMX MIR2 U2 SR71 A4 AV8B HAR K8',
   // Military transports, tankers and patrol aircraft with propellers or high wings
   [M]: 'C130 C30J HRC1 P3 P3C CP14 C160 C27J G222 C2 KC2 AN22 C12 U21 A400',
   // Drones
@@ -53,7 +61,8 @@ const TYPE_LIST: Record<string, string> = {
   glider: 'GLID G103 G102 G109 AS20 AS21 AS24 AS25 AS26 AS28 AS29 AS31 AS33 AS34 JS1 JS3 JS3E JS3J NIMB DUOD DISC DG40 DG50 DG80 DG1T DG30 DG10 LS1 LS3 LS4 LS6 LS8 LS10 PK20 S10S S12S JANU LK7E LK17 ASK2 AS13 AS14 AS16 AS18 ARCP VENT',
   drone: 'DRON',
   seaplane: 'CL2T CL2P CL4G US2 LA4',
-  airship: 'SHIP BALL',
+  airship: 'SHIP',
+  'hot-air-balloon': 'BALL',
   ultralight: 'ULAC',
 };
 
@@ -64,7 +73,7 @@ for (const [key, list] of Object.entries(DOC8643_LIST)) for (const t of list.spl
 
 /** Family prefixes, checked when the exact designator is not listed (longest first). */
 const PREFIXES: [string, AircraftIconKey][] = [
-  ['B74', 'quad'], ['A34', 'quad'], ['A38', 'quad'],
+  ['B74', 'jumbo'], ['A34', 'quad'], ['A38', 'jumbo'],
   ['B73', 'airliner'], ['B3', 'airliner'], ['A31', 'airliner'], ['A32', 'airliner'], ['B75', 'airliner'],
   ['B76', 'widebody'], ['B77', 'widebody'], ['B78', 'widebody'], ['A33', 'widebody'], ['A35', 'widebody'],
   ['CRJ', 'regional'], ['E17', 'regional'], ['E19', 'regional'],
@@ -103,7 +112,7 @@ export function aircraftIconKey(target: AircraftTarget): AircraftIconKey {
  */
 function militaryKey(key: AircraftIconKey): AircraftIconKey {
   switch (key) {
-    case 'airliner': case 'widebody': case 'trijet': case 'quad': case 'regional': return 'tanker';
+    case 'airliner': case 'widebody': case 'trijet': case 'quad': case 'jumbo': case 'rear-jet': case 'regional': return 'tanker';
     case 'turboprop': return 'military-transport';
     case 'helicopter': return 'military-helicopter';
     default: return key;
@@ -206,6 +215,7 @@ export function aircraftSizeMeters(key: AircraftIconKey, type?: string | null): 
 const TYPICAL_SPANS: Partial<Record<AircraftIconKey, number>> = {
   airliner: 35, widebody: 60, quad: 65, regional: 26, turboprop: 27, bizjet: 19, light: 11, 'light-twin': 12, glider: 15,
   ultralight: 10, helicopter: 11, drone: 15, uav: 15, airship: 20, fighter: 11, 'military-transport': 40, 'ground-vehicle': 6,
+  jumbo: 68, 'rear-jet': 33, 'tandem-rotor': 18, 'stealth-bomber': 52, warbird: 11, evtol: 12, 'hot-air-balloon': 18,
   trijet: 50, seaplane: 12, gyroplane: 8, tanker: 45, awacs: 44, 'military-helicopter': 16, tiltrotor: 25.8,
 };
 
@@ -267,4 +277,36 @@ export async function loadAircraftIconImages(
         }),
     ),
   );
+}
+
+// ── Santa ────────────────────────────────────────────────────────────────────
+
+/**
+ * True from Christmas Eve (Dec 24, 00:00) until Christmas morning (Dec 25,
+ * noon) in the viewer's local time: when apps may show Santa on the map.
+ */
+export function isSantaTime(now: Date = new Date()): boolean {
+  if (now.getMonth() !== 11) return false;
+  const d = now.getDate();
+  return d === 24 || (d === 25 && now.getHours() < 12);
+}
+
+/**
+ * Where Santa is: he follows local midnight westward around the world
+ * (longitude where the mean solar time is midnight), weaving slowly between
+ * latitudes 50 N and 20 S. `track` is degrees true for the icon's rotation.
+ * Deterministic, so every app shows him in the same place.
+ */
+export function santaPosition(now: Date = new Date()): { lat: number; lon: number; track: number } {
+  const utcHours = now.getUTCHours() + now.getUTCMinutes() / 60 + now.getUTCSeconds() / 3600;
+  let lon = (24 - utcHours) * 15;
+  lon = ((lon + 180) % 360 + 360) % 360 - 180;
+  // Weave north and south once every 8 hours.
+  const phase = (now.getTime() / 3_600_000 / 8) * 2 * Math.PI;
+  const lat = 15 + 35 * Math.sin(phase);
+  // Heading: west, turned by the weave (north-south speed against 15 deg/h west).
+  const dLat = 35 * Math.cos(phase) * ((2 * Math.PI) / 8);
+  const dLon = -15 * Math.cos((lat * Math.PI) / 180);
+  const track = ((Math.atan2(dLon, dLat) * 180) / Math.PI + 360) % 360;
+  return { lat: +lat.toFixed(4), lon: +lon.toFixed(4), track: Math.round(track) };
 }

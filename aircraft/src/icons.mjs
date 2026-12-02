@@ -101,6 +101,9 @@ const props = (...bars) => bars.map(([x1, x2, y]) => `<path d="M${x1} ${y}H${x2}
 const propHalo = (...bars) => `<path d="${bars.map(([x1, x2, y]) => `M${x1} ${y}H${x2}`).join('')}" stroke-width="3.4" fill="none"/>`;
 const line = (d, w = 1.3, color = STROKE) => `<path d="${d}" stroke="${color}" stroke-width="${w}" stroke-linecap="round" fill="none"/>`;
 
+/** Santa's reindeer: Rudolph in front, then two pairs. */
+const DEER = [[16, 5], [13.2, 10.6], [18.8, 10.6], [13.2, 16], [18.8, 16]];
+
 // ── Outlines ────────────────────────────────────────────────────────────────
 const NARROW_BODY = plane([[16, 1.4], q(17.7, 1.6, 17.8, 4.6), [17.8, 11.2], [28.4, 17.6], q(29.3, 18.1, 28.9, 19), [17.8, 16.8], [17.7, 24.4], [22.6, 27.6], q(23, 28.1, 22.6, 28.7), [17.3, 28], q(16.9, 30.4, 16, 30.6)]);
 const WIDE_BODY = plane([[16, 1], q(18.2, 1.2, 18.3, 4.6), [18.3, 11], [30.4, 18.6], q(31.3, 19.2, 30.8, 20), [18.3, 16.8], [18.2, 24.2], [24, 27.8], q(24.4, 28.4, 24, 29), [17.7, 28.2], q(17.2, 30.8, 16, 31)]);
@@ -135,6 +138,19 @@ export const ICONS = [
     key: 'quad', label: 'Four-engine jet', group: 'Airliners', ...WIDE, rotate: true, scale: 1.4,
     body: [WIDE_BODY, ...engines([20.2, 11.6, 2.2, 4.4], [24.6, 14.2, 2, 4])],
     details: [cockpit(3, 1.5), spine(6, 23, 1.2), fin(25, 30.4, 1.2)],
+  },
+  {
+    key: 'jumbo', label: 'Jumbo jet (747, A380)', group: 'Airliners', ...WIDE, rotate: true, scale: 1.45,
+    body: [WIDE_BODY, ...engines([20.2, 11.6, 2.2, 4.4], [24.6, 14.2, 2, 4])],
+    details: [cockpit(2.6, 1.4), `<path d="${ellipse(16, 6.8, 1.35, 4.4)}" fill="${WHITE}" opacity="0.75"/>`, spine(12.4, 23, 1.2), fin(25, 30.4, 1.2)],
+  },
+  {
+    key: 'rear-jet', label: 'Rear-engine jet (MD-80, 727)', group: 'Airliners', ...NARROW, rotate: true, scale: 0.95,
+    body: [
+      plane([[16, 1.2], q(17.6, 1.4, 17.7, 4.4), [17.7, 12.4], [27.6, 19], q(28.4, 19.5, 28, 20.2), [17.7, 18], [17.6, 26.6], [22.2, 28.4], q(22.6, 28.9, 22.2, 29.4), [17, 29.4], q(16.7, 30.7, 16, 30.8)]),
+      ...engines([18.1, 21, 2.1, 4.8]),
+    ],
+    details: [cockpit(3.2, 1.2), spine(6.4, 20.4), fin(26.6, 29.8)],
   },
   {
     key: 'regional', label: 'Regional jet', group: 'Airliners', ...REGIONAL, rotate: true, scale: 0.85,
@@ -279,6 +295,31 @@ export const ICONS = [
     extent: [circle(24.7, 9.6, 5.4), circle(7.3, 9.6, 5.4)],
   },
 
+  {
+    key: 'tandem-rotor', label: 'Tandem-rotor helicopter (Chinook)', group: 'Military', ...MIL, rotate: true, scale: 0.9,
+    body: ['M14.2 5.4Q14.2 3.2 16 3.2Q17.8 3.2 17.8 5.4V27.4Q17.8 29 16 29Q14.2 29 14.2 27.4Z', pair(13.6, 13.4, 1.4, 4.6, 0.7)],
+    details: [
+      `<path d="M14.9 5.6Q16 4.2 17.1 5.6Z" fill="${STROKE}" opacity="0.85"/>`,
+      `<circle cx="16" cy="8" r="7.2" fill="rgba(255,255,255,0.16)"/><circle cx="16" cy="24.2" r="7.2" fill="rgba(255,255,255,0.16)"/>`,
+      line(`M16 8L23.2 8M16 8L12.4 14.2M16 8L12.4 1.8`, 1.2),
+      line(`M16 24.2L19.6 30.4M16 24.2L8.8 24.2M16 24.2L19.6 18`, 1.2),
+      `<circle cx="16" cy="8" r="1.3" fill="${STROKE}"/><circle cx="16" cy="24.2" r="1.3" fill="${STROKE}"/>`,
+    ],
+    haloExtra: `<path d="M16 8L23.2 8M16 8L12.4 14.2M16 8L12.4 1.8M16 24.2L19.6 30.4M16 24.2L8.8 24.2M16 24.2L19.6 18" stroke-width="3.6" fill="none"/>`,
+    extent: [circle(16, 8, 7.2)],
+  },
+  {
+    key: 'stealth-bomber', label: 'Flying-wing bomber (B-2, B-21)', group: 'Military', color: '#495057', stroke: '#16191c', rotate: true, scale: 1.2,
+    body: [sym([[16, 6], [30.8, 19.8], [30.4, 21], [26.2, 23.4], [22.8, 21.2], [19.4, 23.6], [16, 21.4]])],
+    details: [`<path d="M14.8 9.6Q16 8.2 17.2 9.6Z" fill="${WHITE}" opacity="0.7"/>`, `<path d="M18.4 13.4L19.6 14.6M13.6 13.4L12.4 14.6" stroke="${SHADE}" stroke-width="1.4" stroke-linecap="round"/>`, `<path d="M16 11.4V18.6" stroke="${SOFT}" stroke-width="1" stroke-linecap="round"/>`],
+  },
+  {
+    key: 'warbird', label: 'Warbird (piston fighter)', group: 'Military', ...MIL, rotate: true, scale: 0.6,
+    body: [plane([[16, 3], q(17.2, 3.2, 17.3, 5.4), [17.4, 10.2], q(30, 9.8, 30.4, 12.2), q(30, 14.6, 17.4, 14.8), [16.9, 24.6], [21.4, 24.8], q(22.4, 25.4, 21.6, 26.4), [16.6, 26.8], q(16.4, 28, 16, 28.2)])],
+    details: [`<path d="${ellipse(16, 16.4, 0.9, 2)}" fill="rgba(255,255,255,0.75)"/>`, props([11.4, 20.6, 2.6]), fin(23.6, 27.4, 1)],
+    haloExtra: propHalo([11.4, 20.6, 2.6]),
+  },
+
   // ── Drones and other ───────────────────────────────────────────────────────
   {
     key: 'uav', label: 'Fixed-wing drone (UAV)', group: 'Drones and other', ...DRONE, rotate: true, scale: 0.75,
@@ -297,8 +338,31 @@ export const ICONS = [
     haloExtra: [[8.6, 8.6], [23.4, 8.6], [8.6, 23.4], [23.4, 23.4]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4.4" stroke-width="3.4"/>`).join(''),
   },
   {
-    key: 'airship', label: 'Airship or blimp', group: 'Drones and other', color: '#adb5bd', stroke: '#495057', rotate: true, scale: 0.9,
+    key: 'evtol', label: 'Air taxi (eVTOL)', group: 'Drones and other', ...DRONE, rotate: true, scale: 0.6,
+    body: [plane([[16, 5], q(17.6, 5.2, 17.6, 8.4), [17.6, 11], [28.4, 11], q(29, 11, 29, 11.6), [29, 12.6], q(29, 13.2, 28.4, 13.2), [17.5, 13.4], [17.1, 24], [22.4, 24.2], q(23, 24.4, 23, 25), q(23, 25.6, 22.4, 25.6), [16.7, 26], q(16.4, 27.4, 16, 27.6)])],
+    details: [
+      cockpit(6, 1.2),
+      ...[[21.6, 12.1], [27, 12.1], [10.4, 12.1], [5, 12.1], [21, 24.9], [11, 24.9]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.4" fill="rgba(255,255,255,0.35)" stroke="${STROKE}" stroke-width="0.8"/>`),
+    ],
+  },
+  {
+    key: 'hot-air-balloon', label: 'Hot air balloon', group: 'Drones and other', color: '#f03e3e', stroke: '#7a1d1d', rotate: false, scale: 0.75,
     adsb: ['B2'],
+    body: [{ d: circle(16, 15, 10), fill: '#f03e3e', stroke: '#7a1d1d' }],
+    details: [
+      ...Array.from({ length: 4 }, (_, i) => {
+        const a1 = (i * Math.PI) / 2, a2 = a1 + Math.PI / 4;
+        const p = (a) => `${f(16 + 9.45 * Math.cos(a))} ${f(15 + 9.45 * Math.sin(a))}`;
+        return `<path d="M16 15L${p(a1)}A9.45 9.45 0 0 1 ${p(a2)}Z" fill="#fcc419"/>`;
+      }),
+      `<circle cx="16" cy="15" r="2.6" fill="#f8f9fa" stroke="#7a1d1d" stroke-width="0.8"/>`,
+      `<path d="M10.6 10.2Q12.6 7.6 15.6 6.8" stroke="rgba(255,255,255,0.6)" stroke-width="1.2" fill="none" stroke-linecap="round"/>`,
+      `<rect x="14.2" y="26" width="3.6" height="3.4" rx="0.6" fill="#a9763f" stroke="#5c3b17" stroke-width="0.7"/>`,
+    ],
+    haloExtra: `<rect x="14.2" y="26" width="3.6" height="3.4" rx="0.6" stroke-width="2.4"/>`,
+  },
+  {
+    key: 'airship', label: 'Airship or blimp', group: 'Drones and other', color: '#adb5bd', stroke: '#495057', rotate: true, scale: 0.9,
     body: [sym([[16, 23], [19, 23.8], [23.6, 28.4], [23.6, 29.8], [18.6, 28.4], [16, 28.6]]), ellipse(16, 15, 5.4, 13)],
     details: [`<rect x="15" y="12.4" width="2" height="5.6" rx="1" fill="${SHADE}"/>`, `<path d="M13 6.4Q16 5 19 6.4" stroke="${SOFT}" stroke-width="1" fill="none" stroke-linecap="round"/>`],
   },
@@ -312,6 +376,55 @@ export const ICONS = [
     key: 'unknown', label: 'Aircraft (type unknown)', group: 'Drones and other', color: '#8c96a3', stroke: '#454d57', rotate: true, scale: 0.85,
     body: [NARROW_BODY],
     details: [cockpit(3.4, 1.2), spine(6.4, 23), fin(25, 30)],
+  },
+
+  // ── Just for fun (fixed colors) ───────────────────────────────────────────
+  {
+    key: 'ufo', label: 'UFO (saucer)', group: 'Just for fun', color: '#adb5bd', stroke: '#343a40', rotate: false, scale: 0.8,
+    body: [{ d: circle(16, 16, 11), fill: '#ced4da', stroke: '#343a40' }],
+    details: [
+      `<circle cx="16" cy="16" r="8" fill="none" stroke="#868e96" stroke-width="0.8"/>`,
+      ...Array.from({ length: 8 }, (_, i) => {
+        const a = (i * Math.PI) / 4 + Math.PI / 8;
+        return `<circle cx="${f(16 + 9.5 * Math.cos(a))}" cy="${f(16 + 9.5 * Math.sin(a))}" r="1.05" fill="${i % 2 ? '#3bc9db' : '#ffd43b'}" stroke="#343a40" stroke-width="0.4"/>`;
+      }),
+      `<circle cx="16" cy="16" r="5" fill="#69db7c" stroke="#2b8a3e" stroke-width="0.9"/>`,
+      `<path d="M13.6 14.2Q14.6 12.4 16.6 12.2" stroke="rgba(255,255,255,0.85)" stroke-width="1.1" fill="none" stroke-linecap="round"/>`,
+    ],
+  },
+  {
+    key: 'ufo-triangle', label: 'UFO (black triangle)', group: 'Just for fun', color: '#343a40', stroke: '#0b0d0f', rotate: true, scale: 0.85,
+    body: [{ d: 'M16 3.4Q16.9 3.4 17.4 4.3L28.8 25.6Q29.5 27.2 27.8 27.4H4.2Q2.5 27.2 3.2 25.6L14.6 4.3Q15.1 3.4 16 3.4Z', fill: '#343a40', stroke: '#0b0d0f' }],
+    details: [
+      `<path d="M16 7.6L25.2 24.6H6.8Z" fill="none" stroke="#495057" stroke-width="0.8"/>`,
+      ...[[16, 6.4], [27, 25.8], [5, 25.8]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.6" fill="#fff3bf" stroke="#fab005" stroke-width="0.6"/>`),
+      `<circle cx="16" cy="19.4" r="2.2" fill="#ff6b6b" stroke="#c92a2a" stroke-width="0.6"/>`,
+    ],
+  },
+  {
+    key: 'santa', label: 'Santa Claus (Christmas Eve)', group: 'Just for fun', color: '#e03131', stroke: '#7a1515', rotate: true, scale: 1,
+    body: [
+      // Reindeer: Rudolph in front, then two pairs.
+      ...DEER.map(([x, y]) => ({ d: ellipse(x, y, 1.25, 2), fill: '#9c6b3c', stroke: '#4a2f15' })),
+      // Sleigh, with a curled front.
+      { d: 'M11 22.4Q11 20.4 13 20.4H19Q21 20.4 21 22.4V28.6Q21 30.6 19 30.6H13Q11 30.6 11 28.6Z', fill: '#e03131', stroke: '#7a1515' },
+    ],
+    details: [
+      // Antlers.
+      ...DEER.map(([x, y]) => `<path d="M${f(x - 0.5)} ${f(y - 1.5)}L${f(x - 1.7)} ${f(y - 2.5)}M${f(x + 0.5)} ${f(y - 1.5)}L${f(x + 1.7)} ${f(y - 2.5)}" stroke="#6b4422" stroke-width="0.65" stroke-linecap="round"/>`),
+      // Rudolph's nose.
+      `<circle cx="16" cy="2.6" r="0.9" fill="#ff2a2a" stroke="#ffe3e3" stroke-width="0.3"/>`,
+      // Reins.
+      `<path d="M13.4 20.4L13.2 18.2M18.6 20.4L18.8 18.2M13.2 14.2V12.8M18.8 14.2V12.8M13.8 8.8L15 7.4M18.2 8.8L17 7.4" stroke="#fcc419" stroke-width="0.6" stroke-linecap="round"/>`,
+      // Gold runners.
+      `<path d="M10.2 20.6V29.4Q10.2 31.2 11.8 31.2M21.8 20.6V29.4Q21.8 31.2 20.2 31.2" stroke="#fcc419" stroke-width="0.9" fill="none" stroke-linecap="round"/>`,
+      // The sack, then Santa from above: red hat, white trim and beard, the pompom flopped back.
+      `<circle cx="16" cy="27.6" r="2.3" fill="#a9763f" stroke="#5c3b17" stroke-width="0.6"/>`,
+      `<path d="M13.9 22.6Q16 25.6 18.1 22.6Q16 23.6 13.9 22.6Z" fill="#f8f9fa"/>`,
+      `<circle cx="16" cy="23.8" r="2" fill="#c92a2a" stroke="#f8f9fa" stroke-width="0.5"/>`,
+      `<circle cx="16.9" cy="25.1" r="0.85" fill="#f8f9fa"/>`,
+    ],
+    haloExtra: `<path d="M10.2 20.6V29.4Q10.2 31.2 11.8 31.2M21.8 20.6V29.4Q21.8 31.2 20.2 31.2" stroke-width="2.4" fill="none"/>`,
   },
 
   // ── Balloons (radiosondes and amateur high-altitude balloons) ────────────
