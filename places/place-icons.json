@@ -69,9 +69,9 @@
       "key": "spaceport",
       "label": "Spaceport",
       "group": "Space",
-      "color": "#f1f3f5",
-      "stroke": "#343a40",
-      "scale": 1,
+      "color": "#f2b8c3",
+      "stroke": "#3b1d25",
+      "scale": 0.7,
       "file": "svg/spaceport.svg"
     },
     {
@@ -80,7 +80,7 @@
       "group": "Space",
       "color": "#fcc419",
       "stroke": "#7a5600",
-      "scale": 0.85,
+      "scale": 1,
       "file": "svg/satellite.svg"
     },
     {

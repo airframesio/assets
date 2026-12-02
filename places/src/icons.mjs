@@ -122,20 +122,20 @@ export const ICONS = [
 
   // ── Space ─────────────────────────────────────────────────────────────────
   {
-    key: 'spaceport', label: 'Spaceport', group: 'Space', color: '#f1f3f5', stroke: '#343a40', scale: 1,
-    // A rocket on its pad.
+    key: 'spaceport', label: 'Spaceport', group: 'Space', color: '#f2b8c3', stroke: '#3b1d25', scale: 0.7,
+    // A slim rocket and its flame, with a faint halo: spaceports are
+    // background reference points and stay quieter than satellites.
+    haloOpacity: 0.35,
     body: [
-      'M16 2.6C18.7 4.9 19.7 8.4 19.7 12.4V15.2L22.6 19V22.6L19.7 21.4V22H12.3V21.4L9.4 22.6V19L12.3 15.2V12.4C12.3 8.4 13.3 4.9 16 2.6Z',
-      { d: 'M6.6 25.4H25.4V28.6H6.6Z', fill: '#868e96', stroke: '#343a40' },
+      'M16 3.2C18.9 5.7 20 9.4 20 13.4V18.4L22.9 22V25.4L20 24.2V25.2H12V24.2L9.1 25.4V22L12 18.4V13.4C12 9.4 13.1 5.7 16 3.2Z',
     ],
     details: [
-      `<path d="M14.1 22H17.9L16 25.4Z" fill="#fd7e14"/>`,
-      `<circle cx="16" cy="10.4" r="1.7" fill="#4dabf7" stroke="${STROKE}" stroke-width="0.7"/>`,
-      `<path d="M12.3 16.6L9.4 19.6V22.6L12.3 21.4ZM19.7 16.6L22.6 19.6V22.6L19.7 21.4Z" fill="#f03e3e"/>`,
+      `<path d="M14.2 25.2H17.8L16 28.8Z" fill="#fb923c"/>`,
+      `<path d="M12 19.6L9.1 22.6V25.4L12 24.2ZM20 19.6L22.9 22.6V25.4L20 24.2Z" fill="${SHADE}"/>`,
     ],
   },
   {
-    key: 'satellite', label: 'Satellite', group: 'Space', color: '#fcc419', stroke: '#7a5600', scale: 0.85,
+    key: 'satellite', label: 'Satellite', group: 'Space', color: '#fcc419', stroke: '#7a5600', scale: 1,
     body: [
       { d: 'M2.8 12.8H11V19.2H2.8ZM21 12.8H29.2V19.2H21Z', fill: '#4c6ef5', stroke: '#1b2a7a' },
       'M12.6 11.4H19.4V20.6H12.6Z',
@@ -208,7 +208,7 @@ export function iconSvg(icon, { size = 32, halo = true, template = false } = {})
   const bodies = icon.body.map((b) => (typeof b === 'string' ? { d: b } : b));
   if (halo) {
     parts.push(
-      `<g fill="#fff" stroke="#fff" stroke-linejoin="round" stroke-linecap="round" opacity="0.92">` +
+      `<g fill="#fff" stroke="#fff" stroke-linejoin="round" stroke-linecap="round" opacity="${icon.haloOpacity ?? 0.92}">` +
         bodies.map((b) => `<path d="${b.d}"${rule} stroke-width="${f(sw + HALO)}"/>`).join('') +
         (icon.haloExtra ?? '') +
         `</g>`,
