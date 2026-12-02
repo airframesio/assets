@@ -17,6 +17,8 @@ export interface AsciiPiece {
 export interface ShowAsciiOptions {
   /** A piece key, or leave out for a random one (never the same twice in a row). */
   piece?: AsciiPieceKey;
+  /** The pieces a random pick comes from. Default all of them. */
+  pieces?: readonly AsciiPieceKey[];
   /** Element the overlay is added to. Default document.body. */
   parent?: HTMLElement;
   /** Closes by itself after this many seconds. Default 30, 0 never. */
@@ -647,9 +649,11 @@ const BG_GREENS = ['#06200c', '#0a2e12', '#0f4019'];
 let lastPiece: AsciiPieceKey | null = null;
 let open: (() => void) | null = null;
 
-function pickPiece(key?: AsciiPieceKey): AsciiPiece {
+function pickPiece(key?: AsciiPieceKey, from?: readonly AsciiPieceKey[]): AsciiPiece {
   if (key) return ASCII_PIECES.find((p) => p.key === key) ?? ASCII_PIECES[0];
-  const choices = ASCII_PIECES.filter((p) => p.key !== lastPiece);
+  const pool = from?.length ? ASCII_PIECES.filter((p) => from.includes(p.key)) : ASCII_PIECES;
+  const fresh = pool.filter((p) => p.key !== lastPiece);
+  const choices = fresh.length ? fresh : pool.length ? pool : ASCII_PIECES;
   return choices[Math.floor(Math.random() * choices.length)];
 }
 
@@ -677,7 +681,7 @@ export function closeAsciiEgg(): void {
  */
 export function showAsciiEgg(options: ShowAsciiOptions = {}): () => void {
   if (open) return open;
-  const piece = pickPiece(options.piece);
+  const piece = pickPiece(options.piece, options.pieces);
   lastPiece = piece.key;
   const still = options.reducedMotion ?? prefersReducedMotion();
   const autoClose = options.autoCloseSeconds ?? 30;
