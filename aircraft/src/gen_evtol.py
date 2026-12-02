@@ -4,7 +4,7 @@
 Most eVTOL prototypes and early production aircraft have no ICAO type
 designator (only the Joby S4 has one, JAS4), so maps would draw them as
 unknown. This lists the registered airframes of the eVTOL makers in
-aircraft-db (FAA registry owner names), by the icon of their design. Only
+aircraft-db (FAA registry owner or operator names), by the icon of their design. Only
 registered airframes with a serial number are listed: reserved N-numbers
 without an aircraft are left out.
 
@@ -23,8 +23,8 @@ RULES = [
     ('BETA TECHNOLOGIES', 'evtol-lift-cruise', lambda t, lt: t is None),
     # Kitty Hawk: Heaviside (serials H2.x) has rotors along its wing, the
     # Flyer (K1-) is a single-seat multicopter, the rest are Cora-like.
-    ('KITTY HAWK CORP', lambda a: 'evtol' if a['serial_number'].startswith('H2') else 'evtol-multicopter' if a['serial_number'].startswith('K1') else 'evtol-lift-cruise', lambda t, lt: t is None),
-    ('ELROY AIR', 'evtol-lift-cruise', lambda t, lt: t is None),
+    ('KITTY HAWK CORP', lambda a: 'evtol' if a['serial_number'].startswith('H2') else 'evtol-multicopter' if a['serial_number'].startswith('K1') else 'evtol-lift-cruise', lambda t, lt: t in (None, 'ZZZZ', 'DRON')),
+    ('ELROY AIR', 'evtol-lift-cruise', lambda t, lt: t in (None, 'ZZZZ', 'DRON')),
     ('VOLOCOPTER', 'evtol-multicopter', lambda t, lt: t in (None, 'ZZZZ', 'DRON')),
     ('EHANG', 'evtol-multicopter', lambda t, lt: t in (None, 'ZZZZ', 'DRON')),
 ]
@@ -35,9 +35,10 @@ def main(path):
     for hexid, a in db.items():
         if not a.get('serial_number'):
             continue
-        owner = ' '.join(filter(None, [a.get('owner'), a.get('operator')])).upper()
+        # The owner or the operator can be the maker (a lessor may own one).
+        names = [n.upper() for n in (a.get('owner'), a.get('operator')) if n]
         for prefix, key, ok in RULES:
-            if owner.startswith(prefix) and ok(a.get('type'), a.get('long_type')):
+            if any(n.startswith(prefix) for n in names) and ok(a.get('type'), a.get('long_type')):
                 icon = key(a) if callable(key) else key
                 out.setdefault(icon, []).append(hexid.upper())
                 break
