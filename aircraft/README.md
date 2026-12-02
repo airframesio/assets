@@ -101,7 +101,10 @@ airliner becomes `tanker`, a turboprop `military-transport` and a helicopter
 | `seaplane` | Doc 8643 amphibians and seaplanes, CL-415, Twin Otter on floats |
 | `glider`, `ultralight`, `gyroplane`, `airship` | `GLID`, `ULAC`, `GYRO` and Doc 8643 `G`, `SHIP` |
 | `hot-air-balloon` | `BALL`, ADS-B `B2` (kept upright) |
-| `evtol` | electric multirotor air taxis (Joby; Doc 8643 `R`/`H` with 4+ electric engines) |
+| `evtol` | tilt-rotor air taxis: Joby S4 (`JAS4`, Doc 8643 `R`/`H` with 4+ electric engines), Kitty Hawk Heaviside |
+| `evtol-boom` | tilt and lift rotors on wing booms: Archer Midnight, Wisk Gen 6, Vertical VX4 |
+| `evtol-lift-cruise` | lift rotors plus a pusher: Beta Alia A250, Eve, Elroy Chaparral, Kitty Hawk Cora |
+| `evtol-multicopter` | Volocopter, EHang EH216, Kitty Hawk Flyer |
 | `helicopter` | Airbus, Bell, Robinson, Sikorsky S-76/S-92, AW139 |
 | `military-helicopter` | Black Hawk, Apache, Chinook, CH-53, Mi-24, Tiger; any helicopter flagged military |
 | `tandem-rotor` | CH-47 Chinook, CH-46 |
@@ -116,6 +119,15 @@ airliner becomes `tanker`, a turboprop `military-transport` and a helicopter
 | `drone` | ADS-B `B6`, `DRON` |
 | `ground-vehicle` | ADS-B `C1`/`C2` |
 | `unknown` | anything else |
+
+Most eVTOLs have no ICAO type designator yet (only the Joby S4 has one;
+others are `ZZZZ`, `DRON` or blank), so `aircraftIconKey()` also takes the
+airframe's ICAO address (`hex`) and its model name (`model`, the FAA or
+tar1090 long type, such as "ALIA-250" or "VoloCity"). `hex` is looked up in
+`aircraft/src/evtol.ts`, the registered airframes of the eVTOL makers in
+aircraft-db (N547JX and N5421A in the Joby photos are there): regenerate it
+with `python3 aircraft/src/gen_evtol.py <aircraft-db>/data/airframes.json.gz`.
+`evtolIconKey({ hex, model })` returns the eVTOL icon alone, or null.
 
 Just for fun: `ufo` (saucer), `ufo-triangle` and `santa` are never picked
 by the classifiers and keep their colors when recolored. `isSantaTime(now)`

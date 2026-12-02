@@ -100,6 +100,22 @@ const fin = (y1, y2, w = 1.1) => `<path d="M16 ${y1}V${y2}" stroke="${WHITE}" st
 const props = (...bars) => bars.map(([x1, x2, y]) => `<path d="M${x1} ${y}H${x2}" stroke="${STROKE}" stroke-width="1.1" stroke-linecap="round"/>`).join('');
 const propHalo = (...bars) => `<path d="${bars.map(([x1, x2, y]) => `M${x1} ${y}H${x2}`).join('')}" stroke-width="3.4" fill="none"/>`;
 const line = (d, w = 1.3, color = STROKE) => `<path d="${d}" stroke="${color}" stroke-width="${w}" stroke-linecap="round" fill="none"/>`;
+/** Rotor discs (light, with a hub) for tilting or cruise rotors: [cx, cy, r], mirrored across the center line. */
+const rotors = (...discs) =>
+  discs.flatMap(([cx, cy, r]) =>
+    [cx, 32 - cx].map((x) => `<circle cx="${f(x)}" cy="${cy}" r="${r}" fill="rgba(255,255,255,0.32)" stroke="${STROKE}" stroke-width="0.7"/><circle cx="${f(x)}" cy="${cy}" r="0.6" fill="${STROKE}"/>`),
+  );
+/** Lift-only rotors: a faint disc with its two blades, mirrored across the center line. */
+const lifters = (r, ...centers) =>
+  centers.flatMap(([cx, cy]) =>
+    [cx, 32 - cx].map((x) => {
+      const dx = f(r * 0.87), dy = f(r * 0.5);
+      return `<circle cx="${f(x)}" cy="${cy}" r="${r}" fill="rgba(255,255,255,0.22)" stroke="${STROKE}" stroke-width="0.5" stroke-opacity="0.7"/>` +
+        `<path d="M${f(x - dx)} ${f(cy - dy)}L${f(x + dx)} ${f(cy + dy)}" stroke="${STROKE}" stroke-width="0.9" stroke-linecap="round"/>`;
+    }),
+  );
+const rotorHalo = (...discs) =>
+  discs.map(([cx, cy, r]) => [cx, 32 - cx].map((x) => `<circle cx="${f(x)}" cy="${cy}" r="${r}" stroke-width="2.4"/>`).join('')).join('');
 
 /** Santa's reindeer: Rudolph in front, then two pairs. */
 const DEER = [[16, 5], [13.2, 10.6], [18.8, 10.6], [13.2, 16], [18.8, 16]];
@@ -338,14 +354,73 @@ export const ICONS = [
     haloExtra: [[8.6, 8.6], [23.4, 8.6], [8.6, 23.4], [23.4, 23.4]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4.4" stroke-width="3.4"/>`).join(''),
     extent: [[8.6, 8.6], [23.4, 23.4]].map(([x, y]) => circle(x, y, 4.4)),
   },
+  // eVTOL air taxis, by how they lift: tilting rotors (Joby), tilt and lift
+  // rotors on booms (Archer, Wisk, Vertical), lift rotors plus a pusher
+  // (Beta, Eve) and multicopters (Volocopter, EHang). Rotors are drawn as
+  // light discs, lift-only rotors with their two blades.
   {
-    key: 'evtol', label: 'Air taxi (eVTOL)', group: 'Drones and other', ...DRONE, rotate: true, scale: 0.6,
-    body: [plane([[16, 5], q(17.6, 5.2, 17.6, 8.4), [17.6, 11], [28.4, 11], q(29, 11, 29, 11.6), [29, 12.6], q(29, 13.2, 28.4, 13.2), [17.5, 13.4], [17.1, 24], [22.4, 24.2], q(23, 24.4, 23, 25), q(23, 25.6, 22.4, 25.6), [16.7, 26], q(16.4, 27.4, 16, 27.6)])],
-    details: [
-      cockpit(6, 1.2),
-      ...[[21.6, 12.1], [27, 12.1], [10.4, 12.1], [5, 12.1], [21, 24.9], [11, 24.9]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.4" fill="rgba(255,255,255,0.35)" stroke="${STROKE}" stroke-width="0.8"/>`),
+    key: 'evtol', label: 'Tilt-rotor air taxi (Joby)', group: 'Drones and other', ...DRONE, rotate: true, scale: 0.6,
+    body: [
+      plane([[16, 11.8], [28.8, 12], q(29.6, 12, 29.6, 12.8), [29.6, 13.8], q(29.6, 14.6, 28.8, 14.6), [16, 14.8]]),
+      bar(16.4, 23.4, 23.2, 27.6, 1.6), bar(15.6, 23.4, 8.8, 27.6, 1.6),
+      plane([[16, 4.4], q(18.6, 4.6, 18.8, 9.2), [18.6, 15.2], q(18.2, 19.2, 17.1, 22.6), [16.8, 26.4], q(16.5, 27.2, 16, 27.2)]),
+      ...engines([20.6, 8.6, 1.6, 7.6], [27.8, 9.4, 1.6, 6.8], [22.2, 24.6, 1.5, 4.2]),
     ],
-    haloExtra: [[21.6, 12.1], [27, 12.1], [10.4, 12.1], [5, 12.1], [21, 24.9], [11, 24.9]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.4" stroke-width="2.6" fill="none"/>`).join(''),
+    details: [
+      `<path d="M14.2 8.6Q16 4.8 17.8 8.6Q16 7.6 14.2 8.6Z" fill="${STROKE}" opacity="0.85"/>`, spine(10.6, 22),
+      ...rotors([21.4, 8.8, 3.1], [28.6, 9.6, 2.7], [23, 24.8, 2.4]),
+    ],
+    haloExtra: rotorHalo([21.4, 8.8, 3.1], [28.6, 9.6, 2.7], [23, 24.8, 2.4]),
+    extent: [circle(28.6, 9.6, 2.7), circle(3.4, 9.6, 2.7)],
+  },
+  {
+    key: 'evtol-boom', label: 'Tilt and lift rotor air taxi (Archer, Wisk)', group: 'Drones and other', ...DRONE, rotate: true, scale: 0.7,
+    body: [
+      bar(16.4, 24, 21.8, 28.2, 1.5), bar(15.6, 24, 10.2, 28.2, 1.5),
+      pair(21.5, 7.6, 1.1, 15, 0.55), pair(26.5, 7.6, 1.1, 15, 0.55),
+      plane([[16, 11.2], [29.4, 11.4], q(30.2, 11.4, 30.2, 12.2), [30.2, 13.6], q(30.2, 14.4, 29.4, 14.4), [16, 14.6]]),
+      plane([[16, 4.6], q(18.2, 4.8, 18.3, 9), [18.2, 16.6], q(17.8, 21.8, 16.9, 25.6), q(16.5, 26.8, 16, 26.8)]),
+    ],
+    details: [
+      cockpit(6.4, 1.5), spine(10.2, 22),
+      ...rotors([22.05, 7.4, 2.4], [27.05, 7.4, 2.4]),
+      ...lifters(2.4, [22.05, 22.6], [27.05, 22.6]),
+    ],
+    haloExtra: rotorHalo([22.05, 7.4, 2.4], [27.05, 7.4, 2.4], [22.05, 22.6, 2.4], [27.05, 22.6, 2.4]),
+    extent: [circle(27.05, 7.4, 2.4), circle(4.95, 7.4, 2.4)],
+  },
+  {
+    key: 'evtol-lift-cruise', label: 'Lift and cruise air taxi (Beta, Eve)', group: 'Drones and other', ...DRONE, rotate: true, scale: 0.7,
+    body: [
+      plane([[16, 12.6], [30, 13.1], q(30.8, 13.2, 30.8, 13.8), [30.8, 14.2], q(30.8, 14.8, 30, 14.9), [16, 15.4]]),
+      bar(16.3, 25.2, 21.2, 28.6, 1.4), bar(15.7, 25.2, 10.8, 28.6, 1.4),
+      plane([[16, 5.8], q(17.7, 6, 17.8, 9.6), [17.7, 19.6], q(17.3, 25.6, 16.7, 28.2), q(16.4, 28.8, 16, 28.8)]),
+      ...engines([21.2, 6.4, 1.4, 17.4]),
+    ],
+    details: [
+      cockpit(7.6, 1.2), spine(11, 24),
+      ...lifters(3.5, [21.9, 7.6], [21.9, 22.6]),
+      props([13.8, 18.2, 29.8]),
+    ],
+    haloExtra: rotorHalo([21.9, 7.6, 3.5], [21.9, 22.6, 3.5]) + propHalo([13.8, 18.2, 29.8]),
+  },
+  {
+    key: 'evtol-multicopter', label: 'Multicopter air taxi (Volocopter, EHang)', group: 'Drones and other', ...DRONE, rotate: true, scale: 0.65,
+    fillRule: 'evenodd',
+    body: [
+      circle(16, 16, 12) + circle(16, 16, 10.9),
+      bar(8.6, 8.6, 23.4, 23.4, 1.2), bar(23.4, 8.6, 8.6, 23.4, 1.2),
+      plane([[16, 8.8], q(18.9, 9, 19, 13.6), [18.8, 18.6], q(18.2, 22.6, 16, 22.8)]),
+    ],
+    details: [
+      `<path d="M14 12.2Q16 8.8 18 12.2Q16 11.2 14 12.2Z" fill="${STROKE}" opacity="0.85"/>`,
+      ...Array.from({ length: 18 }, (_, i) => {
+        const a = ((i + 0.5) * Math.PI * 2) / 18;
+        return `<circle cx="${f(16 + 11.45 * Math.sin(a))}" cy="${f(16 - 11.45 * Math.cos(a))}" r="1.75" fill="rgba(255,255,255,0.4)" stroke="${STROKE}" stroke-width="0.6"/>`;
+      }),
+    ],
+    haloExtra: `<circle cx="16" cy="16" r="12.4" stroke-width="3" fill="none"/>`,
+    extent: [circle(16, 16, 13.2)],
   },
   {
     key: 'hot-air-balloon', label: 'Hot air balloon', group: 'Drones and other', color: '#f03e3e', stroke: '#7a1d1d', rotate: false, scale: 0.75,
