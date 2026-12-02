@@ -34,7 +34,9 @@ flame.
 ## Sizes
 
 `scale` is the icon's size relative to a standard place marker (1): an
-airfield or heliport is 0.8, a space station 1.1.
+airfield or heliport is 0.8, a space station 1.1. Spaceports are 0.7 with a
+faint halo: they are background reference points (several hundred on a world
+map) and stay quieter than satellites (1).
 
 `placeIconSizeExpression(base)` is a MapLibre/Mapbox `icon-size` expression:
 `base` x the shared zoom curve (`ICON_ZOOM_STOPS`, the same one aircraft and
