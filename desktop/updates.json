@@ -1,15 +1,15 @@
 {
-  "version": "v0.2.41",
-  "notes": "- Map: filters, search, stats panel and 3D globe\n- Map: altitude colors, altitude trail, route ahead, consistent icon sizes\n- Airlines table: airline logos and country flags\n- Show engine trend reports as tables in the timeline and message decodes\n- Small UI touches",
-  "pub_date": "2026-12-02T01:58:17.421Z",
+  "version": "v0.2.43",
+  "notes": "- Android: first-class layout (fixed text size, system bars, Material 3, ICAO labels)\n- Messages search: military also matches mission reports\n- Messages: badge search bar, advanced builder and refreshed results",
+  "pub_date": "2026-12-02T08:03:56.523Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dXpBRlE1emVZMVJiV3ZMNGtyOW9PbGNVbERJS3Vaa3hvcTlCTWxyTDVGOFZzdlhmVTVPUk5hYi8vNGdseDY3MGJqY284b3pGSlpHR0F2dEE4RGVvTGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTc2NDM4CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNDEKVFZQRTgxQ1dRWDRjbk8wK1NGdm1rK3VtUHB2dDF6Unhtay9oc1BzN29BemNTTEpPTTR5aS9ZYVcvQzgxcXFzZ2pHdGd3aVZJTkY5YkpXb0J0RlppQ1E9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.41/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTdubU13WUI1UW53VnNXTUJIbHVTd1ZHRUM1ZUNqOXYxM0ZGaUk3YkJkazg4NElFc2wzV3M0Vld1MDlIbFo5UDJJNlI2NzFJRGVGY2h0OXdIUk1YT0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk4MDA2CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNDMKcUxVbllqckVhQjI4VUVvVXpoUU96RGY0VmFTQkVSUldnZTBqQmEra0ZYOFdSVDV4RFVySkZEeUovb2sxMFNpQUxTWlNpdloyUlo2UDhZZ0VLODhtQ1E9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.43/Airframes_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dXpBRlE1emVZMVJiV3ZMNGtyOW9PbGNVbERJS3Vaa3hvcTlCTWxyTDVGOFZzdlhmVTVPUk5hYi8vNGdseDY3MGJqY284b3pGSlpHR0F2dEE4RGVvTGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTc2NDM4CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNDEKVFZQRTgxQ1dRWDRjbk8wK1NGdm1rK3VtUHB2dDF6Unhtay9oc1BzN29BemNTTEpPTTR5aS9ZYVcvQzgxcXFzZ2pHdGd3aVZJTkY5YkpXb0J0RlppQ1E9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.41/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTdubU13WUI1UW53VnNXTUJIbHVTd1ZHRUM1ZUNqOXYxM0ZGaUk3YkJkazg4NElFc2wzV3M0Vld1MDlIbFo5UDJJNlI2NzFJRGVGY2h0OXdIUk1YT0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk4MDA2CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNDMKcUxVbllqckVhQjI4VUVvVXpoUU96RGY0VmFTQkVSUldnZTBqQmEra0ZYOFdSVDV4RFVySkZEeUovb2sxMFNpQUxTWlNpdloyUlo2UDhZZ0VLODhtQ1E9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.43/Airframes_universal.app.tar.gz"
     }
   }
 }
