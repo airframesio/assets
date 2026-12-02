@@ -9,6 +9,10 @@ export interface AircraftTarget {
   category?: string | number | null;
   /** True for military aircraft; picks the military icons when the type is unknown. */
   military?: boolean | null;
+  /** ICAO 24-bit address ("A6F2CB"): finds eVTOL prototypes that have no type designator. */
+  hex?: string | null;
+  /** Free-text model or long type name ("ALIA-250", "VoloCity"), used when the type is unknown. */
+  model?: string | null;
 }
 
 const Q = 'quad', W = 'widebody', W3 = 'trijet', N = 'airliner', R = 'regional', T = 'turboprop', J = 'bizjet', L = 'light', L2 = 'light-twin', H = 'helicopter', F = 'fighter', M = 'military-transport', D = 'uav';
@@ -84,6 +88,29 @@ const PREFIXES: [string, AircraftIconKey][] = [
   ['SU', 'fighter'],
 ];
 
+// eVTOLs with no ICAO designator, by model name (FAA registry, tar1090 long types).
+const EVTOL_MODELS: [RegExp, AircraftIconKey][] = [
+  [/\bJOBY\b|\bJAS-?4\b|\bS4\b.*\bJOBY/i, 'evtol'],
+  [/\bHEAVISIDE\b/i, 'evtol'],
+  // Before the generic Wisk match: Cora (Wisk, Kitty Hawk) is lift and cruise, the Flyer a multicopter.
+  [/\bCORA\b/i, 'evtol-lift-cruise'],
+  [/\bKITTY HAWK\b.*\bFLYER\b|\bFLYER\b.*\bKITTY HAWK\b/i, 'evtol-multicopter'],
+  [/\bMIDNIGHT\b.*ARCHER|ARCHER\b.*\bMIDNIGHT\b|\bARCHER MAKER\b|\bWISK\b|\bVX4\b|\bVERTICAL AEROSPACE\b/i, 'evtol-boom'],
+  [/\bALIA[- ]?250\b|\bA250\b.*BETA|\bEVE\b.*\bEVTOL\b|\bCHAPARRAL\b/i, 'evtol-lift-cruise'],
+  [/VOLOCOPTER|\bVOLOCITY\b|\bVC2X\b|\bEHANG\b|\bEH-?216\b/i, 'evtol-multicopter'],
+];
+
+const EVTOL_HEX: Record<string, AircraftIconKey> = {};
+for (const [key, list] of Object.entries(EVTOL_HEX_LIST)) for (const h of list.split(' ')) if (h) EVTOL_HEX[h] = key as AircraftIconKey;
+
+/** The eVTOL icon for an airframe known by address or model, else null. */
+export function evtolIconKey(target: Pick<AircraftTarget, 'hex' | 'model'>): AircraftIconKey | null {
+  const h = target.hex?.trim().toUpperCase().replace(/^~/, '');
+  if (h && EVTOL_HEX[h]) return EVTOL_HEX[h];
+  const m = target.model?.trim();
+  return (m && EVTOL_MODELS.find(([re]) => re.test(m))?.[1]) || null;
+}
+
 const ADSB: Record<string, AircraftIconKey> = {};
 for (const i of AIRCRAFT_ICON_LIST) for (const c of i.adsb) ADSB[c] = i.key;
 
@@ -99,6 +126,9 @@ function emitterCategory(c: string | number | null | undefined): string | null {
 export function aircraftIconKey(target: AircraftTarget): AircraftIconKey {
   const t = target.type?.trim().toUpperCase();
   const t2 = t ? TYPES[t] ?? PREFIXES.find(([p]) => t.startsWith(p))?.[1] : undefined;
+  // Generic designators (ZZZZ, DRON: Wisk registered its Gen 6 as a drone) give way to a known eVTOL.
+  const ev = !t2 || t === 'DRON' ? evtolIconKey(target) : null;
+  if (ev) return ev;
   if (t2) return target.military ? militaryKey(t2) : t2;
   const cat = ADSB[emitterCategory(target.category) ?? ''];
   if (cat) return target.military ? militaryKey(cat) : cat;
@@ -155,7 +185,7 @@ const SPAN_LIST: [number, string][] = [
   [28.4, 'DH8D'], [27.4, 'DH8C'], [25.9, 'DH8A DH8B'], [19.8, 'DHC6'], [21.4, 'SF34'], [24.8, 'SB20'], [18.3, 'JS41'], [15.9, 'JS31 JS32'],
   [17.7, 'B190 B350'], [16.6, 'BE20 BE30'], [15.3, 'BE9L BE9T'], [21, 'D328 J328'], [17, 'D228'], [19.5, 'L410'], [29.2, 'AN26 AN24 MA60'],
   [25.8, 'C295 CN35'], [40.4, 'C130 C30J HRC1'], [42.4, 'A400'], [51.8, 'C17'], [67.9, 'C5 C5M'], [50.5, 'IL76'], [38, 'AN12'],
-  [39.9, 'K35R KC35 RC35 C135 RQ4'], [44.4, 'E3CF E3TF'], [45.2, 'E6 E6B'], [56.4, 'B52'], [25.8, 'V22'], [51.7, 'MD1F'], [48.1, 'IL86'], [28.6, 'CL2T CL2P CL4G'], [14.6, 'DHC2'], [17.7, 'DHC3'], [30.4, 'P3 P3C CP14'], [24.6, 'E2 C2'],
+  [39.9, 'K35R KC35 RC35 C135 RQ4'], [44.4, 'E3CF E3TF'], [45.2, 'E6 E6B'], [56.4, 'B52'], [25.8, 'V22'], [11.6, 'JAS4'], [51.7, 'MD1F'], [48.1, 'IL86'], [28.6, 'CL2T CL2P CL4G'], [14.6, 'DHC2'], [17.7, 'DHC3'], [30.4, 'P3 P3C CP14'], [24.6, 'E2 C2'],
   [42, 'B1'], [52.4, 'B2'], [20.1, 'MQ9'], [13, 'F15'], [13.6, 'F18 F18S FA18'], [10, 'F16'], [10.7, 'F35'], [13.6, 'F22'], [11, 'EUFI TYPH'],
   [10.9, 'RFAL'], [8.4, 'GRIF'], [17.5, 'A10'], [9.4, 'HAWK T45'], [8.2, 'T38'], [10.2, 'PC21 T6'],
   [31.7, 'GL7T GL8T'], [28.7, 'GLEX GL5T GL6T'], [30.4, 'GLF6 GA7C GA8C'], [28.5, 'GLF5 GA5C GA6C'], [23.7, 'GLF4 GLF3'], [19.2, 'G280'],
@@ -215,7 +245,7 @@ export function aircraftSizeMeters(key: AircraftIconKey, type?: string | null): 
 const TYPICAL_SPANS: Partial<Record<AircraftIconKey, number>> = {
   airliner: 35, widebody: 60, quad: 65, regional: 26, turboprop: 27, bizjet: 19, light: 11, 'light-twin': 12, glider: 15,
   ultralight: 10, helicopter: 11, drone: 15, uav: 15, airship: 20, fighter: 11, 'military-transport': 40, 'ground-vehicle': 6,
-  jumbo: 68, 'rear-jet': 33, 'tandem-rotor': 18, 'stealth-bomber': 52, warbird: 11, evtol: 12, 'hot-air-balloon': 18,
+  jumbo: 68, 'rear-jet': 33, 'tandem-rotor': 18, 'stealth-bomber': 52, warbird: 11, evtol: 11.6, 'evtol-boom': 14.6, 'evtol-lift-cruise': 15, 'evtol-multicopter': 11.3, 'hot-air-balloon': 18,
   trijet: 50, seaplane: 12, gyroplane: 8, tanker: 45, awacs: 44, 'military-helicopter': 16, tiltrotor: 25.8,
 };
 

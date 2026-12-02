@@ -195,86 +195,107 @@
     "height": 32,
     "pixelRatio": 1
   },
-  "hot-air-balloon": {
+  "evtol-boom": {
     "x": 128,
+    "y": 96,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "evtol-lift-cruise": {
+    "x": 160,
+    "y": 96,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "evtol-multicopter": {
+    "x": 192,
+    "y": 96,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "hot-air-balloon": {
+    "x": 224,
     "y": 96,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
   "airship": {
-    "x": 160,
-    "y": 96,
-    "width": 32,
-    "height": 32,
-    "pixelRatio": 1
-  },
-  "ground-vehicle": {
-    "x": 192,
-    "y": 96,
-    "width": 32,
-    "height": 32,
-    "pixelRatio": 1
-  },
-  "unknown": {
-    "x": 224,
-    "y": 96,
-    "width": 32,
-    "height": 32,
-    "pixelRatio": 1
-  },
-  "ufo": {
     "x": 0,
     "y": 128,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "ufo-triangle": {
+  "ground-vehicle": {
     "x": 32,
     "y": 128,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "santa": {
+  "unknown": {
     "x": 64,
     "y": 128,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "balloon": {
+  "ufo": {
     "x": 96,
     "y": 128,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "parachute": {
+  "ufo-triangle": {
     "x": 128,
     "y": 128,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "landed": {
+  "santa": {
     "x": 160,
     "y": 128,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "burst": {
+  "balloon": {
     "x": 192,
     "y": 128,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "landing": {
+  "parachute": {
     "x": 224,
     "y": 128,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "landed": {
+    "x": 0,
+    "y": 160,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "burst": {
+    "x": 32,
+    "y": 160,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "landing": {
+    "x": 64,
+    "y": 160,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
