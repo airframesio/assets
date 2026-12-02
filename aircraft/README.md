@@ -23,11 +23,17 @@ upright.
 
 ## Colors
 
-Apps usually color aircraft by altitude or to suit the basemap, so aircraft
-icons can be recolored: `aircraftIconSvg(key, fill)` swaps the fill and uses a
-darker shade of it for the outline (or pass your own outline). Details are
-translucent white or black, so they read on any fill. Balloon icons keep their
-colors.
+Each kind of aircraft has its own color, like the marine set, matching the
+category filter in the apps: blue narrow-bodies, indigo wide-bodies, cyan
+regional jets, teal turboprops, pink business jets, lime general aviation,
+white gliders, orange helicopters, olive military, purple drones and gray
+unknown types. Engines and the cockpit are a darker shade, the fuselage has a
+light highlight and fin.
+
+Apps can still recolor aircraft (by altitude, to suit the basemap):
+`aircraftIconSvg(key, fill)` swaps the fill and uses a darker shade of it for
+the outline and engines (or pass your own outline). Highlights are
+translucent white, so they read on any fill. Balloon icons keep their colors.
 
 ## Sizes
 
@@ -75,23 +81,50 @@ outline.
    lighter than air, `B4` ultralight, `B6` UAV, `C1`/`C2` surface vehicles).
 3. The military flag (fighter), else `unknown`.
 
+The military flag also turns a civil icon into its military version: an
+airliner becomes `tanker`, a turboprop `military-transport` and a helicopter
+`military-helicopter`.
+
 | Key | Examples |
 | --- | --- |
 | `airliner` | A320 family, 737, 757, MD-80, A220 |
-| `widebody` | 767, 777, 787, A330, A350, MD-11 |
-| `quad` | 747, A340, A380, An-124, C-17, KC-135 |
+| `widebody` | 767, 777, 787, A330, A350 |
+| `trijet` | MD-11, DC-10, L-1011 (wing engines plus a tail engine) |
+| `jumbo` | 747, A380 (upper deck) |
+| `quad` | A340, Il-96, An-124, BAe 146 |
+| `rear-jet` | MD-80/90, DC-9, 717, 727, Tu-154, Il-62 |
 | `regional` | CRJ, E-Jets, ERJ, Fokker, Superjet |
 | `turboprop` | ATR, Dash 8, Saab 340, Beech 1900 |
 | `bizjet` | Citation, Gulfstream, Learjet, Falcon, Challenger |
 | `light` | Cessna 172/182/208, Piper, Cirrus, PC-12, TBM |
 | `light-twin` | Baron, Seneca, King Air, Cessna 310/414 |
-| `glider`, `ultralight`, `airship` | `GLID`, `ULAC`, `SHIP`/`BALL` |
-| `helicopter` | Airbus, Bell, Robinson, Sikorsky, AW139, V-22 |
+| `seaplane` | Doc 8643 amphibians and seaplanes, CL-415, Twin Otter on floats |
+| `glider`, `ultralight`, `gyroplane`, `airship` | `GLID`, `ULAC`, `GYRO` and Doc 8643 `G`, `SHIP` |
+| `hot-air-balloon` | `BALL`, ADS-B `B2` (kept upright) |
+| `evtol` | electric multirotor air taxis (Joby; Doc 8643 `R`/`H` with 4+ electric engines) |
+| `helicopter` | Airbus, Bell, Robinson, Sikorsky S-76/S-92, AW139 |
+| `military-helicopter` | Black Hawk, Apache, Chinook, CH-53, Mi-24, Tiger; any helicopter flagged military |
+| `tandem-rotor` | CH-47 Chinook, CH-46 |
+| `tiltrotor` | V-22, AW609 (Doc 8643 `R`) |
+| `stealth-bomber` | B-2, B-21 |
+| `warbird` | P-51, Spitfire, Hurricane, P-40, T-6, T-28, Yak-52 |
 | `fighter` | F-16, F-35, Typhoon, Rafale, trainers |
-| `military-transport` | C-130, P-3, C-27J, E-2 |
-| `drone` | MQ-9, RQ-4, ADS-B `B6` |
+| `tanker` | KC-135, KC-46, KC-10, C-17, C-5, B-52, B-1; any airliner flagged military |
+| `awacs` | E-3, E-7, E-767, E-2, A-50 |
+| `military-transport` | C-130, A400M, P-3, C-27J; any turboprop flagged military |
+| `uav` | MQ-9, RQ-4, TB2 (Doc 8643 `D`) |
+| `drone` | ADS-B `B6`, `DRON` |
 | `ground-vehicle` | ADS-B `C1`/`C2` |
 | `unknown` | anything else |
+
+Just for fun: `ufo` (saucer), `ufo-triangle` and `santa` are never picked
+by the classifiers and keep their colors when recolored. `isSantaTime(now)`
+is true from Christmas Eve 00:00 to Christmas Day noon in local time, and
+`santaPosition(now)` gives `{ lat, lon, track }`: Santa follows local
+midnight westward around the world, the same in every app.
+`isAprilFools(now)` is true on April 1 (local time), and
+`aprilFoolsKey(key, id)` then draws `unknown` aircraft as one of the two
+UFOs (the same one per `id`); use it for the map icon only.
 
 `balloonIconKey({ verticalRate, landed })` picks `balloon` (rising),
 `parachute` (falling after burst) or `landed`. `burst` and `landing`

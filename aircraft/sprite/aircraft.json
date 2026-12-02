@@ -13,142 +13,268 @@
     "height": 32,
     "pixelRatio": 1
   },
-  "quad": {
+  "trijet": {
     "x": 64,
+    "y": 0,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "quad": {
+    "x": 96,
+    "y": 0,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "jumbo": {
+    "x": 128,
+    "y": 0,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "rear-jet": {
+    "x": 160,
     "y": 0,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
   "regional": {
-    "x": 96,
+    "x": 192,
     "y": 0,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
   "turboprop": {
-    "x": 128,
+    "x": 224,
     "y": 0,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
   "bizjet": {
-    "x": 160,
-    "y": 0,
+    "x": 0,
+    "y": 32,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
   "light": {
-    "x": 192,
-    "y": 0,
+    "x": 32,
+    "y": 32,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
   "light-twin": {
-    "x": 224,
-    "y": 0,
+    "x": 64,
+    "y": 32,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "seaplane": {
+    "x": 96,
+    "y": 32,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
   "glider": {
-    "x": 0,
+    "x": 128,
     "y": 32,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
   "ultralight": {
-    "x": 32,
-    "y": 32,
-    "width": 32,
-    "height": 32,
-    "pixelRatio": 1
-  },
-  "helicopter": {
-    "x": 64,
-    "y": 32,
-    "width": 32,
-    "height": 32,
-    "pixelRatio": 1
-  },
-  "drone": {
-    "x": 96,
-    "y": 32,
-    "width": 32,
-    "height": 32,
-    "pixelRatio": 1
-  },
-  "airship": {
-    "x": 128,
-    "y": 32,
-    "width": 32,
-    "height": 32,
-    "pixelRatio": 1
-  },
-  "fighter": {
     "x": 160,
     "y": 32,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "military-transport": {
+  "gyroplane": {
     "x": 192,
     "y": 32,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "ground-vehicle": {
+  "helicopter": {
     "x": 224,
     "y": 32,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "unknown": {
+  "fighter": {
     "x": 0,
     "y": 64,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "balloon": {
+  "tanker": {
     "x": 32,
     "y": 64,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "parachute": {
+  "awacs": {
     "x": 64,
     "y": 64,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "landed": {
+  "military-transport": {
     "x": 96,
     "y": 64,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "burst": {
+  "military-helicopter": {
     "x": 128,
     "y": 64,
     "width": 32,
     "height": 32,
     "pixelRatio": 1
   },
-  "landing": {
+  "tiltrotor": {
     "x": 160,
     "y": 64,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "tandem-rotor": {
+    "x": 192,
+    "y": 64,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "stealth-bomber": {
+    "x": 224,
+    "y": 64,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "warbird": {
+    "x": 0,
+    "y": 96,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "uav": {
+    "x": 32,
+    "y": 96,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "drone": {
+    "x": 64,
+    "y": 96,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "evtol": {
+    "x": 96,
+    "y": 96,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "hot-air-balloon": {
+    "x": 128,
+    "y": 96,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "airship": {
+    "x": 160,
+    "y": 96,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "ground-vehicle": {
+    "x": 192,
+    "y": 96,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "unknown": {
+    "x": 224,
+    "y": 96,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "ufo": {
+    "x": 0,
+    "y": 128,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "ufo-triangle": {
+    "x": 32,
+    "y": 128,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "santa": {
+    "x": 64,
+    "y": 128,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "balloon": {
+    "x": 96,
+    "y": 128,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "parachute": {
+    "x": 128,
+    "y": 128,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "landed": {
+    "x": 160,
+    "y": 128,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "burst": {
+    "x": 192,
+    "y": 128,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "landing": {
+    "x": 224,
+    "y": 128,
     "width": 32,
     "height": 32,
     "pixelRatio": 1

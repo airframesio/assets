@@ -35,6 +35,7 @@ BIZJET = re.compile(
     re.I,
 )
 REGIONAL = re.compile(r"\bCRJ|Regional Jet|\bERJ|EMB-1[34]5|FOKKER|E-?Jet|\bARJ|Superjet|Yak-40|328JET|Avro RJ|\bRJ\d|Caravelle|BAC One-Eleven|BAC-111|\bOne-Eleven|Tu-134|F-28|Fellowship|MRJ-|SpaceJet", re.I)
+MIL_HELI = re.compile(r"Apache|Cobra|Black Hawk|Seahawk|Chinook|Sea Stallion|Super Stallion|Mangusta|Tiger|Hind|Havoc|Hokum|\bAH-|\bUH-60|\bCH-4|\bCH-53|\bMH-|\bMi-24|\bMi-28|\bMi-35|\bKa-5", re.I)
 WIDEBODY_3 = re.compile(r"DC-10|MD-11|L-1011|TriStar|Il-86", re.I)
 
 
@@ -45,12 +46,18 @@ def icon_for(code: str, name: str, desc: str, wtc: str) -> str | None:
     n = int(engines) if engines.isdigit() else 0
     if code == "GLID":
         return "glider"
-    if kind == "H" or kind == "R" or kind == "G":  # helicopter, tiltrotor, gyroplane
-        return "helicopter"
+    if kind in ("H", "R") and power == "E" and n >= 4:  # electric multirotor air taxis (Joby, ...)
+        return "evtol"
+    if kind == "H":
+        return "military-helicopter" if MIL_HELI.search(name) else "helicopter"
+    if kind == "R":
+        return "tiltrotor"
+    if kind == "G":
+        return "gyroplane"
     if kind == "D":
-        return "drone"
-    if kind == "B":  # balloon (and airships are 'SHIP' in the hand list)
-        return "airship"
+        return "uav"
+    if kind == "B":  # balloon (airships are 'SHIP' in the hand list)
+        return "hot-air-balloon"
     if kind == "V":  # ground vehicles (GND, EMER)
         return "ground-vehicle"
     if kind == "P":  # PARA: parachutists, nothing that flies by itself
@@ -58,7 +65,7 @@ def icon_for(code: str, name: str, desc: str, wtc: str) -> str | None:
     if kind not in ("L", "A", "S"):
         return None
     if DRONE.search(name):
-        return "drone"
+        return "uav"
     if n == 0:
         return "glider" if power in ("", "-") else "light"
     if power == "J":
@@ -66,7 +73,7 @@ def icon_for(code: str, name: str, desc: str, wtc: str) -> str | None:
             return "quad"
         if n == 3:
             if wtc == "H" or WIDEBODY_3.search(name):
-                return "widebody"
+                return "trijet"
             return "bizjet" if BIZJET.search(name) and not re.search(r"BOEING|TUPOLEV|YAKOVLEV|Trident", name, re.I) else "airliner"
         if n == 2 and wtc != "H" and REGIONAL.search(name):
             return "regional"
@@ -80,7 +87,9 @@ def icon_for(code: str, name: str, desc: str, wtc: str) -> str | None:
             return "airliner"
         # One jet: fighters and trainers are medium, very light jets light.
         return "fighter" if wtc != "L" and not BIZJET.search(name) else "bizjet"
-    # Propellers (piston, turboprop, electric).
+    # Propellers (piston, turboprop, electric). Amphibians and seaplanes first.
+    if kind in ("A", "S"):
+        return "seaplane"
     if n >= 4:
         # Most four-turboprops on the map are C-130s, A400s, P-3s and An-12s.
         return "military-transport" if power == "T" else "turboprop"
