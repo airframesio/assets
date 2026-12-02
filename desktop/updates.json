@@ -1,15 +1,15 @@
 {
-  "version": "v0.2.39",
-  "notes": "- Map: an icon for every aircraft type, falling balloons and the burst point\n- Name the webview process and add a Memory window\n- Show route plans on the flight page\n- Show only up or down for ingests to non-staff",
-  "pub_date": "2026-12-01T22:15:46.446Z",
+  "version": "v0.2.40",
+  "notes": "- Leaderboard: highlight your rows, show your moves, jump to your entries\n- Fix iOS and Android builds: keep the mobile entry point on run()\n- Add Space: launches, spaceports, satellites and companies, with map layers\n- Fixes and navaids on maps, fix and airway pages, clickable route plans",
+  "pub_date": "2026-12-02T00:28:37.358Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTBZVHZ6ZmRSNEZ4cXMvTFNaWE11WjNwSGlpVlhJcjJ3bzRNQThUNUNOdnlYTDREbUFRblhhUFJReDNMSm91WWthZlFnelFhb1ZpNExCMVptejdTQUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYzMzM3CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMzkKeVNTK0FnVjNDUzdYYWJRalBHT1hPTHBXYjJFWkZ1OE1aTXkvMmdtRXdFL1BSUnVlYXVoN21jaFNHMjBxTFV5NUo5QkpvZkxjOFhHRHhKMWFHc1BnQlE9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.39/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dThsVkZsVkE3aGpjL0ljejF0dEFaV0pLaEpTYUE5TE5EYlVMMWExVFhBZlN5ampkMS8zREVyd3pNV05DOG41QmxGTmNhZ04zeFY2WkdydEFFdWRIRHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcwNjcxCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNDAKcWxxM2J5ZGVCc2Z0N1pxUFNlNW43VkVXZ3UvT3pZWk02VnkrZE0vZ1dqSHV5dmpiSktJRGdBbERoU0xDNnd4a3pxMmhmQ3ltZHQzcXFLNndyaExPQ3c9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.40/Airframes_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTBZVHZ6ZmRSNEZ4cXMvTFNaWE11WjNwSGlpVlhJcjJ3bzRNQThUNUNOdnlYTDREbUFRblhhUFJReDNMSm91WWthZlFnelFhb1ZpNExCMVptejdTQUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYzMzM3CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMzkKeVNTK0FnVjNDUzdYYWJRalBHT1hPTHBXYjJFWkZ1OE1aTXkvMmdtRXdFL1BSUnVlYXVoN21jaFNHMjBxTFV5NUo5QkpvZkxjOFhHRHhKMWFHc1BnQlE9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.39/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dThsVkZsVkE3aGpjL0ljejF0dEFaV0pLaEpTYUE5TE5EYlVMMWExVFhBZlN5ampkMS8zREVyd3pNV05DOG41QmxGTmNhZ04zeFY2WkdydEFFdWRIRHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcwNjcxCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNDAKcWxxM2J5ZGVCc2Z0N1pxUFNlNW43VkVXZ3UvT3pZWk02VnkrZE0vZ1dqSHV5dmpiSktJRGdBbERoU0xDNnd4a3pxMmhmQ3ltZHQzcXFLNndyaExPQ3c9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.40/Airframes_universal.app.tar.gz"
     }
   }
 }
