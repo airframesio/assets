@@ -341,21 +341,75 @@ export function isSantaTime(now: Date = new Date()): boolean {
 }
 
 /**
+ * Places Santa passes over, east to west: [longitude, latitude]. At each
+ * longitude he flies at that latitude when it is local midnight there, so
+ * children in these regions can find him overhead around their bedtime.
+ */
+const SANTA_ROUTE: readonly (readonly [number, number])[] = [
+  [180, -17], // Fiji
+  [174, -38], // New Zealand
+  [151, -33], // Sydney
+  [140, 36], // Tokyo
+  [127, 37], // Seoul
+  [116, 39], // Beijing
+  [105, 21], // Hanoi
+  [88, 23], // Kolkata
+  [77, 28], // Delhi
+  [55, 25], // Dubai
+  [37, 50], // Moscow, a little south
+  [23, 46], // Bucharest
+  [10, 50], // Germany
+  [0, 51], // London
+  [-9, 40], // Lisbon
+  [-30, 42], // over the Atlantic
+  [-52, 46], // Newfoundland
+  [-74, 41], // New York
+  [-87, 39], // Chicago and the Midwest
+  [-98, 31], // Texas
+  [-112, 36], // the Southwest
+  [-122, 40], // California
+  [-140, 30], // over the Pacific
+  [-157, 21], // Hawaii
+  [-180, -17], // Fiji again
+];
+
+function santaLatitude(lon: number): number {
+  for (let i = 1; i < SANTA_ROUTE.length; i++) {
+    const [lonA, latA] = SANTA_ROUTE[i - 1];
+    const [lonB, latB] = SANTA_ROUTE[i];
+    if (lon <= lonA && lon >= lonB) {
+      // Eased between places, so he glides instead of zigzagging.
+      const f = (lonA - lon) / (lonA - lonB);
+      return latA + (latB - latA) * (1 - Math.cos(f * Math.PI)) / 2;
+    }
+  }
+  return SANTA_ROUTE[0][1];
+}
+
+function santaLongitude(time: number): number {
+  const utcHours = ((time / 3_600_000) % 24 + 24) % 24;
+  const lon = (24 - utcHours) * 15;
+  return ((lon + 180) % 360 + 360) % 360 - 180;
+}
+
+/**
  * Where Santa is: he follows local midnight westward around the world
- * (longitude where the mean solar time is midnight), weaving slowly between
- * latitudes 50 N and 20 S. `track` is degrees true for the icon's rotation.
- * Deterministic, so every app shows him in the same place.
+ * (longitude where the mean solar time is midnight), over the places in
+ * SANTA_ROUTE (Asia and Australia, Europe, the Americas). `track` is degrees
+ * true for the icon's rotation. Deterministic, so every app shows him in the
+ * same place.
  */
 export function santaPosition(now: Date = new Date()): { lat: number; lon: number; track: number } {
-  const utcHours = now.getUTCHours() + now.getUTCMinutes() / 60 + now.getUTCSeconds() / 3600;
-  let lon = (24 - utcHours) * 15;
-  lon = ((lon + 180) % 360 + 360) % 360 - 180;
-  // Weave north and south once every 8 hours.
-  const phase = (now.getTime() / 3_600_000 / 8) * 2 * Math.PI;
-  const lat = 15 + 35 * Math.sin(phase);
-  // Heading: west, turned by the weave (north-south speed against 15 deg/h west).
-  const dLat = 35 * Math.cos(phase) * ((2 * Math.PI) / 8);
-  const dLon = -15 * Math.cos((lat * Math.PI) / 180);
-  const track = ((Math.atan2(dLon, dLat) * 180) / Math.PI + 360) % 360;
+  const t = now.getTime();
+  const lon = santaLongitude(t);
+  const lat = santaLatitude(lon);
+  // Heading from where he will be a minute later.
+  const lon2 = santaLongitude(t + 60_000);
+  const lat2 = santaLatitude(lon2);
+  let dLon = lon2 - lon;
+  if (dLon > 180) dLon -= 360;
+  if (dLon < -180) dLon += 360;
+  const dx = dLon * Math.cos((lat * Math.PI) / 180);
+  const track = ((Math.atan2(dx, lat2 - lat) * 180) / Math.PI + 360) % 360;
   return { lat: +lat.toFixed(4), lon: +lon.toFixed(4), track: Math.round(track) };
 }
