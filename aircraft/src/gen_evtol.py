@@ -13,17 +13,18 @@ Usage: python3 aircraft/src/gen_evtol.py <aircraft-db>/data/airframes.json.gz
 import gzip, json, sys
 from pathlib import Path
 
-# (owner prefix, icon, which airframes): conventional aircraft the makers
+# (owner prefix, icon, which airframes), first match wins (Kitty Hawk before
+# Wisk, which took over Cora): conventional aircraft the makers
 # also own (chase planes, the Beta CX300 airplane) keep their own types.
 RULES = [
     ('JOBY AERO', 'evtol', lambda t, lt: t in (None, 'JAS4', 'ZZZZ')),
     ('ARCHER AVIATION INC', 'evtol-boom', lambda t, lt: t in (None, 'ZZZZ')),
-    ('WISK AERO', 'evtol-boom', lambda t, lt: t in (None, 'ZZZZ', 'DRON')),
     ('BETA AIR', 'evtol-lift-cruise', lambda t, lt: (lt or '').startswith('ALIA-250')),
     ('BETA TECHNOLOGIES', 'evtol-lift-cruise', lambda t, lt: t is None),
     # Kitty Hawk: Heaviside (serials H2.x) has rotors along its wing, the
     # Flyer (K1-) is a single-seat multicopter, the rest are Cora-like.
     ('KITTY HAWK CORP', lambda a: 'evtol' if a['serial_number'].startswith('H2') else 'evtol-multicopter' if a['serial_number'].startswith('K1') else 'evtol-lift-cruise', lambda t, lt: t in (None, 'ZZZZ', 'DRON')),
+    ('WISK AERO', 'evtol-boom', lambda t, lt: t in (None, 'ZZZZ', 'DRON')),
     ('ELROY AIR', 'evtol-lift-cruise', lambda t, lt: t in (None, 'ZZZZ', 'DRON')),
     ('VOLOCOPTER', 'evtol-multicopter', lambda t, lt: t in (None, 'ZZZZ', 'DRON')),
     ('EHANG', 'evtol-multicopter', lambda t, lt: t in (None, 'ZZZZ', 'DRON')),
