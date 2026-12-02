@@ -28,8 +28,7 @@ Place icons stay upright.
 Every icon can be recolored: `placeIconSvg(key, fill)` swaps the fill and uses
 a darker shade of it for the outline (or pass your own). Apps color ACARS
 stations by network or ATC facilities with live audio this way. A few parts
-keep their own colors: a satellite's solar panels, a spaceport's pad and
-flame.
+keep their own colors: a satellite's solar panels and a spaceport's flame.
 
 ## Sizes
 
