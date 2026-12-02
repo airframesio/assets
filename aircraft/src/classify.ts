@@ -279,6 +279,25 @@ export async function loadAircraftIconImages(
   );
 }
 
+// ── April Fools' Day ─────────────────────────────────────────────────────────
+
+/** True on April 1 in the viewer's local time: unknown aircraft draw as UFOs. */
+export function isAprilFools(now: Date = new Date()): boolean {
+  return now.getMonth() === 3 && now.getDate() === 1;
+}
+
+/**
+ * On April Fools' Day, turns `unknown` into `ufo` or `ufo-triangle` (picked by
+ * `id`, so each aircraft keeps the same one); any other key, or any other
+ * day, is returned unchanged. Apply it only to the map icon, not to filters.
+ */
+export function aprilFoolsKey(key: AircraftIconKey, id: string | number = '', now: Date = new Date()): AircraftIconKey {
+  if (key !== 'unknown' || !isAprilFools(now)) return key;
+  let h = 0;
+  for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) | 0;
+  return h & 1 ? 'ufo-triangle' : 'ufo';
+}
+
 // ── Santa ────────────────────────────────────────────────────────────────────
 
 /**

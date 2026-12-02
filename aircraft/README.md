@@ -122,6 +122,9 @@ by the classifiers and keep their colors when recolored. `isSantaTime(now)`
 is true from Christmas Eve 00:00 to Christmas Day noon in local time, and
 `santaPosition(now)` gives `{ lat, lon, track }`: Santa follows local
 midnight westward around the world, the same in every app.
+`isAprilFools(now)` is true on April 1 (local time), and
+`aprilFoolsKey(key, id)` then draws `unknown` aircraft as one of the two
+UFOs (the same one per `id`); use it for the map icon only.
 
 `balloonIconKey({ verticalRate, landed })` picks `balloon` (rising),
 `parachute` (falling after burst) or `landed`. `burst` and `landing`
