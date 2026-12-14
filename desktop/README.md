@@ -1,15 +1,15 @@
 # Airframes Desktop
 
-Latest version: **0.2.49** ([release notes](https://github.com/airframesio/assets/releases/tag/desktop-v0.2.49))
+Latest version: **0.2.50** ([release notes](https://github.com/airframesio/assets/releases/tag/desktop-v0.2.50))
 
 | Platform | Download |
 | --- | --- |
-| macOS (Apple silicon and Intel) | [Airframes_0.2.49_universal.dmg](https://github.com/airframesio/assets/releases/download/desktop-v0.2.49/Airframes_0.2.49_universal.dmg) |
-| Windows installer (.exe) | [Airframes_0.2.49_x64-setup.exe](https://github.com/airframesio/assets/releases/download/desktop-v0.2.49/Airframes_0.2.49_x64-setup.exe) |
-| Windows installer (.msi) | [Airframes_0.2.49_x64_en-US.msi](https://github.com/airframesio/assets/releases/download/desktop-v0.2.49/Airframes_0.2.49_x64_en-US.msi) |
-| Linux AppImage | [Airframes_0.2.49_amd64.AppImage](https://github.com/airframesio/assets/releases/download/desktop-v0.2.49/Airframes_0.2.49_amd64.AppImage) |
-| Linux .deb | [Airframes_0.2.49_amd64.deb](https://github.com/airframesio/assets/releases/download/desktop-v0.2.49/Airframes_0.2.49_amd64.deb) |
-| Linux .rpm | [Airframes-0.2.49-1.x86_64.rpm](https://github.com/airframesio/assets/releases/download/desktop-v0.2.49/Airframes-0.2.49-1.x86_64.rpm) |
+| macOS (Apple silicon and Intel) | [Airframes_0.2.50_universal.dmg](https://github.com/airframesio/assets/releases/download/desktop-v0.2.50/Airframes_0.2.50_universal.dmg) |
+| Windows installer (.exe) | [Airframes_0.2.50_x64-setup.exe](https://github.com/airframesio/assets/releases/download/desktop-v0.2.50/Airframes_0.2.50_x64-setup.exe) |
+| Windows installer (.msi) | [Airframes_0.2.50_x64_en-US.msi](https://github.com/airframesio/assets/releases/download/desktop-v0.2.50/Airframes_0.2.50_x64_en-US.msi) |
+| Linux AppImage | [Airframes_0.2.50_amd64.AppImage](https://github.com/airframesio/assets/releases/download/desktop-v0.2.50/Airframes_0.2.50_amd64.AppImage) |
+| Linux .deb | [Airframes_0.2.50_amd64.deb](https://github.com/airframesio/assets/releases/download/desktop-v0.2.50/Airframes_0.2.50_amd64.deb) |
+| Linux .rpm | [Airframes-0.2.50-1.x86_64.rpm](https://github.com/airframesio/assets/releases/download/desktop-v0.2.50/Airframes-0.2.50-1.x86_64.rpm) |
 
 Installed copies update themselves from
 [`latest.json`](https://github.com/airframesio/assets/releases/latest/download/latest.json)
@@ -18,6 +18,7 @@ feed the 2022 alpha (0.1.x) reads.
 
 ## All versions
 
+- [v0.2.50](https://github.com/airframesio/assets/releases/tag/desktop-v0.2.50), 2026-12-14
 - [v0.2.49](https://github.com/airframesio/assets/releases/tag/desktop-v0.2.49), 2026-12-14
 - [v0.2.47](https://github.com/airframesio/assets/releases/tag/desktop-v0.2.47), 2026-12-08
 - [v0.2.46](https://github.com/airframesio/assets/releases/tag/desktop-v0.2.46), 2026-12-08
