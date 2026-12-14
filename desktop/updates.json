@@ -1,15 +1,15 @@
 {
-  "version": "v0.2.50",
-  "notes": "- Military OSINT views on desktop, mobile and TV",
-  "pub_date": "2026-12-14T04:56:56.043Z",
+  "version": "v0.2.51",
+  "notes": "- Fix ATC audio popping on iOS and Android; play through the silent switch",
+  "pub_date": "2026-12-14T07:55:44.025Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTg3ejlXQ1NBYmlaSU4raHNZTk92K2YydmZGMTdsTXY5RVRIL09aZXVwSEdDeWxsK29DRU4rWnpLbmxjT2MxNm94Zm9JS1RVSGxPNTEzZ2ZIeURRK1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjI0MDMzCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNTAKeU5rR3pFVFdJM0l4dTBQL1FnenJLcmtlMzVEQi9Zdjc5SlJiN0xRQ2JPNUQ4YklVVTUvTUFjaG9OZm4ra1NUTzhEMVdNTGc4YUNvWjFudlcxSmhkQ1E9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.50/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTF4NXg0UVlvRk1vTitKS3p2KzZteDV4ZGQwaUhwd0ZSS2s4MmtQWGp3VkN1NXFWM1Z2ZWx1T21GVXNKeWJNZHRaVmc2N3JGRmhkTkc3bGJGYlNLWUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM0MTkwCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNTEKYjhsQlE5WFJiL1FzcFp2K1FmMnFZYzN2OHdBYXoxQzhyZWVIQkpUeFFOVlh2em5tcnZWWEgzSUMzeHZHWktNVmlEbnpkWmNwM09CVUhGcktaaDZGQnc9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.51/Airframes_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTg3ejlXQ1NBYmlaSU4raHNZTk92K2YydmZGMTdsTXY5RVRIL09aZXVwSEdDeWxsK29DRU4rWnpLbmxjT2MxNm94Zm9JS1RVSGxPNTEzZ2ZIeURRK1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjI0MDMzCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNTAKeU5rR3pFVFdJM0l4dTBQL1FnenJLcmtlMzVEQi9Zdjc5SlJiN0xRQ2JPNUQ4YklVVTUvTUFjaG9OZm4ra1NUTzhEMVdNTGc4YUNvWjFudlcxSmhkQ1E9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.50/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTF4NXg0UVlvRk1vTitKS3p2KzZteDV4ZGQwaUhwd0ZSS2s4MmtQWGp3VkN1NXFWM1Z2ZWx1T21GVXNKeWJNZHRaVmc2N3JGRmhkTkc3bGJGYlNLWUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM0MTkwCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNTEKYjhsQlE5WFJiL1FzcFp2K1FmMnFZYzN2OHdBYXoxQzhyZWVIQkpUeFFOVlh2em5tcnZWWEgzSUMzeHZHWktNVmlEbnpkWmNwM09CVUhGcktaaDZGQnc9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.51/Airframes_universal.app.tar.gz"
     }
   }
 }
