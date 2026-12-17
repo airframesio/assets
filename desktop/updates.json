@@ -1,15 +1,15 @@
 {
-  "version": "v0.2.53",
-  "notes": "- Manage your stations in the app: add, check up, linked devices, delete\n- Fix empty Faults list: stop serde aliases dropping every fault",
-  "pub_date": "2026-12-17T12:45:20.199Z",
+  "version": "v0.2.56",
+  "notes": "- List TV app installs as TVs, with Send to TV and cleanup of old sign-ins",
+  "pub_date": "2026-12-17T14:53:43.833Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dXdHRzBLWG5NenJZeE1SckVYY0E1TEFCOWtZTTFOckUzbzZnc0tHSHZDSHFsV2UrcWNTOVdkS2hHOVczaThhNkRUZlZZaGhqM2RpWW9uS3ZCTkZrTkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTEwODg2CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNTMKWXgrQUo1Mk1obENEelJjeEN6N29JRjZOZ2dJenQ5QkFoQ0ZKSHkzbFJuandUVVV4dmpabzgrbXcyN3J2N1dub29Wd2tZaXZ6OGFRWllqQVV5bzdxQkE9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.53/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTg5RURHU2Z4d3NvbUVzZ2M3QTNyV3h1YzlvSWY5TmxKNEpxRFAzcVZldVRqd2xmYXpxME0xd21ib25qQWhncnBtVWdsaTJFSXRja3VnYjV1ZHRla0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE4Nzk2CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNTYKRlNtRFhUNkZzSnZvSUJpL1czZXhHdHd2UHp1MVlCRngvbGE3Wll2Y2N2K3Y3OXhEWDRLOGs2OU5jZUF6dFdSNVByZmFMWmN1Y0MremxNU2pqeHF1Q1E9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.56/Airframes_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dXdHRzBLWG5NenJZeE1SckVYY0E1TEFCOWtZTTFOckUzbzZnc0tHSHZDSHFsV2UrcWNTOVdkS2hHOVczaThhNkRUZlZZaGhqM2RpWW9uS3ZCTkZrTkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTEwODg2CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNTMKWXgrQUo1Mk1obENEelJjeEN6N29JRjZOZ2dJenQ5QkFoQ0ZKSHkzbFJuandUVVV4dmpabzgrbXcyN3J2N1dub29Wd2tZaXZ6OGFRWllqQVV5bzdxQkE9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.53/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dTg5RURHU2Z4d3NvbUVzZ2M3QTNyV3h1YzlvSWY5TmxKNEpxRFAzcVZldVRqd2xmYXpxME0xd21ib25qQWhncnBtVWdsaTJFSXRja3VnYjV1ZHRla0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE4Nzk2CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNTYKRlNtRFhUNkZzSnZvSUJpL1czZXhHdHd2UHp1MVlCRngvbGE3Wll2Y2N2K3Y3OXhEWDRLOGs2OU5jZUF6dFdSNVByZmFMWmN1Y0MremxNU2pqeHF1Q1E9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.56/Airframes_universal.app.tar.gz"
     }
   }
 }
