@@ -1,15 +1,15 @@
 {
-  "version": "v0.2.57",
-  "notes": "- New patches email switch with Daily, Weekly or Monthly\n- Airports: find Bristol and other airports outside the US",
-  "pub_date": "2026-12-23T11:20:41.864Z",
+  "version": "v0.2.58",
+  "notes": "- Add Refer a friend to Plan and billing",
+  "pub_date": "2026-12-29T23:39:46.831Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dXpBWkhWNFBCbUwxcDUzYm1Wd0VkbHVPbW0vWGUvV2xNTnNaWFJHbEp3Vk9BSnFjWERUMWgrSm5RdHpucG55NXc1OE9PbjRzU1NmNHFnZzNrbW1EYmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0NTM5CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNTcKNDhQQzNrVjQ3WEtkODVjTFp2Z21XSGdEZXA5ck5MaHl2ZU80T1d4UU05czNJM0FUMVY0TFFpUXhEd0grcFlkNlFHSnM0UWdsaU9NQjRlVHRlSm1tQ2c9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.57/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dXpBY2xiOTg3ejlRSThLalcwY3BTR2JRQTI5WGt3L295aC84MlVzRkxRbGVQTGgzTkFuRVRqdnBzQk1XYVZyM3llNmVFSUZadVNDUVpOblJZVmJadFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg3NDMxCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNTgKdEZmbG41RmtYUUVDWmd3K0tvSURhcmV1cHBQcmFwMGs1VGZ0VlZJc3Q1dVY5UFEvenlnYkVQM2xWb21xZk9ZOUZiZWVIdUVoZ29OMktrWlV0YnlTQUE9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.58/Airframes_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dXpBWkhWNFBCbUwxcDUzYm1Wd0VkbHVPbW0vWGUvV2xNTnNaWFJHbEp3Vk9BSnFjWERUMWgrSm5RdHpucG55NXc1OE9PbjRzU1NmNHFnZzNrbW1EYmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0NTM5CWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNTcKNDhQQzNrVjQ3WEtkODVjTFp2Z21XSGdEZXA5ck5MaHl2ZU80T1d4UU05czNJM0FUMVY0TFFpUXhEd0grcFlkNlFHSnM0UWdsaU9NQjRlVHRlSm1tQ2c9PQo=",
-      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.57/Airframes_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUphaWlxWFN2dXpBY2xiOTg3ejlRSThLalcwY3BTR2JRQTI5WGt3L295aC84MlVzRkxRbGVQTGgzTkFuRVRqdnBzQk1XYVZyM3llNmVFSUZadVNDUVpOblJZVmJadFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg3NDMxCWZpbGU6QWlyZnJhbWVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNTgKdEZmbG41RmtYUUVDWmd3K0tvSURhcmV1cHBQcmFwMGs1VGZ0VlZJc3Q1dVY5UFEvenlnYkVQM2xWb21xZk9ZOUZiZWVIdUVoZ29OMktrWlV0YnlTQUE9PQo=",
+      "url": "https://github.com/airframesio/assets/releases/download/desktop-v0.2.58/Airframes_universal.app.tar.gz"
     }
   }
 }
